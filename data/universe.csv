@@ -1,0 +1,51 @@
+ticker,name,sector,cik,rank
+ON,ON Semiconductor,Information Technology,0001097864,1
+KEYS,Keysight Technologies,Information Technology,0001601046,2
+MU,Micron Technology,Information Technology,0000723125,3
+NOW,ServiceNow,Information Technology,0001373715,4
+TRMB,Trimble Inc.,Information Technology,0000864749,5
+VRSN,Verisign,Information Technology,0001014473,6
+ADBE,Adobe Inc.,Information Technology,0000796343,7
+CTSH,Cognizant,Information Technology,0001058290,8
+SNPS,Synopsys,Information Technology,0000883241,9
+HPQ,HP Inc.,Information Technology,0000047217,10
+BAX,Baxter International,Health Care,0000010456,1
+A,Agilent Technologies,Health Care,0001090872,2
+UNH,UnitedHealth Group,Health Care,0000731766,3
+AMGN,Amgen,Health Care,0000318154,4
+GILD,Gilead Sciences,Health Care,0000882095,5
+ABT,Abbott Laboratories,Health Care,0000001800,6
+WST,West Pharmaceutical Services,Health Care,0000105770,7
+MTD,Mettler Toledo,Health Care,0001037646,8
+CNC,Centene Corporation,Health Care,0001071739,9
+IDXX,Idexx Laboratories,Health Care,0000874716,10
+BA,Boeing,Industrials,0000012927,1
+UPS,United Parcel Service,Industrials,0001090727,2
+RSG,Republic Services,Industrials,0001060391,3
+FDX,FedEx,Industrials,0001048911,4
+LMT,Lockheed Martin,Industrials,0000936468,5
+HON,Honeywell Technologies,Industrials,0000773840,6
+PAYX,Paychex,Industrials,0000723531,7
+NDSN,Nordson Corporation,Industrials,0000072331,8
+PCAR,Paccar,Industrials,0000075362,9
+ADP,Automatic Data Processing,Industrials,0000008670,10
+HSY,Hershey Company (The),Consumer Staples,0000047111,1
+TSN,Tyson Foods,Consumer Staples,0000100493,2
+DLTR,Dollar Tree,Consumer Staples,0000935703,3
+GIS,General Mills,Consumer Staples,0000040704,4
+KR,Kroger,Consumer Staples,0000056873,5
+PEP,PepsiCo,Consumer Staples,0000077476,6
+COST,Costco,Consumer Staples,0000909832,7
+PG,Procter & Gamble,Consumer Staples,0000080424,8
+WMT,Walmart,Consumer Staples,0000104169,9
+MKC,McCormick & Company,Consumer Staples,0000063754,10
+HAL,Halliburton,Energy,0000045012,1
+EQT,EQT Corporation,Energy,0000033213,2
+FANG,Diamondback Energy,Energy,0001539838,3
+OXY,Occidental Petroleum,Energy,0000797468,4
+VLO,Valero Energy,Energy,0001035002,5
+PSX,Phillips 66,Energy,0001534701,6
+EOG,EOG Resources,Energy,0000821189,7
+XOM,ExxonMobil,Energy,0002115436,8
+WMB,Williams Companies,Energy,0000107263,9
+SLB,Schlumberger,Energy,0000087347,10

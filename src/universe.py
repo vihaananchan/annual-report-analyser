@@ -20,6 +20,9 @@ BASE = "https://raw.githubusercontent.com/fja05680/sp500/master/"
 HISTORY = "S&P 500 Historical Components & Changes (Updated).csv"
 CURRENT = "sp500.csv"
 
+# ExxonMobil moved to a new holding company in 2025. Its old filings sit under the old CIK.
+CIK_FIXES = {"XOM": "0000034088"}
+
 
 def fetch(name: str) -> str:
     RAW.mkdir(parents=True, exist_ok=True)
@@ -45,6 +48,7 @@ def build_candidates() -> pd.DataFrame:
     frame = frame.rename(columns=names)
     frame = frame[["ticker", "name", "sector", "cik"]].sort_values(["sector", "ticker"])
     frame["cik"] = frame["cik"].str.zfill(10)
+    frame["cik"] = [CIK_FIXES.get(t, c) for t, c in zip(frame["ticker"], frame["cik"], strict=True)]
 
     out = []
     for sector in SECTORS:

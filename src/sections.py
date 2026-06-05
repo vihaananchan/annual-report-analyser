@@ -120,6 +120,8 @@ NOTES_LINE = re.compile(
     r"^the\s+accompanying\s+notes", re.I)
 
 
+PAGE_NUMBER = re.compile(r"\|\s*([A-Z]-)?\d+\s*$")
+PAGE_ONLY = re.compile(r"^\s*([A-Z]-)?\d+\s*$")
 NUMBER_ONLY = re.compile(r"^[\(\$\s]*[\d,.]+[\)\s%]*$")
 
 
@@ -135,7 +137,7 @@ def looks_tabular(line: str) -> bool:
 def is_title(line: str, pattern: re.Pattern) -> bool:
     """A short heading. A row such as 'Consolidated Statement of Income | Phillips 66' counts."""
     head, _, rest = line.partition(" | ")
-    if re.search(r"[\d,.]{3,}|\$", rest):
+    if re.search(r"[\d,.]{3,}|\$", rest) or PAGE_ONLY.search(rest):
         return False
     short = len(head) < 110 and len(head.split()) <= 14
     return short and not head.endswith((".", ":")) and bool(pattern.search(head))
@@ -194,7 +196,6 @@ MAX_MDNA_WORDS = 40000
 MIN_MDNA = 1500
 
 
-PAGE_NUMBER = re.compile(r"\|\s*([A-Z]-)?\d+\s*$")
 
 
 def mdna(lines: list[str]) -> list[str] | None:

@@ -96,18 +96,22 @@ STATEMENTS = {
     "balance_sheet": {
         "title": re.compile(r"balance\s+sheets?|statements?\s+of\s+(consolidated\s+)?financial\s+"
                             r"(position|condition)", re.I),
-        "check": re.compile(r"\bassets\b", re.I),
+        "check": [re.compile(r"current\s+assets|total\s+.*assets", re.I),
+                  re.compile(r"liabilit", re.I)],
+        "strong": re.compile(r"^total\s+assets", re.I),
         "limit": 130,
     },
     "income_statement": {
         "title": re.compile(r"statements?\s+of\s+(consolidated\s+)?(comprehensive\s+)?"
                             r"(operations|income|earnings|loss)|income\s+statements?", re.I),
-        "check": re.compile(r"net\s+(income|earnings|loss|\(loss\))|before\s+income\s+tax", re.I),
+        "check": [re.compile(r"net\s+(income|earnings|loss|\(loss\))|before\s+income\s+tax", re.I)],
+        "strong": re.compile(r"^net\s+(income|earnings)|^income\s+before", re.I),
         "limit": 80,
     },
     "cash_flow": {
         "title": re.compile(r"cash\s+flows?", re.I),
-        "check": re.compile(r"operat", re.I),
+        "check": [re.compile(r"operat", re.I)],
+        "strong": re.compile(r"^net\s+cash.*operating", re.I),
         "limit": 120,
     },
 }
@@ -156,10 +160,21 @@ def formal_title(line: str, pattern: re.Pattern) -> bool:
     return bool(FORMAL.search(line)) or line.isupper()
 
 
+def same_title(a: str, b: str) -> bool:
+    def norm(text: str) -> str:
+        return re.sub(r"[^a-z]", "", text.lower().replace("continued", ""))
+
+    return norm(a.partition(" | ")[0]) == norm(b.partition(" | ")[0])
+
+
 def find_statement(lines: list[str], spec: dict) -> list[str] | None:
-    """The best table under a statement heading, judged by how many table rows it holds."""
+    """The best table under a statement heading.
+
+    A table that holds the statement's signature row (such as total assets) beats one that
+    does not. After that, the table with more rows wins.
+    """
     best: list[str] | None = None
-    best_rows = 0
+    best_score = (False, 0)
     for i, line in enumerate(lines):
         if not formal_title(line, spec["title"]):
             continue
@@ -168,6 +183,8 @@ def find_statement(lines: list[str], spec: dict) -> list[str] | None:
         end = min(len(lines), i + spec["limit"])
         for j in range(i + 6, end):
             if NOTES_LINE.search(lines[j]):
+                if any(same_title(x, line) for x in lines[j + 1 : j + 8]):
+                    continue  # the same statement carries on, on the next page
                 end = j + 1
                 break
             if len(lines[j]) > PARAGRAPH and j > i + 12:
@@ -177,11 +194,12 @@ def find_statement(lines: list[str], spec: dict) -> list[str] | None:
                 end = j
                 break
         window = lines[i:end]
-        if not any(spec["check"].search(x) for x in window):
+        if not all(any(c.search(x) for x in window) for c in spec["check"]):
             continue
         rows = sum(looks_tabular(x) for x in window)
-        if rows > best_rows:
-            best, best_rows = window, rows
+        score = (any(spec["strong"].search(x) for x in window), rows)
+        if score > best_score:
+            best, best_score = window, score
             notes = [ln for ln in lines[max(0, i - 4) : i] if UNIT_HINT.search(ln)]
             best = notes + window
     return best
@@ -191,7 +209,9 @@ ITEM7 = re.compile(r"^item\s*7\s*([.:\u2014\u2013|\-]|$)", re.I)
 MDNA_TITLE = re.compile(r"^management.s\s+discussion\s+and\s+analysis", re.I)
 MDNA_END = re.compile(
     r"^(item\s*(7a|8)\s*([.:\u2014\u2013|\-]|$)|quantitative\s+and\s+qualitative\s+disclosures?"
-    r"\s+about\s+market\s+risk|report\s+of\s+independent\s+registered)", re.I)
+    r"\s+about\s+market\s+risk|report\s+of\s+independent\s+registered|"
+    r"(consolidated\s+)?(statements?\s+of\s+(consolidated\s+)?(income|operations|earnings|cash)|"
+    r"balance\s+sheets?)$)", re.I)
 MAX_MDNA_WORDS = 40000
 MIN_MDNA = 1500
 

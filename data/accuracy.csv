@@ -1,0 +1,1598 @@
+ticker,sector,fy,field,extracted,xbrl,xbrl_tag,xbrl_kind,match,match_1pct,label
+ON,Information Technology,2022,revenue,8326200000.000001,8326200000.0,RevenueFromContractWithCustomerExcludingAssessedTax,reported,True,True,correct
+ON,Information Technology,2022,gross_profit,4077200000.0,4077200000.0,GrossProfit,reported,True,True,correct
+ON,Information Technology,2022,operating_income,2360000000.0,2360000000.0,OperatingIncomeLoss,reported,True,True,correct
+ON,Information Technology,2022,net_income,1902200000.0,1902200000.0,NetIncomeLoss,reported,True,True,correct
+ON,Information Technology,2022,total_assets,11978500000.0,11978500000.0,Assets,reported,True,True,correct
+ON,Information Technology,2022,total_liabilities,5771500000.0,5771500000.0,Liabilities,reported,True,True,correct
+ON,Information Technology,2022,equity,6188500000.0,6188500000.0,StockholdersEquity,reported,True,True,correct
+ON,Information Technology,2022,cash,2919000000.0,2919000000.0,CashAndCashEquivalentsAtCarryingValue,reported,True,True,correct
+ON,Information Technology,2022,total_debt,3193500000.0,3193500000.0,LongTermDebt+DebtCurrent,derived,True,True,correct
+ON,Information Technology,2022,operating_cash_flow,2633100000.0,2633100000.0,NetCashProvidedByUsedInOperatingActivities,reported,True,True,correct
+ON,Information Technology,2022,capex,1005000000.0,1005000000.0,PaymentsToAcquirePropertyPlantAndEquipment,reported,True,True,correct
+ON,Information Technology,2022,shares_outstanding,431936415.0,431967907.0,dei:EntityCommonStockSharesOutstanding,reported,True,True,correct
+ON,Information Technology,2023,revenue,8253000000.0,8253000000.0,RevenueFromContractWithCustomerExcludingAssessedTax,reported,True,True,correct
+ON,Information Technology,2023,gross_profit,3883500000.0,3883500000.0,GrossProfit,reported,True,True,correct
+ON,Information Technology,2023,operating_income,2538700000.0,2538700000.0,OperatingIncomeLoss,reported,True,True,correct
+ON,Information Technology,2023,net_income,2183700000.0,2183700000.0,NetIncomeLoss,reported,True,True,correct
+ON,Information Technology,2023,total_assets,13215200000.0,13215200000.0,Assets,reported,True,True,correct
+ON,Information Technology,2023,total_liabilities,5414600000.0,5414600000.0,Liabilities,reported,True,True,correct
+ON,Information Technology,2023,equity,7782600000.0,7782600000.0,StockholdersEquity,reported,True,True,correct
+ON,Information Technology,2023,cash,2483000000.0,2483000000.0,CashAndCashEquivalentsAtCarryingValue,reported,True,True,correct
+ON,Information Technology,2023,total_debt,3336600000.0,3336600000.0,LongTermDebt+DebtCurrent,derived,True,True,correct
+ON,Information Technology,2023,operating_cash_flow,1977500000.0,1977500000.0,NetCashProvidedByUsedInOperatingActivities,reported,True,True,correct
+ON,Information Technology,2023,capex,1575600000.0,1575600000.0,PaymentsToAcquirePropertyPlantAndEquipment,reported,True,True,correct
+ON,Information Technology,2023,shares_outstanding,426386426.0,427328652.0,dei:EntityCommonStockSharesOutstanding,reported,False,True,other
+ON,Information Technology,2024,revenue,7082300000.0,7082300000.0,RevenueFromContractWithCustomerExcludingAssessedTax,reported,True,True,correct
+ON,Information Technology,2024,gross_profit,3216100000.0,3216100000.0,GrossProfit,reported,True,True,correct
+ON,Information Technology,2024,operating_income,1767700000.0,1767700000.0,OperatingIncomeLoss,reported,True,True,correct
+ON,Information Technology,2024,net_income,1572800000.0,1572800000.0,NetIncomeLoss,reported,True,True,correct
+ON,Information Technology,2024,total_assets,14089800000.0,14089800000.0,Assets,reported,True,True,correct
+ON,Information Technology,2024,total_liabilities,5275300000.0,5275300000.0,Liabilities,reported,True,True,correct
+ON,Information Technology,2024,equity,8796400000.0,8796400000.0,StockholdersEquity,reported,True,True,correct
+ON,Information Technology,2024,cash,2691300000.0,2691300000.0,CashAndCashEquivalentsAtCarryingValue,reported,True,True,correct
+ON,Information Technology,2024,total_debt,3345900000.0,3345900000.0,LongTermDebt+DebtCurrent,derived,True,True,correct
+ON,Information Technology,2024,operating_cash_flow,1906400000.0,1906400000.0,NetCashProvidedByUsedInOperatingActivities,reported,True,True,correct
+ON,Information Technology,2024,capex,694000000.0,694000000.0,PaymentsToAcquirePropertyPlantAndEquipment,reported,True,True,correct
+ON,Information Technology,2024,shares_outstanding,422955173.0,421421127.0,dei:EntityCommonStockSharesOutstanding,reported,False,True,other
+KEYS,Information Technology,2022,revenue,5420000000.0,5420000000.0,Revenues,reported,True,True,correct
+KEYS,Information Technology,2022,operating_income,1334000000.0,1334000000.0,OperatingIncomeLoss,reported,True,True,correct
+KEYS,Information Technology,2022,total_assets,8098000000.0,8098000000.0,Assets,reported,True,True,correct
+KEYS,Information Technology,2022,total_liabilities,3937000000.0,3937000000.0,Liabilities,reported,True,True,correct
+KEYS,Information Technology,2022,equity,4161000000.0,4161000000.0,StockholdersEquity,reported,True,True,correct
+KEYS,Information Technology,2022,cash,2042000000.0,2042000000.0,CashAndCashEquivalentsAtCarryingValue,reported,True,True,correct
+KEYS,Information Technology,2022,total_debt,1793000000.0,1793000000.0,LongTermDebt+DebtCurrent,derived,True,True,correct
+KEYS,Information Technology,2022,operating_cash_flow,1144000000.0,1144000000.0,NetCashProvidedByUsedInOperatingActivities,reported,True,True,correct
+KEYS,Information Technology,2022,capex,185000000.0,185000000.0,PaymentsToAcquirePropertyPlantAndEquipment,reported,True,True,correct
+KEYS,Information Technology,2022,shares_outstanding,178795460.0,178795460.0,dei:EntityCommonStockSharesOutstanding,reported,True,True,correct
+KEYS,Information Technology,2023,revenue,5464000000.0,5464000000.0,Revenues,reported,True,True,correct
+KEYS,Information Technology,2023,operating_income,1358000000.0,1358000000.0,OperatingIncomeLoss,reported,True,True,correct
+KEYS,Information Technology,2023,total_assets,8683000000.0,8683000000.0,Assets,reported,True,True,correct
+KEYS,Information Technology,2023,total_liabilities,4029000000.0,4029000000.0,Liabilities,reported,True,True,correct
+KEYS,Information Technology,2023,equity,4654000000.0,4654000000.0,StockholdersEquity,reported,True,True,correct
+KEYS,Information Technology,2023,cash,2472000000.0,2472000000.0,CashAndCashEquivalentsAtCarryingValue,reported,True,True,correct
+KEYS,Information Technology,2023,total_debt,1794000000.0,1794000000.0,LongTermDebt+DebtCurrent,derived,True,True,correct
+KEYS,Information Technology,2023,operating_cash_flow,1408000000.0,1408000000.0,NetCashProvidedByUsedInOperatingActivities,reported,True,True,correct
+KEYS,Information Technology,2023,capex,196000000.0,196000000.0,PaymentsToAcquirePropertyPlantAndEquipment,reported,True,True,correct
+KEYS,Information Technology,2023,shares_outstanding,175044604.0,175044604.0,dei:EntityCommonStockSharesOutstanding,reported,True,True,correct
+KEYS,Information Technology,2024,revenue,4979000000.0,4979000000.0,Revenues,reported,True,True,correct
+KEYS,Information Technology,2024,operating_income,833000000.0,833000000.0,OperatingIncomeLoss,reported,True,True,correct
+KEYS,Information Technology,2024,net_income,614000000.0,614000000.0,NetIncomeLoss,reported,True,True,correct
+KEYS,Information Technology,2024,total_assets,9269000000.0,9269000000.0,Assets,reported,True,True,correct
+KEYS,Information Technology,2024,total_liabilities,4164000000.0,4164000000.0,Liabilities,reported,True,True,correct
+KEYS,Information Technology,2024,equity,5105000000.0,5105000000.0,StockholdersEquity,reported,True,True,correct
+KEYS,Information Technology,2024,cash,1796000000.0,1796000000.0,CashAndCashEquivalentsAtCarryingValue,reported,True,True,correct
+KEYS,Information Technology,2024,total_debt,1790000000.0,1790000000.0,LongTermDebt+DebtCurrent,derived,True,True,correct
+KEYS,Information Technology,2024,operating_cash_flow,1052000000.0,1052000000.0,NetCashProvidedByUsedInOperatingActivities,reported,True,True,correct
+KEYS,Information Technology,2024,capex,154000000.0,154000000.0,PaymentsToAcquirePropertyPlantAndEquipment,reported,True,True,correct
+KEYS,Information Technology,2024,shares_outstanding,173172764.0,173172764.0,dei:EntityCommonStockSharesOutstanding,reported,True,True,correct
+MU,Information Technology,2022,revenue,30758000000.0,30758000000.0,RevenueFromContractWithCustomerExcludingAssessedTax,reported,True,True,correct
+MU,Information Technology,2022,gross_profit,13898000000.0,13898000000.0,GrossProfit,reported,True,True,correct
+MU,Information Technology,2022,operating_income,9702000000.0,9702000000.0,OperatingIncomeLoss,reported,True,True,correct
+MU,Information Technology,2022,net_income,8687000000.0,8687000000.0,NetIncomeLoss,reported,True,True,correct
+MU,Information Technology,2022,total_assets,66283000000.0,66283000000.0,Assets,reported,True,True,correct
+MU,Information Technology,2022,total_liabilities,16376000000.0,16376000000.0,Liabilities,reported,True,True,correct
+MU,Information Technology,2022,equity,49907000000.0,49907000000.0,StockholdersEquity,reported,True,True,correct
+MU,Information Technology,2022,cash,8262000000.0,8262000000.0,CashAndCashEquivalentsAtCarryingValue,reported,True,True,correct
+MU,Information Technology,2022,total_debt,6906000000.0,6123000000.0,LongTermDebt+DebtCurrent,derived,False,False,other
+MU,Information Technology,2022,operating_cash_flow,15181000000.0,15181000000.0,NetCashProvidedByUsedInOperatingActivities,reported,True,True,correct
+MU,Information Technology,2022,capex,12067000000.0,12067000000.0,PaymentsToAcquirePropertyPlantAndEquipment,reported,True,True,correct
+MU,Information Technology,2022,shares_outstanding,1087168584.0,1087168584.0,dei:EntityCommonStockSharesOutstanding,reported,True,True,correct
+MU,Information Technology,2023,revenue,15540000000.0,15540000000.0,RevenueFromContractWithCustomerExcludingAssessedTax,reported,True,True,correct
+MU,Information Technology,2023,gross_profit,-1416000000.0,-1416000000.0,GrossProfit,reported,True,True,correct
+MU,Information Technology,2023,operating_income,-5745000000.0,-5745000000.0,OperatingIncomeLoss,reported,True,True,correct
+MU,Information Technology,2023,net_income,-5833000000.0,-5833000000.0,NetIncomeLoss,reported,True,True,correct
+MU,Information Technology,2023,total_assets,64254000000.0,64254000000.0,Assets,reported,True,True,correct
+MU,Information Technology,2023,total_liabilities,20134000000.0,20134000000.0,Liabilities,reported,True,True,correct
+MU,Information Technology,2023,equity,44120000000.0,44120000000.0,StockholdersEquity,reported,True,True,correct
+MU,Information Technology,2023,cash,8577000000.0,8577000000.0,CashAndCashEquivalentsAtCarryingValue,reported,True,True,correct
+MU,Information Technology,2023,total_debt,13330000000.0,12327000000.0,LongTermDebt+DebtCurrent,derived,False,False,other
+MU,Information Technology,2023,operating_cash_flow,1559000000.0,1559000000.0,NetCashProvidedByUsedInOperatingActivities,reported,True,True,correct
+MU,Information Technology,2023,capex,7676000000.0,7676000000.0,PaymentsToAcquirePropertyPlantAndEquipment,reported,True,True,correct
+MU,Information Technology,2023,shares_outstanding,1098000000.0,1098034471.0,dei:EntityCommonStockSharesOutstanding,reported,True,True,correct
+MU,Information Technology,2024,revenue,25111000000.0,25111000000.0,RevenueFromContractWithCustomerExcludingAssessedTax,reported,True,True,correct
+MU,Information Technology,2024,gross_profit,5613000000.0,5613000000.0,GrossProfit,reported,True,True,correct
+MU,Information Technology,2024,operating_income,1304000000.0,1304000000.0,OperatingIncomeLoss,reported,True,True,correct
+MU,Information Technology,2024,net_income,778000000.0,778000000.0,NetIncomeLoss,reported,True,True,correct
+MU,Information Technology,2024,total_assets,69416000000.0,69416000000.0,Assets,reported,True,True,correct
+MU,Information Technology,2024,total_liabilities,24285000000.0,24285000000.0,Liabilities,reported,True,True,correct
+MU,Information Technology,2024,equity,45131000000.0,45131000000.0,StockholdersEquity,reported,True,True,correct
+MU,Information Technology,2024,cash,7041000000.0,7041000000.0,CashAndCashEquivalentsAtCarryingValue,reported,True,True,correct
+MU,Information Technology,2024,total_debt,13397000000.0,11774000000.0,LongTermDebt+DebtCurrent,derived,False,False,other
+MU,Information Technology,2024,operating_cash_flow,8507000000.0,8507000000.0,NetCashProvidedByUsedInOperatingActivities,reported,True,True,correct
+MU,Information Technology,2024,capex,8386000000.0,8386000000.0,PaymentsToAcquirePropertyPlantAndEquipment,reported,True,True,correct
+MU,Information Technology,2024,shares_outstanding,1109000000.0,1108742682.0,dei:EntityCommonStockSharesOutstanding,reported,True,True,correct
+NOW,Information Technology,2022,revenue,7245000000.0,7245000000.0,RevenueFromContractWithCustomerExcludingAssessedTax,reported,True,True,correct
+NOW,Information Technology,2022,gross_profit,5672000000.0,5672000000.0,GrossProfit,reported,True,True,correct
+NOW,Information Technology,2022,operating_income,355000000.0,355000000.0,OperatingIncomeLoss,reported,True,True,correct
+NOW,Information Technology,2022,net_income,325000000.0,325000000.0,NetIncomeLoss,reported,True,True,correct
+NOW,Information Technology,2022,total_assets,13299000000.0,13299000000.0,Assets,reported,True,True,correct
+NOW,Information Technology,2022,total_liabilities,8267000000.0,8267000000.0,Liabilities,reported,True,True,correct
+NOW,Information Technology,2022,equity,5032000000.0,5032000000.0,StockholdersEquity,reported,True,True,correct
+NOW,Information Technology,2022,cash,1470000000.0,1470000000.0,CashAndCashEquivalentsAtCarryingValue,reported,True,True,correct
+NOW,Information Technology,2022,operating_cash_flow,2723000000.0,2723000000.0,NetCashProvidedByUsedInOperatingActivities,reported,True,True,correct
+NOW,Information Technology,2022,capex,550000000.0,550000000.0,PaymentsToAcquirePropertyPlantAndEquipment,reported,True,True,correct
+NOW,Information Technology,2022,shares_outstanding,202882000.0,203000000.0,dei:EntityCommonStockSharesOutstanding,reported,True,True,correct
+NOW,Information Technology,2023,revenue,8971000000.0,8971000000.0,RevenueFromContractWithCustomerExcludingAssessedTax,reported,True,True,correct
+NOW,Information Technology,2023,gross_profit,7050000000.0,7050000000.0,GrossProfit,reported,True,True,correct
+NOW,Information Technology,2023,operating_income,762000000.0,762000000.0,OperatingIncomeLoss,reported,True,True,correct
+NOW,Information Technology,2023,net_income,1731000000.0,1731000000.0,NetIncomeLoss,reported,True,True,correct
+NOW,Information Technology,2023,total_assets,17387000000.0,17387000000.0,Assets,reported,True,True,correct
+NOW,Information Technology,2023,total_liabilities,9759000000.0,9759000000.0,Liabilities,reported,True,True,correct
+NOW,Information Technology,2023,equity,7628000000.0,7628000000.0,StockholdersEquity,reported,True,True,correct
+NOW,Information Technology,2023,cash,1897000000.0,1897000000.0,CashAndCashEquivalentsAtCarryingValue,reported,True,True,correct
+NOW,Information Technology,2023,operating_cash_flow,3398000000.0,3398000000.0,NetCashProvidedByUsedInOperatingActivities,reported,True,True,correct
+NOW,Information Technology,2023,capex,694000000.0,694000000.0,PaymentsToAcquirePropertyPlantAndEquipment,reported,True,True,correct
+NOW,Information Technology,2023,shares_outstanding,204724000.0,205000000.0,dei:EntityCommonStockSharesOutstanding,reported,False,True,other
+NOW,Information Technology,2024,revenue,10984000000.0,10984000000.0,RevenueFromContractWithCustomerExcludingAssessedTax,reported,True,True,correct
+NOW,Information Technology,2024,gross_profit,8697000000.0,8697000000.0,GrossProfit,reported,True,True,correct
+NOW,Information Technology,2024,operating_income,1364000000.0,1364000000.0,OperatingIncomeLoss,reported,True,True,correct
+NOW,Information Technology,2024,net_income,1425000000.0,1425000000.0,NetIncomeLoss,reported,True,True,correct
+NOW,Information Technology,2024,total_assets,20383000000.0,20383000000.0,Assets,reported,True,True,correct
+NOW,Information Technology,2024,total_liabilities,10774000000.0,10774000000.0,Liabilities,reported,True,True,correct
+NOW,Information Technology,2024,equity,9609000000.0,9609000000.0,StockholdersEquity,reported,True,True,correct
+NOW,Information Technology,2024,cash,2304000000.0,2304000000.0,CashAndCashEquivalentsAtCarryingValue,reported,True,True,correct
+NOW,Information Technology,2024,operating_cash_flow,4267000000.0,4267000000.0,NetCashProvidedByUsedInOperatingActivities,reported,True,True,correct
+NOW,Information Technology,2024,capex,852000000.0,852000000.0,PaymentsToAcquirePropertyPlantAndEquipment,reported,True,True,correct
+NOW,Information Technology,2024,shares_outstanding,206487000.0,206000000.0,dei:EntityCommonStockSharesOutstanding,reported,False,True,other
+TRMB,Information Technology,2022,revenue,3676300000.0,3676300000.0,Revenues,reported,True,True,correct
+TRMB,Information Technology,2022,gross_profit,2105600000.0,2105600000.0,GrossProfit,reported,True,True,correct
+TRMB,Information Technology,2022,operating_income,510900000.0,510900000.0,OperatingIncomeLoss,reported,True,True,correct
+TRMB,Information Technology,2022,net_income,449700000.0,449700000.0,NetIncomeLoss,reported,True,True,correct
+TRMB,Information Technology,2022,total_assets,7269000000.0,7269000000.0,Assets,reported,True,True,correct
+TRMB,Information Technology,2022,total_liabilities,3218800000.0,3218800000.0,Liabilities,reported,True,True,correct
+TRMB,Information Technology,2022,equity,4050200000.0,4050200000.0,StockholdersEquity,reported,True,True,correct
+TRMB,Information Technology,2022,cash,271000000.0,271000000.0,CashAndCashEquivalentsAtCarryingValue,reported,True,True,correct
+TRMB,Information Technology,2022,total_debt,1520000000.0,1520000000.0,LongTermDebt+DebtCurrent,derived,True,True,correct
+TRMB,Information Technology,2022,operating_cash_flow,391200000.0,391200000.0,NetCashProvidedByUsedInOperatingActivities,reported,True,True,correct
+TRMB,Information Technology,2022,capex,43200000.0,43200000.0,PaymentsToAcquirePropertyPlantAndEquipment,reported,True,True,correct
+TRMB,Information Technology,2022,shares_outstanding,246951697.0,246951697.0,dei:EntityCommonStockSharesOutstanding,reported,True,True,correct
+TRMB,Information Technology,2023,revenue,3798700000.0,3798700000.0,Revenues,reported,True,True,correct
+TRMB,Information Technology,2023,gross_profit,2332800000.0,2332800000.0,GrossProfit,reported,True,True,correct
+TRMB,Information Technology,2023,operating_income,448800000.0,448800000.0,OperatingIncomeLoss,reported,True,True,correct
+TRMB,Information Technology,2023,net_income,311300000.0,311300000.0,NetIncomeLoss,reported,True,True,correct
+TRMB,Information Technology,2023,total_assets,9539300000.0,9539300000.0,Assets,reported,True,True,correct
+TRMB,Information Technology,2023,total_liabilities,5039200000.0,5039200000.0,Liabilities,reported,True,True,correct
+TRMB,Information Technology,2023,equity,4500100000.0,4500100000.0,StockholdersEquity,reported,True,True,correct
+TRMB,Information Technology,2023,cash,229800000.0,229800000.0,CashAndCashEquivalentsAtCarryingValue,reported,True,True,correct
+TRMB,Information Technology,2023,total_debt,3066600000.0,3066600000.0,LongTermDebt+DebtCurrent,derived,True,True,correct
+TRMB,Information Technology,2023,operating_cash_flow,597100000.0,597100000.0,NetCashProvidedByUsedInOperatingActivities,reported,True,True,correct
+TRMB,Information Technology,2023,capex,42000000.0,42000000.0,PaymentsToAcquirePropertyPlantAndEquipment,reported,True,True,correct
+TRMB,Information Technology,2023,shares_outstanding,245687181.0,245687181.0,dei:EntityCommonStockSharesOutstanding,reported,True,True,correct
+TRMB,Information Technology,2024,revenue,3683300000.0,3683300000.0,RevenueFromContractWithCustomerExcludingAssessedTax,reported,True,True,correct
+TRMB,Information Technology,2024,gross_profit,2396300000.0,2396300000.0,GrossProfit,reported,True,True,correct
+TRMB,Information Technology,2024,operating_income,460700000.0,460700000.0,OperatingIncomeLoss,reported,True,True,correct
+TRMB,Information Technology,2024,net_income,1504400000.0,1504400000.0,NetIncomeLoss,reported,True,True,correct
+TRMB,Information Technology,2024,total_assets,9488300000.0,9488300000.0,Assets,reported,True,True,correct
+TRMB,Information Technology,2024,total_liabilities,3743000000.0,3743000000.0,Liabilities,reported,True,True,correct
+TRMB,Information Technology,2024,equity,5745300000.0,5745300000.0,StockholdersEquity,reported,True,True,correct
+TRMB,Information Technology,2024,cash,738800000.0,738800000.0,CashAndCashEquivalentsAtCarryingValue,reported,True,True,correct
+TRMB,Information Technology,2024,total_debt,1390600000.0,1390600000.0,LongTermDebt+DebtCurrent,derived,True,True,correct
+TRMB,Information Technology,2024,operating_cash_flow,531400000.0,531400000.0,NetCashProvidedByUsedInOperatingActivities,reported,True,True,correct
+TRMB,Information Technology,2024,capex,33600000.0,33600000.0,PaymentsToAcquirePropertyPlantAndEquipment,reported,True,True,correct
+TRMB,Information Technology,2024,shares_outstanding,238583485.0,238583485.0,dei:EntityCommonStockSharesOutstanding,reported,True,True,correct
+VRSN,Information Technology,2022,revenue,1424900000.0,1424900000.0,Revenues,reported,True,True,correct
+VRSN,Information Technology,2022,operating_income,943100000.0,943100000.0,OperatingIncomeLoss,reported,True,True,correct
+VRSN,Information Technology,2022,total_assets,1733400000.0,1733400000.0,Assets,reported,True,True,correct
+VRSN,Information Technology,2022,total_liabilities,3295600000.0,3295600000.0,Liabilities,reported,True,True,correct
+VRSN,Information Technology,2022,equity,-1562200000.0,-1562200000.0,StockholdersEquity,reported,True,True,correct
+VRSN,Information Technology,2022,cash,373600000.0,373600000.0,CashAndCashEquivalentsAtCarryingValue,reported,True,True,correct
+VRSN,Information Technology,2022,operating_cash_flow,831100000.0,831100000.0,NetCashProvidedByUsedInOperatingActivities,reported,True,True,correct
+VRSN,Information Technology,2022,capex,27400000.0,27400000.0,PaymentsToAcquirePropertyPlantAndEquipment,reported,True,True,correct
+VRSN,Information Technology,2022,shares_outstanding,104879307.0,104879307.0,dei:EntityCommonStockSharesOutstanding,reported,True,True,correct
+VRSN,Information Technology,2023,revenue,1493100000.0,1493100000.0,Revenues,reported,True,True,correct
+VRSN,Information Technology,2023,operating_income,1000600000.0,1000600000.0,OperatingIncomeLoss,reported,True,True,correct
+VRSN,Information Technology,2023,total_assets,1749000000.0,1749000000.0,Assets,reported,True,True,correct
+VRSN,Information Technology,2023,total_liabilities,3330000000.0,3330000000.0,Liabilities,reported,True,True,correct
+VRSN,Information Technology,2023,equity,-1581000000.0,-1581000000.0,StockholdersEquity,reported,True,True,correct
+VRSN,Information Technology,2023,cash,240100000.0,240100000.0,CashAndCashEquivalentsAtCarryingValue,reported,True,True,correct
+VRSN,Information Technology,2023,operating_cash_flow,853800000.0,853800000.0,NetCashProvidedByUsedInOperatingActivities,reported,True,True,correct
+VRSN,Information Technology,2023,capex,45800000.0,45800000.0,PaymentsToAcquirePropertyPlantAndEquipment,reported,True,True,correct
+VRSN,Information Technology,2023,shares_outstanding,100900000.0,100900000.0,dei:EntityCommonStockSharesOutstanding,reported,True,True,correct
+VRSN,Information Technology,2024,revenue,1557400000.0,1557400000.0,Revenues,reported,True,True,correct
+VRSN,Information Technology,2024,operating_income,1058200000.0,1058200000.0,OperatingIncomeLoss,reported,True,True,correct
+VRSN,Information Technology,2024,total_assets,1406500000.0,1406500000.0,Assets,reported,True,True,correct
+VRSN,Information Technology,2024,total_liabilities,3364400000.0,3364400000.0,Liabilities,reported,True,True,correct
+VRSN,Information Technology,2024,equity,-1957900000.0,-1957900000.0,StockholdersEquity,reported,True,True,correct
+VRSN,Information Technology,2024,cash,206700000.0,206700000.0,CashAndCashEquivalentsAtCarryingValue,reported,True,True,correct
+VRSN,Information Technology,2024,operating_cash_flow,902600000.0,902600000.0,NetCashProvidedByUsedInOperatingActivities,reported,True,True,correct
+VRSN,Information Technology,2024,capex,28100000.0,28100000.0,PaymentsToAcquirePropertyPlantAndEquipment,reported,True,True,correct
+VRSN,Information Technology,2024,shares_outstanding,95000000.0,94600000.0,dei:EntityCommonStockSharesOutstanding,reported,True,True,correct
+ADBE,Information Technology,2022,revenue,17606000000.0,17606000000.0,Revenues,reported,True,True,correct
+ADBE,Information Technology,2022,gross_profit,15441000000.0,15441000000.0,GrossProfit,reported,True,True,correct
+ADBE,Information Technology,2022,operating_income,6098000000.0,6098000000.0,OperatingIncomeLoss,reported,True,True,correct
+ADBE,Information Technology,2022,net_income,4756000000.0,4756000000.0,NetIncomeLoss,reported,True,True,correct
+ADBE,Information Technology,2022,total_assets,27165000000.0,27165000000.0,Assets,reported,True,True,correct
+ADBE,Information Technology,2022,total_liabilities,13114000000.0,13114000000.0,Liabilities,reported,True,True,correct
+ADBE,Information Technology,2022,equity,14051000000.0,14051000000.0,StockholdersEquity,reported,True,True,correct
+ADBE,Information Technology,2022,cash,4236000000.0,4236000000.0,CashAndCashEquivalentsAtCarryingValue,reported,True,True,correct
+ADBE,Information Technology,2022,total_debt,4129000000.0,4129000000.0,LongTermDebt+DebtCurrent,derived,True,True,correct
+ADBE,Information Technology,2022,operating_cash_flow,7838000000.0,7838000000.0,NetCashProvidedByUsedInOperatingActivities,reported,True,True,correct
+ADBE,Information Technology,2022,capex,442000000.0,442000000.0,PaymentsToAcquirePropertyPlantAndEquipment,reported,True,True,correct
+ADBE,Information Technology,2022,shares_outstanding,462000000.0,457800000.0,dei:EntityCommonStockSharesOutstanding,reported,False,True,other
+ADBE,Information Technology,2023,revenue,19409000000.0,19409000000.0,Revenues,reported,True,True,correct
+ADBE,Information Technology,2023,gross_profit,17055000000.0,17055000000.0,GrossProfit,reported,True,True,correct
+ADBE,Information Technology,2023,operating_income,6650000000.0,6650000000.0,OperatingIncomeLoss,reported,True,True,correct
+ADBE,Information Technology,2023,net_income,5428000000.0,5428000000.0,NetIncomeLoss,reported,True,True,correct
+ADBE,Information Technology,2023,total_assets,29779000000.0,29779000000.0,Assets,reported,True,True,correct
+ADBE,Information Technology,2023,total_liabilities,13261000000.0,13261000000.0,Liabilities,reported,True,True,correct
+ADBE,Information Technology,2023,equity,16518000000.0,16518000000.0,StockholdersEquity,reported,True,True,correct
+ADBE,Information Technology,2023,cash,7141000000.0,7141000000.0,CashAndCashEquivalentsAtCarryingValue,reported,True,True,correct
+ADBE,Information Technology,2023,total_debt,3634000000.0,3634000000.0,LongTermDebt+DebtCurrent,derived,True,True,correct
+ADBE,Information Technology,2023,operating_cash_flow,7302000000.0,7302000000.0,NetCashProvidedByUsedInOperatingActivities,reported,True,True,correct
+ADBE,Information Technology,2023,capex,360000000.0,360000000.0,PaymentsToAcquirePropertyPlantAndEquipment,reported,True,True,correct
+ADBE,Information Technology,2023,shares_outstanding,455000000.0,452000000.0,dei:EntityCommonStockSharesOutstanding,reported,False,True,other
+ADBE,Information Technology,2024,revenue,21505000000.0,21505000000.0,Revenues,reported,True,True,correct
+ADBE,Information Technology,2024,gross_profit,19147000000.0,19147000000.0,GrossProfit,reported,True,True,correct
+ADBE,Information Technology,2024,operating_income,6741000000.0,6741000000.0,OperatingIncomeLoss,reported,True,True,correct
+ADBE,Information Technology,2024,net_income,5560000000.0,5560000000.0,NetIncomeLoss,reported,True,True,correct
+ADBE,Information Technology,2024,total_assets,30230000000.0,30230000000.0,Assets,reported,True,True,correct
+ADBE,Information Technology,2024,total_liabilities,16125000000.0,16125000000.0,Liabilities,reported,True,True,correct
+ADBE,Information Technology,2024,equity,14105000000.0,14105000000.0,StockholdersEquity,reported,True,True,correct
+ADBE,Information Technology,2024,cash,7613000000.0,7613000000.0,CashAndCashEquivalentsAtCarryingValue,reported,True,True,correct
+ADBE,Information Technology,2024,total_debt,5628000000.0,5628000000.0,LongTermDebt+DebtCurrent,derived,True,True,correct
+ADBE,Information Technology,2024,operating_cash_flow,8056000000.0,8056000000.0,NetCashProvidedByUsedInOperatingActivities,reported,True,True,correct
+ADBE,Information Technology,2024,capex,183000000.0,183000000.0,PaymentsToAcquirePropertyPlantAndEquipment,reported,True,True,correct
+ADBE,Information Technology,2024,shares_outstanding,441000000.0,435300000.0,dei:EntityCommonStockSharesOutstanding,reported,False,False,other
+CTSH,Information Technology,2022,revenue,19428000000.0,19428000000.0,Revenues,reported,True,True,correct
+CTSH,Information Technology,2022,operating_income,2968000000.0,2968000000.0,OperatingIncomeLoss,reported,True,True,correct
+CTSH,Information Technology,2022,net_income,2290000000.0,2290000000.0,NetIncomeLoss,reported,True,True,correct
+CTSH,Information Technology,2022,total_assets,17852000000.0,17852000000.0,Assets,reported,True,True,correct
+CTSH,Information Technology,2022,total_liabilities,5543000000.0,5543000000.0,Liabilities,reported,True,True,correct
+CTSH,Information Technology,2022,equity,12309000000.0,12309000000.0,StockholdersEquity,reported,True,True,correct
+CTSH,Information Technology,2022,cash,2191000000.0,2191000000.0,CashAndCashEquivalentsAtCarryingValue,reported,True,True,correct
+CTSH,Information Technology,2022,total_debt,646000000.0,646000000.0,LongTermDebt+DebtCurrent,derived,True,True,correct
+CTSH,Information Technology,2022,operating_cash_flow,2568000000.0,2568000000.0,NetCashProvidedByUsedInOperatingActivities,reported,True,True,correct
+CTSH,Information Technology,2022,capex,332000000.0,332000000.0,PaymentsToAcquirePropertyPlantAndEquipment,reported,True,True,correct
+CTSH,Information Technology,2022,shares_outstanding,509294618.0,509294618.0,dei:EntityCommonStockSharesOutstanding,reported,True,True,correct
+CTSH,Information Technology,2023,revenue,19353000000.0,19353000000.0,Revenues,reported,True,True,correct
+CTSH,Information Technology,2023,operating_income,2689000000.0,2689000000.0,OperatingIncomeLoss,reported,True,True,correct
+CTSH,Information Technology,2023,net_income,2126000000.0,2126000000.0,NetIncomeLoss,reported,True,True,correct
+CTSH,Information Technology,2023,total_assets,18483000000.0,18483000000.0,Assets,reported,True,True,correct
+CTSH,Information Technology,2023,total_liabilities,5256000000.0,5256000000.0,Liabilities,reported,True,True,correct
+CTSH,Information Technology,2023,equity,13227000000.0,13227000000.0,StockholdersEquity,reported,True,True,correct
+CTSH,Information Technology,2023,cash,2621000000.0,2621000000.0,CashAndCashEquivalentsAtCarryingValue,reported,True,True,correct
+CTSH,Information Technology,2023,total_debt,639000000.0,639000000.0,LongTermDebt+DebtCurrent,derived,True,True,correct
+CTSH,Information Technology,2023,operating_cash_flow,2330000000.0,2330000000.0,NetCashProvidedByUsedInOperatingActivities,reported,True,True,correct
+CTSH,Information Technology,2023,capex,317000000.0,317000000.0,PaymentsToAcquirePropertyPlantAndEquipment,reported,True,True,correct
+CTSH,Information Technology,2023,shares_outstanding,498000000.0,497842032.0,dei:EntityCommonStockSharesOutstanding,reported,True,True,correct
+CTSH,Information Technology,2024,revenue,19736000000.0,19736000000.0,Revenues,reported,True,True,correct
+CTSH,Information Technology,2024,operating_income,2892000000.0,2892000000.0,OperatingIncomeLoss,reported,True,True,correct
+CTSH,Information Technology,2024,net_income,2240000000.0,2240000000.0,NetIncomeLoss,reported,True,True,correct
+CTSH,Information Technology,2024,total_assets,19966000000.0,19966000000.0,Assets,reported,True,True,correct
+CTSH,Information Technology,2024,total_liabilities,5558000000.0,5558000000.0,Liabilities,reported,True,True,correct
+CTSH,Information Technology,2024,equity,14408000000.0,14408000000.0,StockholdersEquity,reported,True,True,correct
+CTSH,Information Technology,2024,cash,2231000000.0,2231000000.0,CashAndCashEquivalentsAtCarryingValue,reported,True,True,correct
+CTSH,Information Technology,2024,total_debt,908000000.0,908000000.0,LongTermDebt+DebtCurrent,derived,True,True,correct
+CTSH,Information Technology,2024,operating_cash_flow,2124000000.0,2124000000.0,NetCashProvidedByUsedInOperatingActivities,reported,True,True,correct
+CTSH,Information Technology,2024,capex,297000000.0,297000000.0,PaymentsToAcquirePropertyPlantAndEquipment,reported,True,True,correct
+CTSH,Information Technology,2024,shares_outstanding,494615514.0,494615514.0,dei:EntityCommonStockSharesOutstanding,reported,True,True,correct
+SNPS,Information Technology,2022,revenue,5081542000.0,5081542000.0,Revenues,reported,True,True,correct
+SNPS,Information Technology,2022,gross_profit,4017845000.0,4017845000.0,GrossProfit,reported,True,True,correct
+SNPS,Information Technology,2022,operating_income,1162038000.0,1162038000.0,OperatingIncomeLoss,reported,True,True,correct
+SNPS,Information Technology,2022,net_income,984594000.0,984594000.0,NetIncomeLoss,reported,True,True,correct
+SNPS,Information Technology,2022,total_assets,9418087000.0,9418087000.0,Assets,reported,True,True,correct
+SNPS,Information Technology,2022,total_liabilities,3858897000.0,3858897000.0,Liabilities,reported,True,True,correct
+SNPS,Information Technology,2022,equity,5515725000.0,5515725000.0,StockholdersEquity,reported,True,True,correct
+SNPS,Information Technology,2022,cash,1417608000.0,1417608000.0,CashAndCashEquivalentsAtCarryingValue,reported,True,True,correct
+SNPS,Information Technology,2022,total_debt,20824000.0,20824000.0,LongTermDebt+DebtCurrent,derived,True,True,correct
+SNPS,Information Technology,2022,operating_cash_flow,1738900000.0,1738900000.0,NetCashProvidedByUsedInOperatingActivities,reported,True,True,correct
+SNPS,Information Technology,2022,capex,136589000.0,136589000.0,PaymentsToAcquirePropertyPlantAndEquipment,reported,True,True,correct
+SNPS,Information Technology,2022,shares_outstanding,152375.0,152417194.0,dei:EntityCommonStockSharesOutstanding,reported,False,False,scale
+SNPS,Information Technology,2023,revenue,5842619000.0,5842619000.0,RevenueFromContractWithCustomerExcludingAssessedTax,reported,True,True,correct
+SNPS,Information Technology,2023,gross_profit,4620426000.0,4620426000.0,GrossProfit,reported,True,True,correct
+SNPS,Information Technology,2023,operating_income,1269259000.0,1269259000.0,OperatingIncomeLoss,reported,True,True,correct
+SNPS,Information Technology,2023,net_income,1229888000.0,1229888000.0,NetIncomeLoss,reported,True,True,correct
+SNPS,Information Technology,2023,total_assets,10333131000.0,10333131000.0,Assets,reported,True,True,correct
+SNPS,Information Technology,2023,total_liabilities,4148830000.0,4148830000.0,Liabilities,reported,True,True,correct
+SNPS,Information Technology,2023,equity,6147308000.0,6147308000.0,StockholdersEquity,reported,True,True,correct
+SNPS,Information Technology,2023,cash,1438913000.0,1438913000.0,CashAndCashEquivalentsAtCarryingValue,reported,True,True,correct
+SNPS,Information Technology,2023,total_debt,18078000.0,18078000.0,LongTermDebt+DebtCurrent,derived,True,True,correct
+SNPS,Information Technology,2023,operating_cash_flow,1703274000.0,1703274000.0,NetCashProvidedByUsedInOperatingActivities,reported,True,True,correct
+SNPS,Information Technology,2023,capex,189618000.0,189618000.0,PaymentsToAcquirePropertyPlantAndEquipment,reported,True,True,correct
+SNPS,Information Technology,2023,shares_outstanding,152053000.0,151986878.0,dei:EntityCommonStockSharesOutstanding,reported,True,True,correct
+SNPS,Information Technology,2024,revenue,6127436000.0,6127436000.0,RevenueFromContractWithCustomerExcludingAssessedTax,reported,True,True,correct
+SNPS,Information Technology,2024,gross_profit,4882147000.0,4882147000.0,GrossProfit,reported,True,True,correct
+SNPS,Information Technology,2024,operating_income,1355711000.0,1355711000.0,OperatingIncomeLoss,reported,True,True,correct
+SNPS,Information Technology,2024,net_income,2263380000.0,2263380000.0,NetIncomeLoss,reported,True,True,correct
+SNPS,Information Technology,2024,total_assets,13073561000.0,13073561000.0,Assets,reported,True,True,correct
+SNPS,Information Technology,2024,total_liabilities,4050355000.0,4050355000.0,Liabilities,reported,True,True,correct
+SNPS,Information Technology,2024,equity,8990702000.0,8990702000.0,StockholdersEquity,reported,True,True,correct
+SNPS,Information Technology,2024,cash,3896532000.0,3896532000.0,CashAndCashEquivalentsAtCarryingValue,reported,True,True,correct
+SNPS,Information Technology,2024,total_debt,15601000.0,15601000.0,LongTermDebt+DebtCurrent,derived,True,True,correct
+SNPS,Information Technology,2024,operating_cash_flow,1407029000.0,1407029000.0,NetCashProvidedByUsedInOperatingActivities,reported,True,True,correct
+SNPS,Information Technology,2024,capex,123161000.0,123161000.0,PaymentsToAcquirePropertyPlantAndEquipment,reported,True,True,correct
+SNPS,Information Technology,2024,shares_outstanding,154112.0,154578449.0,dei:EntityCommonStockSharesOutstanding,reported,False,False,scale
+HPQ,Information Technology,2022,revenue,62983000000.0,62983000000.0,Revenues,reported,True,True,correct
+HPQ,Information Technology,2022,operating_income,4676000000.0,4676000000.0,OperatingIncomeLoss,reported,True,True,correct
+HPQ,Information Technology,2022,net_income,3203000000.0,3203000000.0,NetIncomeLoss,reported,True,True,correct
+HPQ,Information Technology,2022,total_assets,38587000000.0,38587000000.0,Assets,reported,True,True,correct
+HPQ,Information Technology,2022,total_liabilities,41505000000.0,41505000000.0,LiabilitiesAndStockholdersEquity-Equity,derived,True,True,correct
+HPQ,Information Technology,2022,equity,-2918000000.0,-2918000000.0,StockholdersEquity,reported,True,True,correct
+HPQ,Information Technology,2022,cash,3145000000.0,3145000000.0,CashAndCashEquivalentsAtCarryingValue,reported,True,True,correct
+HPQ,Information Technology,2022,total_debt,11014000000.0,11014000000.0,LongTermDebt+DebtCurrent,derived,True,True,correct
+HPQ,Information Technology,2022,operating_cash_flow,4463000000.0,4463000000.0,NetCashProvidedByUsedInOperatingActivities,reported,True,True,correct
+HPQ,Information Technology,2022,capex,791000000.0,791000000.0,PaymentsToAcquireProductiveAssets,reported,True,True,correct
+HPQ,Information Technology,2022,shares_outstanding,980000000.0,982145796.0,dei:EntityCommonStockSharesOutstanding,reported,False,True,other
+HPQ,Information Technology,2023,revenue,53718000000.0,53718000000.0,Revenues,reported,True,True,correct
+HPQ,Information Technology,2023,operating_income,3456000000.0,3456000000.0,OperatingIncomeLoss,reported,True,True,correct
+HPQ,Information Technology,2023,net_income,3263000000.0,3263000000.0,NetIncomeLoss,reported,True,True,correct
+HPQ,Information Technology,2023,total_assets,37004000000.0,37004000000.0,Assets,reported,True,True,correct
+HPQ,Information Technology,2023,total_liabilities,38073000000.0,38073000000.0,LiabilitiesAndStockholdersEquity-Equity,derived,True,True,correct
+HPQ,Information Technology,2023,equity,-1069000000.0,-1069000000.0,StockholdersEquity,reported,True,True,correct
+HPQ,Information Technology,2023,cash,3232000000.0,3107000000.0,CashAndCashEquivalentsAtCarryingValue,reported,False,False,wrong concept
+HPQ,Information Technology,2023,total_debt,9484000000.0,9484000000.0,LongTermDebt+DebtCurrent,derived,True,True,correct
+HPQ,Information Technology,2023,operating_cash_flow,3571000000.0,3571000000.0,NetCashProvidedByUsedInOperatingActivities,reported,True,True,correct
+HPQ,Information Technology,2023,capex,609000000.0,609000000.0,PaymentsToAcquireProductiveAssets,reported,True,True,correct
+HPQ,Information Technology,2023,shares_outstanding,989000000.0,990902449.0,dei:EntityCommonStockSharesOutstanding,reported,False,True,other
+HPQ,Information Technology,2024,revenue,53559000000.0,53559000000.0,Revenues,reported,True,True,correct
+HPQ,Information Technology,2024,gross_profit,11818000000.0,11818000000.0,GrossProfit,reported,True,True,correct
+HPQ,Information Technology,2024,operating_income,3818000000.0,3818000000.0,OperatingIncomeLoss,reported,True,True,correct
+HPQ,Information Technology,2024,net_income,2775000000.0,2775000000.0,NetIncomeLoss,reported,True,True,correct
+HPQ,Information Technology,2024,total_assets,39909000000.0,39909000000.0,Assets,reported,True,True,correct
+HPQ,Information Technology,2024,total_liabilities,41232000000.0,41232000000.0,LiabilitiesAndStockholdersEquity-Equity,derived,True,True,correct
+HPQ,Information Technology,2024,equity,-1323000000.0,-1323000000.0,StockholdersEquity,reported,True,True,correct
+HPQ,Information Technology,2024,cash,3253000000.0,3238000000.0,CashAndCashEquivalentsAtCarryingValue,reported,False,True,wrong concept
+HPQ,Information Technology,2024,total_debt,9669000000.0,9669000000.0,LongTermDebt+DebtCurrent,derived,True,True,correct
+HPQ,Information Technology,2024,operating_cash_flow,3749000000.0,3749000000.0,NetCashProvidedByUsedInOperatingActivities,reported,True,True,correct
+HPQ,Information Technology,2024,capex,592000000.0,592000000.0,PaymentsToAcquireProductiveAssets,reported,True,True,correct
+HPQ,Information Technology,2024,shares_outstanding,939000000.0,937797736.0,dei:EntityCommonStockSharesOutstanding,reported,False,True,other
+BAX,Health Care,2022,revenue,15113000000.0,15113000000.0,RevenueFromContractWithCustomerExcludingAssessedTax,reported,True,True,correct
+BAX,Health Care,2022,gross_profit,5397000000.0,5397000000.0,GrossProfit,reported,True,True,correct
+BAX,Health Care,2022,operating_income,-1943000000.0,-1943000000.0,OperatingIncomeLoss,reported,True,True,correct
+BAX,Health Care,2022,net_income,-2433000000.0,-2433000000.0,NetIncomeLoss,reported,True,True,correct
+BAX,Health Care,2022,total_assets,28287000000.0,28287000000.0,Assets,reported,True,True,correct
+BAX,Health Care,2022,total_liabilities,22392000000.0,22392000000.0,Liabilities,reported,True,True,correct
+BAX,Health Care,2022,equity,5833000000.0,5833000000.0,StockholdersEquity,reported,True,True,correct
+BAX,Health Care,2022,cash,1718000000.0,1718000000.0,CashAndCashEquivalentsAtCarryingValue,reported,True,True,correct
+BAX,Health Care,2022,total_debt,1404000000.0,17001000000.0,LongTermDebt+DebtCurrent,derived,False,False,other
+BAX,Health Care,2022,operating_cash_flow,1211000000.0,1211000000.0,NetCashProvidedByUsedInOperatingActivities,reported,True,True,correct
+BAX,Health Care,2022,capex,679000000.0,679000000.0,PaymentsToAcquireProductiveAssets,reported,True,True,correct
+BAX,Health Care,2022,shares_outstanding,504672166.0,504672166.0,dei:EntityCommonStockSharesOutstanding,reported,True,True,correct
+BAX,Health Care,2023,revenue,14813000000.0,14813000000.0,RevenueFromContractWithCustomerExcludingAssessedTax,reported,True,True,correct
+BAX,Health Care,2023,gross_profit,4975000000.0,4975000000.0,GrossProfit,reported,True,True,correct
+BAX,Health Care,2023,operating_income,390000000.0,390000000.0,OperatingIncomeLoss,reported,True,True,correct
+BAX,Health Care,2023,net_income,2656000000.0,2656000000.0,NetIncomeLoss,reported,True,True,correct
+BAX,Health Care,2023,total_assets,28276000000.0,28276000000.0,Assets,reported,True,True,correct
+BAX,Health Care,2023,total_liabilities,19808000000.0,19808000000.0,Liabilities,reported,True,True,correct
+BAX,Health Care,2023,equity,8402000000.0,8402000000.0,StockholdersEquity,reported,True,True,correct
+BAX,Health Care,2023,cash,3194000000.0,3194000000.0,CashAndCashEquivalentsAtCarryingValue,reported,True,True,correct
+BAX,Health Care,2023,total_debt,13798000000.0,13855000000.0,LongTermDebt+DebtCurrent,derived,False,True,other
+BAX,Health Care,2023,operating_cash_flow,1726000000.0,1726000000.0,NetCashProvidedByUsedInOperatingActivities,reported,True,True,correct
+BAX,Health Care,2023,capex,692000000.0,692000000.0,PaymentsToAcquireProductiveAssets,reported,True,True,correct
+BAX,Health Care,2023,shares_outstanding,507827437.0,507827437.0,dei:EntityCommonStockSharesOutstanding,reported,True,True,correct
+BAX,Health Care,2024,revenue,10636000000.0,10636000000.0,RevenueFromContractWithCustomerExcludingAssessedTax,reported,True,True,correct
+BAX,Health Care,2024,gross_profit,3984000000.0,3984000000.0,GrossProfit,reported,True,True,correct
+BAX,Health Care,2024,operating_income,14000000.0,14000000.0,OperatingIncomeLoss,reported,True,True,correct
+BAX,Health Care,2024,net_income,-649000000.0,-649000000.0,NetIncomeLoss,reported,True,True,correct
+BAX,Health Care,2024,total_assets,25782000000.0,25782000000.0,Assets,reported,True,True,correct
+BAX,Health Care,2024,total_liabilities,18758000000.0,18758000000.0,Liabilities,reported,True,True,correct
+BAX,Health Care,2024,equity,6964000000.0,6964000000.0,StockholdersEquity,reported,True,True,correct
+BAX,Health Care,2024,cash,1764000000.0,1764000000.0,CashAndCashEquivalentsAtCarryingValue,reported,True,True,correct
+BAX,Health Care,2024,total_debt,2752000000.0,15306000000.0,LongTermDebt+DebtCurrent,derived,False,False,other
+BAX,Health Care,2024,operating_cash_flow,1019000000.0,1019000000.0,NetCashProvidedByUsedInOperatingActivities,reported,True,True,correct
+BAX,Health Care,2024,capex,446000000.0,446000000.0,PaymentsToAcquireProductiveAssets,reported,True,True,correct
+BAX,Health Care,2024,shares_outstanding,511624996.0,511624996.0,dei:EntityCommonStockSharesOutstanding,reported,True,True,correct
+A,Health Care,2022,revenue,6848000000.0,6848000000.0,RevenueFromContractWithCustomerExcludingAssessedTax,reported,True,True,correct
+A,Health Care,2022,operating_income,1618000000.0,1618000000.0,OperatingIncomeLoss,reported,True,True,correct
+A,Health Care,2022,net_income,1254000000.0,1254000000.0,NetIncomeLoss,reported,True,True,correct
+A,Health Care,2022,total_assets,10532000000.0,10532000000.0,Assets,reported,True,True,correct
+A,Health Care,2022,total_liabilities,5227000000.0,5227000000.0,Liabilities,reported,True,True,correct
+A,Health Care,2022,equity,5305000000.0,5305000000.0,StockholdersEquity,reported,True,True,correct
+A,Health Care,2022,cash,1053000000.0,1053000000.0,CashAndCashEquivalentsAtCarryingValue,reported,True,True,correct
+A,Health Care,2022,total_debt,2769000000.0,2769000000.0,LongTermDebt+DebtCurrent,derived,True,True,correct
+A,Health Care,2022,operating_cash_flow,1312000000.0,1312000000.0,NetCashProvidedByUsedInOperatingActivities,reported,True,True,correct
+A,Health Care,2022,capex,291000000.0,291000000.0,PaymentsToAcquirePropertyPlantAndEquipment,reported,True,True,correct
+A,Health Care,2022,shares_outstanding,295000000.0,296072040.0,dei:EntityCommonStockSharesOutstanding,reported,False,True,other
+A,Health Care,2023,revenue,6833000000.0,6833000000.0,RevenueFromContractWithCustomerExcludingAssessedTax,reported,True,True,correct
+A,Health Care,2023,operating_income,1350000000.0,1350000000.0,OperatingIncomeLoss,reported,True,True,correct
+A,Health Care,2023,net_income,1240000000.0,1240000000.0,NetIncomeLoss,reported,True,True,correct
+A,Health Care,2023,total_assets,10763000000.0,10763000000.0,Assets,reported,True,True,correct
+A,Health Care,2023,total_liabilities,4918000000.0,4918000000.0,Liabilities,reported,True,True,correct
+A,Health Care,2023,equity,5845000000.0,5845000000.0,StockholdersEquity,reported,True,True,correct
+A,Health Care,2023,cash,1590000000.0,1590000000.0,CashAndCashEquivalentsAtCarryingValue,reported,True,True,correct
+A,Health Care,2023,total_debt,2735000000.0,2735000000.0,LongTermDebt+DebtCurrent,derived,True,True,correct
+A,Health Care,2023,operating_cash_flow,1772000000.0,1772000000.0,NetCashProvidedByUsedInOperatingActivities,reported,True,True,correct
+A,Health Care,2023,capex,298000000.0,298000000.0,PaymentsToAcquirePropertyPlantAndEquipment,reported,True,True,correct
+A,Health Care,2023,shares_outstanding,292123241.0,293004102.0,dei:EntityCommonStockSharesOutstanding,reported,False,True,other
+A,Health Care,2024,revenue,6510000000.0,6510000000.0,RevenueFromContractWithCustomerExcludingAssessedTax,reported,True,True,correct
+A,Health Care,2024,operating_income,1488000000.0,1488000000.0,OperatingIncomeLoss,reported,True,True,correct
+A,Health Care,2024,net_income,1289000000.0,1289000000.0,NetIncomeLoss,reported,True,True,correct
+A,Health Care,2024,total_assets,11846000000.0,11846000000.0,Assets,reported,True,True,correct
+A,Health Care,2024,total_liabilities,5948000000.0,5948000000.0,Liabilities,reported,True,True,correct
+A,Health Care,2024,equity,5898000000.0,5898000000.0,StockholdersEquity,reported,True,True,correct
+A,Health Care,2024,cash,1329000000.0,1329000000.0,CashAndCashEquivalentsAtCarryingValue,reported,True,True,correct
+A,Health Care,2024,total_debt,3390000000.0,3390000000.0,LongTermDebt+DebtCurrent,derived,True,True,correct
+A,Health Care,2024,operating_cash_flow,1751000000.0,1751000000.0,NetCashProvidedByUsedInOperatingActivities,reported,True,True,correct
+A,Health Care,2024,capex,378000000.0,378000000.0,PaymentsToAcquirePropertyPlantAndEquipment,reported,True,True,correct
+A,Health Care,2024,shares_outstanding,285193011.0,285595302.0,dei:EntityCommonStockSharesOutstanding,reported,False,True,other
+UNH,Health Care,2022,revenue,324162000000.0,324162000000.0,Revenues,reported,True,True,correct
+UNH,Health Care,2022,operating_income,28435000000.0,28435000000.0,OperatingIncomeLoss,reported,True,True,correct
+UNH,Health Care,2022,net_income,20120000000.0,20120000000.0,NetIncomeLoss,reported,True,True,correct
+UNH,Health Care,2022,total_assets,245705000000.0,245705000000.0,Assets,reported,True,True,correct
+UNH,Health Care,2022,total_liabilities,159358000000.0,159358000000.0,Liabilities,reported,True,True,correct
+UNH,Health Care,2022,cash,23365000000.0,23365000000.0,CashAndCashEquivalentsAtCarryingValue,reported,True,True,correct
+UNH,Health Care,2022,total_debt,57623000000.0,57623000000.0,LongTermDebt+DebtCurrent,derived,True,True,correct
+UNH,Health Care,2022,operating_cash_flow,26206000000.0,26206000000.0,NetCashProvidedByUsedInOperatingActivities,reported,True,True,correct
+UNH,Health Care,2022,capex,2802000000.0,2802000000.0,PaymentsToAcquirePropertyPlantAndEquipment,reported,True,True,correct
+UNH,Health Care,2022,shares_outstanding,932846602.0,932846602.0,dei:EntityCommonStockSharesOutstanding,reported,True,True,correct
+UNH,Health Care,2023,revenue,371622000000.0,371622000000.0,Revenues,reported,True,True,correct
+UNH,Health Care,2023,operating_income,32358000000.0,32358000000.0,OperatingIncomeLoss,reported,True,True,correct
+UNH,Health Care,2023,net_income,22381000000.0,22381000000.0,NetIncomeLoss,reported,True,True,correct
+UNH,Health Care,2023,total_assets,273720000000.0,273720000000.0,Assets,reported,True,True,correct
+UNH,Health Care,2023,total_liabilities,174801000000.0,174801000000.0,Liabilities,reported,True,True,correct
+UNH,Health Care,2023,cash,25427000000.0,25427000000.0,CashAndCashEquivalentsAtCarryingValue,reported,True,True,correct
+UNH,Health Care,2023,total_debt,62537000000.0,62537000000.0,LongTermDebt+DebtCurrent,derived,True,True,correct
+UNH,Health Care,2023,operating_cash_flow,29068000000.0,29068000000.0,NetCashProvidedByUsedInOperatingActivities,reported,True,True,correct
+UNH,Health Care,2023,capex,3386000000.0,3386000000.0,PaymentsToAcquirePropertyPlantAndEquipment,reported,True,True,correct
+UNH,Health Care,2023,shares_outstanding,924000000.0,921934109.0,dei:EntityCommonStockSharesOutstanding,reported,False,True,other
+UNH,Health Care,2024,revenue,400278000000.0,400278000000.0,Revenues,reported,True,True,correct
+UNH,Health Care,2024,operating_income,32287000000.0,32287000000.0,OperatingIncomeLoss,reported,True,True,correct
+UNH,Health Care,2024,net_income,14405000000.0,14405000000.0,NetIncomeLoss,reported,True,True,correct
+UNH,Health Care,2024,total_assets,298278000000.0,298278000000.0,Assets,reported,True,True,correct
+UNH,Health Care,2024,total_liabilities,195687000000.0,195687000000.0,Liabilities,reported,True,True,correct
+UNH,Health Care,2024,cash,25312000000.0,25312000000.0,CashAndCashEquivalentsAtCarryingValue,reported,True,True,correct
+UNH,Health Care,2024,total_debt,76904000000.0,76904000000.0,LongTermDebt+DebtCurrent,derived,True,True,correct
+UNH,Health Care,2024,operating_cash_flow,24204000000.0,24204000000.0,NetCashProvidedByUsedInOperatingActivities,reported,True,True,correct
+UNH,Health Care,2024,capex,3499000000.0,3499000000.0,PaymentsToAcquirePropertyPlantAndEquipment,reported,True,True,correct
+UNH,Health Care,2024,shares_outstanding,914712333.0,914712333.0,dei:EntityCommonStockSharesOutstanding,reported,True,True,correct
+AMGN,Health Care,2022,revenue,26323000000.0,26323000000.0,RevenueFromContractWithCustomerIncludingAssessedTax,reported,True,True,correct
+AMGN,Health Care,2022,operating_income,9566000000.0,9566000000.0,OperatingIncomeLoss,reported,True,True,correct
+AMGN,Health Care,2022,net_income,6552000000.0,6552000000.0,NetIncomeLoss,reported,True,True,correct
+AMGN,Health Care,2022,total_assets,65121000000.0,65121000000.0,Assets,reported,True,True,correct
+AMGN,Health Care,2022,total_liabilities,61460000000.0,61460000000.0,LiabilitiesAndStockholdersEquity-Equity,derived,True,True,correct
+AMGN,Health Care,2022,equity,3661000000.0,3661000000.0,StockholdersEquity,reported,True,True,correct
+AMGN,Health Care,2022,cash,7629000000.0,7629000000.0,CashAndCashEquivalentsAtCarryingValue,reported,True,True,correct
+AMGN,Health Care,2022,total_debt,38945000000.0,38945000000.0,LongTermDebt+DebtCurrent,derived,True,True,correct
+AMGN,Health Care,2022,operating_cash_flow,9721000000.0,9721000000.0,NetCashProvidedByUsedInOperatingActivities,reported,True,True,correct
+AMGN,Health Care,2022,capex,936000000.0,936000000.0,PaymentsToAcquirePropertyPlantAndEquipment,reported,True,True,correct
+AMGN,Health Care,2022,shares_outstanding,533976237.99999994,533976238.0,dei:EntityCommonStockSharesOutstanding,reported,True,True,correct
+AMGN,Health Care,2023,revenue,28190000000.0,28190000000.0,RevenueFromContractWithCustomerExcludingAssessedTax,reported,True,True,correct
+AMGN,Health Care,2023,operating_income,7897000000.0,7897000000.0,OperatingIncomeLoss,reported,True,True,correct
+AMGN,Health Care,2023,net_income,6717000000.0,6717000000.0,NetIncomeLoss,reported,True,True,correct
+AMGN,Health Care,2023,total_assets,97154000000.0,97154000000.0,Assets,reported,True,True,correct
+AMGN,Health Care,2023,total_liabilities,90922000000.0,90922000000.0,LiabilitiesAndStockholdersEquity-Equity,derived,True,True,correct
+AMGN,Health Care,2023,equity,6232000000.0,6232000000.0,StockholdersEquity,reported,True,True,correct
+AMGN,Health Care,2023,cash,10944000000.0,10944000000.0,CashAndCashEquivalentsAtCarryingValue,reported,True,True,correct
+AMGN,Health Care,2023,total_debt,64613000000.0,64613000000.0,LongTermDebt+DebtCurrent,derived,True,True,correct
+AMGN,Health Care,2023,operating_cash_flow,8471000000.0,8471000000.0,NetCashProvidedByUsedInOperatingActivities,reported,True,True,correct
+AMGN,Health Care,2023,capex,1112000000.0,1112000000.0,PaymentsToAcquirePropertyPlantAndEquipment,reported,True,True,correct
+AMGN,Health Care,2023,shares_outstanding,535400000.0,535918901.0,dei:EntityCommonStockSharesOutstanding,reported,True,True,correct
+AMGN,Health Care,2024,revenue,33424000000.0,33424000000.0,RevenueFromContractWithCustomerExcludingAssessedTax,reported,True,True,correct
+AMGN,Health Care,2024,operating_income,7258000000.0,7258000000.0,OperatingIncomeLoss,reported,True,True,correct
+AMGN,Health Care,2024,net_income,4090000000.0,4090000000.0,NetIncomeLoss,reported,True,True,correct
+AMGN,Health Care,2024,total_assets,91839000000.0,91839000000.0,Assets,reported,True,True,correct
+AMGN,Health Care,2024,total_liabilities,85962000000.0,85962000000.0,LiabilitiesAndStockholdersEquity-Equity,derived,True,True,correct
+AMGN,Health Care,2024,equity,5877000000.0,5877000000.0,StockholdersEquity,reported,True,True,correct
+AMGN,Health Care,2024,cash,11973000000.0,11973000000.0,CashAndCashEquivalentsAtCarryingValue,reported,True,True,correct
+AMGN,Health Care,2024,total_debt,60099000000.0,60099000000.0,LongTermDebt+DebtCurrent,derived,True,True,correct
+AMGN,Health Care,2024,operating_cash_flow,11490000000.0,11490000000.0,NetCashProvidedByUsedInOperatingActivities,reported,True,True,correct
+AMGN,Health Care,2024,capex,1096000000.0,1096000000.0,PaymentsToAcquirePropertyPlantAndEquipment,reported,True,True,correct
+AMGN,Health Care,2024,shares_outstanding,536900000.0,537204943.0,dei:EntityCommonStockSharesOutstanding,reported,True,True,correct
+GILD,Health Care,2022,revenue,27281000000.0,27281000000.0,RevenueFromContractWithCustomerExcludingAssessedTax,reported,True,True,correct
+GILD,Health Care,2022,operating_income,7330000000.0,7330000000.0,OperatingIncomeLoss,reported,True,True,correct
+GILD,Health Care,2022,net_income,4592000000.0,4592000000.0,NetIncomeLoss,reported,True,True,correct
+GILD,Health Care,2022,total_assets,63171000000.0,63171000000.0,Assets,reported,True,True,correct
+GILD,Health Care,2022,total_liabilities,41962000000.0,41962000000.0,LiabilitiesAndStockholdersEquity-Equity,derived,True,True,correct
+GILD,Health Care,2022,equity,21240000000.0,21240000000.0,StockholdersEquity,reported,True,True,correct
+GILD,Health Care,2022,cash,5412000000.0,5412000000.0,CashAndCashEquivalentsAtCarryingValue,reported,True,True,correct
+GILD,Health Care,2022,total_debt,25230000000.0,25230000000.0,LongTermDebt+DebtCurrent,derived,True,True,correct
+GILD,Health Care,2022,operating_cash_flow,9072000000.0,9072000000.0,NetCashProvidedByUsedInOperatingActivities,reported,True,True,correct
+GILD,Health Care,2022,capex,728000000.0,728000000.0,PaymentsToAcquirePropertyPlantAndEquipment,reported,True,True,correct
+GILD,Health Care,2022,shares_outstanding,1247000000.0,1247105154.0,dei:EntityCommonStockSharesOutstanding,reported,True,True,correct
+GILD,Health Care,2023,revenue,27116000000.0,27116000000.0,RevenueFromContractWithCustomerExcludingAssessedTax,reported,True,True,correct
+GILD,Health Care,2023,operating_income,7605000000.0,7605000000.0,OperatingIncomeLoss,reported,True,True,correct
+GILD,Health Care,2023,net_income,5665000000.0,5665000000.0,NetIncomeLoss,reported,True,True,correct
+GILD,Health Care,2023,total_assets,62125000000.0,62125000000.0,Assets,reported,True,True,correct
+GILD,Health Care,2023,total_liabilities,39376000000.0,39376000000.0,LiabilitiesAndStockholdersEquity-Equity,derived,True,True,correct
+GILD,Health Care,2023,equity,22833000000.0,22833000000.0,StockholdersEquity,reported,True,True,correct
+GILD,Health Care,2023,total_debt,25987000000.0,24987000000.0,LongTermDebt+DebtCurrent,derived,False,False,other
+GILD,Health Care,2023,operating_cash_flow,8006000000.0,8006000000.0,NetCashProvidedByUsedInOperatingActivities,reported,True,True,correct
+GILD,Health Care,2023,capex,585000000.0,585000000.0,PaymentsToAcquirePropertyPlantAndEquipment,reported,True,True,correct
+GILD,Health Care,2023,shares_outstanding,1246000000.0,1245774616.0,dei:EntityCommonStockSharesOutstanding,reported,True,True,correct
+GILD,Health Care,2024,revenue,28754000000.0,28754000000.0,RevenueFromContractWithCustomerExcludingAssessedTax,reported,True,True,correct
+GILD,Health Care,2024,operating_income,1662000000.0,1662000000.0,OperatingIncomeLoss,reported,True,True,correct
+GILD,Health Care,2024,net_income,480000000.0,480000000.0,NetIncomeLoss,reported,True,True,correct
+GILD,Health Care,2024,total_assets,58995000000.0,58995000000.0,Assets,reported,True,True,correct
+GILD,Health Care,2024,total_liabilities,39749000000.0,39749000000.0,LiabilitiesAndStockholdersEquity-Equity,derived,True,True,correct
+GILD,Health Care,2024,equity,19330000000.0,19330000000.0,StockholdersEquity,reported,True,True,correct
+GILD,Health Care,2024,total_debt,26711000000.0,26711000000.0,LongTermDebt+DebtCurrent,derived,True,True,correct
+GILD,Health Care,2024,operating_cash_flow,10828000000.0,10828000000.0,NetCashProvidedByUsedInOperatingActivities,reported,True,True,correct
+GILD,Health Care,2024,capex,523000000.0,523000000.0,PaymentsToAcquirePropertyPlantAndEquipment,reported,True,True,correct
+GILD,Health Care,2024,shares_outstanding,1246000000.0,1245346062.0,dei:EntityCommonStockSharesOutstanding,reported,True,True,correct
+ABT,Health Care,2022,revenue,43653000000.0,43653000000.0,RevenueFromContractWithCustomerExcludingAssessedTax,reported,True,True,correct
+ABT,Health Care,2022,operating_income,8362000000.0,8362000000.0,OperatingIncomeLoss,reported,True,True,correct
+ABT,Health Care,2022,net_income,6933000000.0,6933000000.0,NetIncomeLoss,reported,True,True,correct
+ABT,Health Care,2022,total_assets,74438000000.0,74438000000.0,Assets,reported,True,True,correct
+ABT,Health Care,2022,total_liabilities,37533000000.0,37533000000.0,LiabilitiesAndStockholdersEquity-Equity,derived,True,True,correct
+ABT,Health Care,2022,equity,36686000000.0,36686000000.0,StockholdersEquity,reported,True,True,correct
+ABT,Health Care,2022,cash,9882000000.0,9882000000.0,CashAndCashEquivalentsAtCarryingValue,reported,True,True,correct
+ABT,Health Care,2022,total_debt,16773000000.0,16773000000.0,LongTermDebt+DebtCurrent,derived,True,True,correct
+ABT,Health Care,2022,operating_cash_flow,9581000000.0,9581000000.0,NetCashProvidedByUsedInOperatingActivities,reported,True,True,correct
+ABT,Health Care,2022,capex,1777000000.0,1777000000.0,PaymentsToAcquirePropertyPlantAndEquipment,reported,True,True,correct
+ABT,Health Care,2022,shares_outstanding,1737946233.0,1737946233.0,dei:EntityCommonStockSharesOutstanding,reported,True,True,correct
+ABT,Health Care,2023,revenue,40109000000.0,40109000000.0,RevenueFromContractWithCustomerExcludingAssessedTax,reported,True,True,correct
+ABT,Health Care,2023,operating_income,6478000000.0,6478000000.0,OperatingIncomeLoss,reported,True,True,correct
+ABT,Health Care,2023,net_income,5723000000.0,5723000000.0,NetIncomeLoss,reported,True,True,correct
+ABT,Health Care,2023,total_assets,73214000000.0,73214000000.0,Assets,reported,True,True,correct
+ABT,Health Care,2023,total_liabilities,34387000000.0,34387000000.0,LiabilitiesAndStockholdersEquity-Equity,derived,True,True,correct
+ABT,Health Care,2023,equity,38603000000.0,38603000000.0,StockholdersEquity,reported,True,True,correct
+ABT,Health Care,2023,cash,6896000000.0,6896000000.0,CashAndCashEquivalentsAtCarryingValue,reported,True,True,correct
+ABT,Health Care,2023,total_debt,14679000000.0,14679000000.0,LongTermDebt+DebtCurrent,derived,True,True,correct
+ABT,Health Care,2023,operating_cash_flow,7261000000.0,7261000000.0,NetCashProvidedByUsedInOperatingActivities,reported,True,True,correct
+ABT,Health Care,2023,capex,2202000000.0,2202000000.0,PaymentsToAcquirePropertyPlantAndEquipment,reported,True,True,correct
+ABT,Health Care,2023,shares_outstanding,1735184289.0,1735184289.0,dei:EntityCommonStockSharesOutstanding,reported,True,True,correct
+ABT,Health Care,2024,revenue,41950000000.0,41950000000.0,RevenueFromContractWithCustomerExcludingAssessedTax,reported,True,True,correct
+ABT,Health Care,2024,operating_income,6825000000.0,6825000000.0,OperatingIncomeLoss,reported,True,True,correct
+ABT,Health Care,2024,net_income,13402000000.0,13402000000.0,NetIncomeLoss,reported,True,True,correct
+ABT,Health Care,2024,total_assets,81414000000.0,81414000000.0,Assets,reported,True,True,correct
+ABT,Health Care,2024,total_liabilities,33513000000.0,33513000000.0,LiabilitiesAndStockholdersEquity-Equity,derived,True,True,correct
+ABT,Health Care,2024,equity,47664000000.0,47664000000.0,StockholdersEquity,reported,True,True,correct
+ABT,Health Care,2024,cash,7616000000.0,7616000000.0,CashAndCashEquivalentsAtCarryingValue,reported,True,True,correct
+ABT,Health Care,2024,total_debt,14125000000.0,14125000000.0,LongTermDebt+DebtCurrent,derived,True,True,correct
+ABT,Health Care,2024,operating_cash_flow,8558000000.0,8558000000.0,NetCashProvidedByUsedInOperatingActivities,reported,True,True,correct
+ABT,Health Care,2024,capex,2207000000.0,2207000000.0,PaymentsToAcquirePropertyPlantAndEquipment,reported,True,True,correct
+ABT,Health Care,2024,shares_outstanding,1734323411.0,1734323411.0,dei:EntityCommonStockSharesOutstanding,reported,True,True,correct
+WST,Health Care,2022,revenue,2886900000.0,2886900000.0,Revenues,reported,True,True,correct
+WST,Health Care,2022,gross_profit,1136200000.0,1136200000.0,GrossProfit,reported,True,True,correct
+WST,Health Care,2022,operating_income,734000000.0,734000000.0,OperatingIncomeLoss,reported,True,True,correct
+WST,Health Care,2022,net_income,585900000.0,585900000.0,NetIncomeLoss,reported,True,True,correct
+WST,Health Care,2022,total_assets,3616800000.0,3616800000.0,Assets,reported,True,True,correct
+WST,Health Care,2022,total_liabilities,931900000.0,931900000.0,Liabilities,reported,True,True,correct
+WST,Health Care,2022,equity,2684900000.0,2684900000.0,StockholdersEquity,reported,True,True,correct
+WST,Health Care,2022,cash,894300000.0,894300000.0,CashAndCashEquivalentsAtCarryingValue,reported,True,True,correct
+WST,Health Care,2022,total_debt,208900000.0,208900000.0,LongTermDebt+DebtCurrent,derived,True,True,correct
+WST,Health Care,2022,operating_cash_flow,724000000.0,724000000.0,NetCashProvidedByUsedInOperatingActivities,reported,True,True,correct
+WST,Health Care,2022,capex,284600000.0,284600000.0,PaymentsToAcquirePropertyPlantAndEquipment,reported,True,True,correct
+WST,Health Care,2022,shares_outstanding,74100000.0,74135554.0,dei:EntityCommonStockSharesOutstanding,reported,True,True,correct
+WST,Health Care,2023,revenue,2949800000.0,2949800000.0,RevenueFromContractWithCustomerExcludingAssessedTax,reported,True,True,correct
+WST,Health Care,2023,gross_profit,1129200000.0,1129200000.0,GrossProfit,reported,True,True,correct
+WST,Health Care,2023,operating_income,676000000.0,676000000.0,OperatingIncomeLoss,reported,True,True,correct
+WST,Health Care,2023,net_income,593400000.0,593400000.0,NetIncomeLoss,reported,True,True,correct
+WST,Health Care,2023,total_assets,3829500000.0,3829500000.0,Assets,reported,True,True,correct
+WST,Health Care,2023,total_liabilities,948500000.0,948500000.0,Liabilities,reported,True,True,correct
+WST,Health Care,2023,equity,2881000000.0,2881000000.0,StockholdersEquity,reported,True,True,correct
+WST,Health Care,2023,cash,853900000.0,853900000.0,CashAndCashEquivalentsAtCarryingValue,reported,True,True,correct
+WST,Health Care,2023,total_debt,206800000.0,206800000.0,LongTermDebt+DebtCurrent,derived,True,True,correct
+WST,Health Care,2023,operating_cash_flow,776500000.0,776500000.0,NetCashProvidedByUsedInOperatingActivities,reported,True,True,correct
+WST,Health Care,2023,capex,362000000.0,362000000.0,PaymentsToAcquirePropertyPlantAndEquipment,reported,True,True,correct
+WST,Health Care,2023,shares_outstanding,73500000.0,73299296.0,dei:EntityCommonStockSharesOutstanding,reported,False,True,other
+WST,Health Care,2024,revenue,2893200000.0,2893200000.0,RevenueFromContractWithCustomerExcludingAssessedTax,reported,True,True,correct
+WST,Health Care,2024,gross_profit,998500000.0,998500000.0,GrossProfit,reported,True,True,correct
+WST,Health Care,2024,operating_income,569900000.0,569900000.0,OperatingIncomeLoss,reported,True,True,correct
+WST,Health Care,2024,net_income,492700000.0,492700000.0,NetIncomeLoss,reported,True,True,correct
+WST,Health Care,2024,total_assets,3643400000.0,3643400000.0,Assets,reported,True,True,correct
+WST,Health Care,2024,total_liabilities,961100000.0,961100000.0,Liabilities,reported,True,True,correct
+WST,Health Care,2024,equity,2682300000.0,2682300000.0,StockholdersEquity,reported,True,True,correct
+WST,Health Care,2024,cash,484600000.0,484600000.0,CashAndCashEquivalentsAtCarryingValue,reported,True,True,correct
+WST,Health Care,2024,total_debt,202600000.0,202600000.0,LongTermDebt+DebtCurrent,derived,True,True,correct
+WST,Health Care,2024,operating_cash_flow,653400000.0,653400000.0,NetCashProvidedByUsedInOperatingActivities,reported,True,True,correct
+WST,Health Care,2024,capex,377000000.0,377000000.0,PaymentsToAcquirePropertyPlantAndEquipment,reported,True,True,correct
+WST,Health Care,2024,shares_outstanding,72300000.0,72303766.0,dei:EntityCommonStockSharesOutstanding,reported,True,True,correct
+MTD,Health Care,2022,revenue,3919709000.0,3919709000.0,Revenues,reported,True,True,correct
+MTD,Health Care,2022,gross_profit,2308042000.0,2308042000.0,GrossProfit,reported,True,True,correct
+MTD,Health Care,2022,net_income,872502000.0,872502000.0,NetIncomeLoss,reported,True,True,correct
+MTD,Health Care,2022,total_assets,3492395000.0,3492395000.0,Assets,reported,True,True,correct
+MTD,Health Care,2022,total_liabilities,3467602000.0,3467602000.0,Liabilities,reported,True,True,correct
+MTD,Health Care,2022,equity,24793000.0,24793000.0,StockholdersEquity,reported,True,True,correct
+MTD,Health Care,2022,cash,95966000.0,95966000.0,CashAndCashEquivalentsAtCarryingValue,reported,True,True,correct
+MTD,Health Care,2022,total_debt,2014534000.0,2014534000.0,LongTermDebt+DebtCurrent,derived,True,True,correct
+MTD,Health Care,2022,operating_cash_flow,859067000.0,859067000.0,NetCashProvidedByUsedInOperatingActivities,reported,True,True,correct
+MTD,Health Care,2022,capex,121241000.0,121241000.0,PaymentsToAcquirePropertyPlantAndEquipment,reported,True,True,correct
+MTD,Health Care,2022,shares_outstanding,22139009.0,22106175.0,dei:EntityCommonStockSharesOutstanding,reported,False,True,other
+MTD,Health Care,2023,revenue,3788309000.0,3788309000.0,Revenues,reported,True,True,correct
+MTD,Health Care,2023,gross_profit,2241286000.0,2241286000.0,GrossProfit,reported,True,True,correct
+MTD,Health Care,2023,net_income,788778000.0,788778000.0,NetIncomeLoss,reported,True,True,correct
+MTD,Health Care,2023,total_assets,3355555000.0,3355555000.0,Assets,reported,True,True,correct
+MTD,Health Care,2023,total_liabilities,3505493000.0,3505493000.0,Liabilities,reported,True,True,correct
+MTD,Health Care,2023,equity,-149938000.0,-149938000.0,StockholdersEquity,reported,True,True,correct
+MTD,Health Care,2023,cash,69807000.0,69807000.0,CashAndCashEquivalentsAtCarryingValue,reported,True,True,correct
+MTD,Health Care,2023,total_debt,2080839000.0,2080839000.0,LongTermDebt+DebtCurrent,derived,True,True,correct
+MTD,Health Care,2023,operating_cash_flow,965874000.0,965874000.0,NetCashProvidedByUsedInOperatingActivities,reported,True,True,correct
+MTD,Health Care,2023,capex,105323000.0,105323000.0,PaymentsToAcquirePropertyPlantAndEquipment,reported,True,True,correct
+MTD,Health Care,2023,shares_outstanding,21526172.0,21478705.0,dei:EntityCommonStockSharesOutstanding,reported,False,True,other
+MTD,Health Care,2024,revenue,3872361000.0,3872361000.0,Revenues,reported,True,True,correct
+MTD,Health Care,2024,gross_profit,2325583000.0,2325583000.0,GrossProfit,reported,True,True,correct
+MTD,Health Care,2024,net_income,863140000.0,863140000.0,NetIncomeLoss,reported,True,True,correct
+MTD,Health Care,2024,total_assets,3239999000.0,3239999000.0,Assets,reported,True,True,correct
+MTD,Health Care,2024,total_liabilities,3366889000.0,3366889000.0,Liabilities,reported,True,True,correct
+MTD,Health Care,2024,equity,-126890000.0,-126890000.0,StockholdersEquity,reported,True,True,correct
+MTD,Health Care,2024,total_debt,2013888000.0,2013888000.0,LongTermDebt+DebtCurrent,derived,True,True,correct
+MTD,Health Care,2024,operating_cash_flow,968346000.0,968346000.0,NetCashProvidedByUsedInOperatingActivities,reported,True,True,correct
+MTD,Health Care,2024,capex,103898000.0,103898000.0,PaymentsToAcquirePropertyPlantAndEquipment,reported,True,True,correct
+MTD,Health Care,2024,shares_outstanding,20949461.0,20916459.0,dei:EntityCommonStockSharesOutstanding,reported,False,True,other
+CNC,Health Care,2022,revenue,144547000000.0,144547000000.0,Revenues,reported,True,True,correct
+CNC,Health Care,2022,operating_income,1318000000.0,1318000000.0,OperatingIncomeLoss,reported,True,True,correct
+CNC,Health Care,2022,net_income,1202000000.0,1202000000.0,NetIncomeLoss,reported,True,True,correct
+CNC,Health Care,2022,total_assets,76870000000.0,76870000000.0,Assets,reported,True,True,correct
+CNC,Health Care,2022,total_liabilities,52633000000.0,52633000000.0,Liabilities,reported,True,True,correct
+CNC,Health Care,2022,equity,24057000000.0,24057000000.0,StockholdersEquity,reported,True,True,correct
+CNC,Health Care,2022,cash,12074000000.0,12074000000.0,CashAndCashEquivalentsAtCarryingValue,reported,True,True,correct
+CNC,Health Care,2022,total_debt,18020000000.0,18020000000.0,LongTermDebt+DebtCurrent,derived,True,True,correct
+CNC,Health Care,2022,operating_cash_flow,6261000000.0,6261000000.0,NetCashProvidedByUsedInOperatingActivities,reported,True,True,correct
+CNC,Health Care,2022,capex,1004000000.0,1004000000.0,PaymentsToAcquirePropertyPlantAndEquipment,reported,True,True,correct
+CNC,Health Care,2022,shares_outstanding,550754000.0,551264559.0,dei:EntityCommonStockSharesOutstanding,reported,True,True,correct
+CNC,Health Care,2023,revenue,153999000000.0,153999000000.0,Revenues,reported,True,True,correct
+CNC,Health Care,2023,gross_profit,,17637000000.0,GrossProfit,reported,False,False,missing
+CNC,Health Care,2023,operating_income,2930000000.0,2930000000.0,OperatingIncomeLoss,reported,True,True,correct
+CNC,Health Care,2023,net_income,2702000000.0,2702000000.0,NetIncomeLoss,reported,True,True,correct
+CNC,Health Care,2023,total_assets,84641000000.0,84641000000.0,Assets,reported,True,True,correct
+CNC,Health Care,2023,total_liabilities,58685000000.0,58685000000.0,Liabilities,reported,True,True,correct
+CNC,Health Care,2023,equity,25840000000.0,25840000000.0,StockholdersEquity,reported,True,True,correct
+CNC,Health Care,2023,cash,17193000000.0,17193000000.0,CashAndCashEquivalentsAtCarryingValue,reported,True,True,correct
+CNC,Health Care,2023,total_debt,17829000000.0,17829000000.0,LongTermDebt+DebtCurrent,derived,True,True,correct
+CNC,Health Care,2023,operating_cash_flow,8053000000.0,8053000000.0,NetCashProvidedByUsedInOperatingActivities,reported,True,True,correct
+CNC,Health Care,2023,capex,799000000.0,799000000.0,PaymentsToAcquirePropertyPlantAndEquipment,reported,True,True,correct
+CNC,Health Care,2023,shares_outstanding,534484000.0,534863000.0,dei:EntityCommonStockSharesOutstanding,reported,True,True,correct
+CNC,Health Care,2024,revenue,163071000000.0,163071000000.0,Revenues,reported,True,True,correct
+CNC,Health Care,2024,gross_profit,,17069000000.0,GrossProfit,reported,False,False,missing
+CNC,Health Care,2024,operating_income,3175000000.0,3175000000.0,OperatingIncomeLoss,reported,True,True,correct
+CNC,Health Care,2024,net_income,3305000000.0,3305000000.0,NetIncomeLoss,reported,True,True,correct
+CNC,Health Care,2024,total_assets,82445000000.0,82445000000.0,Assets,reported,True,True,correct
+CNC,Health Care,2024,total_liabilities,55935000000.0,55935000000.0,Liabilities,reported,True,True,correct
+CNC,Health Care,2024,equity,26410000000.0,26410000000.0,StockholdersEquity,reported,True,True,correct
+CNC,Health Care,2024,cash,14063000000.0,14063000000.0,CashAndCashEquivalentsAtCarryingValue,reported,True,True,correct
+CNC,Health Care,2024,total_debt,18533000000.0,18533000000.0,LongTermDebt+DebtCurrent,derived,True,True,correct
+CNC,Health Care,2024,operating_cash_flow,154000000.0,154000000.0,NetCashProvidedByUsedInOperatingActivities,reported,True,True,correct
+CNC,Health Care,2024,capex,644000000.0,644000000.0,PaymentsToAcquirePropertyPlantAndEquipment,reported,True,True,correct
+CNC,Health Care,2024,shares_outstanding,495907000.0,496044000.0,dei:EntityCommonStockSharesOutstanding,reported,True,True,correct
+IDXX,Health Care,2022,revenue,3367324000.0,3367324000.0,RevenueFromContractWithCustomerExcludingAssessedTax,reported,True,True,correct
+IDXX,Health Care,2022,gross_profit,2004338000.0,2004338000.0,GrossProfit,reported,True,True,correct
+IDXX,Health Care,2022,operating_income,898765000.0,898765000.0,OperatingIncomeLoss,reported,True,True,correct
+IDXX,Health Care,2022,net_income,679089000.0,679089000.0,NetIncomeLoss,reported,True,True,correct
+IDXX,Health Care,2022,total_assets,2746765000.0,2746765000.0,Assets,reported,True,True,correct
+IDXX,Health Care,2022,total_liabilities,2138028000.0,2138028000.0,Liabilities,reported,True,True,correct
+IDXX,Health Care,2022,equity,608737000.0,608737000.0,StockholdersEquity,reported,True,True,correct
+IDXX,Health Care,2022,cash,112546000.0,112546000.0,CashAndCashEquivalentsAtCarryingValue,reported,True,True,correct
+IDXX,Health Care,2022,total_debt,1348369000.0,769369000.0,LongTermDebt+DebtCurrent,derived,False,False,other
+IDXX,Health Care,2022,operating_cash_flow,542984000.0,542984000.0,NetCashProvidedByUsedInOperatingActivities,reported,True,True,correct
+IDXX,Health Care,2022,capex,148838000.0,148838000.0,PaymentsToAcquirePropertyPlantAndEquipment,reported,True,True,correct
+IDXX,Health Care,2022,shares_outstanding,82894000.0,82903371.0,dei:EntityCommonStockSharesOutstanding,reported,True,True,correct
+IDXX,Health Care,2023,revenue,3660953000.0,3660953000.0,RevenueFromContractWithCustomerExcludingAssessedTax,reported,True,True,correct
+IDXX,Health Care,2023,gross_profit,2189970000.0,2189970000.0,GrossProfit,reported,True,True,correct
+IDXX,Health Care,2023,operating_income,1097128000.0,1097128000.0,OperatingIncomeLoss,reported,True,True,correct
+IDXX,Health Care,2023,net_income,845042000.0,845042000.0,NetIncomeLoss,reported,True,True,correct
+IDXX,Health Care,2023,total_assets,3259925000.0,3259925000.0,Assets,reported,True,True,correct
+IDXX,Health Care,2023,total_liabilities,1775395000.0,1775395000.0,Liabilities,reported,True,True,correct
+IDXX,Health Care,2023,equity,1484530000.0,1484530000.0,StockholdersEquity,reported,True,True,correct
+IDXX,Health Care,2023,cash,453932000.0,453932000.0,CashAndCashEquivalentsAtCarryingValue,reported,True,True,correct
+IDXX,Health Care,2023,total_debt,947880000.0,697880000.0,LongTermDebt+DebtCurrent,derived,False,False,other
+IDXX,Health Care,2023,operating_cash_flow,906510000.0,906510000.0,NetCashProvidedByUsedInOperatingActivities,reported,True,True,correct
+IDXX,Health Care,2023,capex,133631000.0,133631000.0,PaymentsToAcquirePropertyPlantAndEquipment,reported,True,True,correct
+IDXX,Health Care,2023,shares_outstanding,83032000.0,83089381.0,dei:EntityCommonStockSharesOutstanding,reported,True,True,correct
+IDXX,Health Care,2024,revenue,3897504000.0,3897504000.0,RevenueFromContractWithCustomerExcludingAssessedTax,reported,True,True,correct
+IDXX,Health Care,2024,gross_profit,2378927000.0,2378927000.0,GrossProfit,reported,True,True,correct
+IDXX,Health Care,2024,operating_income,1128337000.0,1128337000.0,OperatingIncomeLoss,reported,True,True,correct
+IDXX,Health Care,2024,net_income,887867000.0,887867000.0,NetIncomeLoss,reported,True,True,correct
+IDXX,Health Care,2024,total_assets,3293443000.0,3293443000.0,Assets,reported,True,True,correct
+IDXX,Health Care,2024,total_liabilities,1698130000.0,1698130000.0,Liabilities,reported,True,True,correct
+IDXX,Health Care,2024,equity,1595313000.0,1595313000.0,StockholdersEquity,reported,True,True,correct
+IDXX,Health Care,2024,cash,288266000.0,288266000.0,CashAndCashEquivalentsAtCarryingValue,reported,True,True,correct
+IDXX,Health Care,2024,total_debt,867573000.0,617573000.0,LongTermDebt+DebtCurrent,derived,False,False,other
+IDXX,Health Care,2024,operating_cash_flow,929001000.0,929001000.0,NetCashProvidedByUsedInOperatingActivities,reported,True,True,correct
+IDXX,Health Care,2024,capex,120922000.0,120922000.0,PaymentsToAcquirePropertyPlantAndEquipment,reported,True,True,correct
+IDXX,Health Care,2024,shares_outstanding,81604000.0,81328233.0,dei:EntityCommonStockSharesOutstanding,reported,False,True,other
+BA,Industrials,2022,revenue,66608000000.0,66608000000.0,Revenues,reported,True,True,correct
+BA,Industrials,2022,gross_profit,,3502000000.0,GrossProfit,reported,False,False,missing
+BA,Industrials,2022,operating_income,-3547000000.0,-3547000000.0,OperatingIncomeLoss,reported,True,True,correct
+BA,Industrials,2022,net_income,-4935000000.0,-4935000000.0,NetIncomeLoss,reported,True,True,correct
+BA,Industrials,2022,total_assets,137100000000.0,137100000000.0,Assets,reported,True,True,correct
+BA,Industrials,2022,total_liabilities,152948000000.0,152948000000.0,Liabilities,reported,True,True,correct
+BA,Industrials,2022,equity,-15883000000.0,-15883000000.0,StockholdersEquity,reported,True,True,correct
+BA,Industrials,2022,cash,14614000000.0,14614000000.0,CashAndCashEquivalentsAtCarryingValue,reported,True,True,correct
+BA,Industrials,2022,total_debt,57001000000.0,61984000000.0,LongTermDebt+DebtCurrent,derived,False,False,other
+BA,Industrials,2022,operating_cash_flow,3512000000.0,3512000000.0,NetCashProvidedByUsedInOperatingActivities,reported,True,True,correct
+BA,Industrials,2022,capex,1222000000.0,1222000000.0,PaymentsToAcquirePropertyPlantAndEquipment,reported,True,True,correct
+BA,Industrials,2022,shares_outstanding,598239585.0,598239585.0,dei:EntityCommonStockSharesOutstanding,reported,True,True,correct
+BA,Industrials,2023,revenue,77794000000.0,77794000000.0,Revenues,reported,True,True,correct
+BA,Industrials,2023,gross_profit,,7724000000.0,GrossProfit,reported,False,False,missing
+BA,Industrials,2023,operating_income,-773000000.0,-773000000.0,OperatingIncomeLoss,reported,True,True,correct
+BA,Industrials,2023,net_income,-2222000000.0,-2222000000.0,NetIncomeLoss,reported,True,True,correct
+BA,Industrials,2023,total_assets,137012000000.0,137012000000.0,Assets,reported,True,True,correct
+BA,Industrials,2023,total_liabilities,154240000000.0,154240000000.0,Liabilities,reported,True,True,correct
+BA,Industrials,2023,equity,-17233000000.0,-17233000000.0,StockholdersEquity,reported,True,True,correct
+BA,Industrials,2023,cash,12691000000.0,12691000000.0,CashAndCashEquivalentsAtCarryingValue,reported,True,True,correct
+BA,Industrials,2023,total_debt,52307000000.0,57259000000.0,LongTermDebt+DebtCurrent,derived,False,False,other
+BA,Industrials,2023,operating_cash_flow,5960000000.0,5960000000.0,NetCashProvidedByUsedInOperatingActivities,reported,True,True,correct
+BA,Industrials,2023,capex,1527000000.0,1527000000.0,PaymentsToAcquirePropertyPlantAndEquipment,reported,True,True,correct
+BA,Industrials,2023,shares_outstanding,610135205.0,610135205.0,dei:EntityCommonStockSharesOutstanding,reported,True,True,correct
+BA,Industrials,2024,revenue,66517000000.0,66517000000.0,Revenues,reported,True,True,correct
+BA,Industrials,2024,gross_profit,,-1991000000.0,GrossProfit,reported,False,False,missing
+BA,Industrials,2024,operating_income,-10707000000.0,-10707000000.0,OperatingIncomeLoss,reported,True,True,correct
+BA,Industrials,2024,net_income,-11817000000.0,-11817000000.0,NetIncomeLoss,reported,True,True,correct
+BA,Industrials,2024,total_assets,156363000000.0,156363000000.0,Assets,reported,True,True,correct
+BA,Industrials,2024,total_liabilities,160277000000.0,160277000000.0,Liabilities,reported,True,True,correct
+BA,Industrials,2024,equity,-3908000000.0,-3908000000.0,StockholdersEquity,reported,True,True,correct
+BA,Industrials,2024,cash,13801000000.0,13801000000.0,CashAndCashEquivalentsAtCarryingValue,reported,True,True,correct
+BA,Industrials,2024,total_debt,53864000000.0,54903000000.0,LongTermDebt+DebtCurrent,derived,False,False,other
+BA,Industrials,2024,operating_cash_flow,-12080000000.0,-12080000000.0,NetCashProvidedByUsedInOperatingActivities,reported,True,True,correct
+BA,Industrials,2024,capex,2230000000.0,2230000000.0,PaymentsToAcquirePropertyPlantAndEquipment,reported,True,True,correct
+BA,Industrials,2024,shares_outstanding,750074411.0,750074411.0,dei:EntityCommonStockSharesOutstanding,reported,True,True,correct
+UPS,Industrials,2022,revenue,100338000000.0,100338000000.0,RevenueFromContractWithCustomerExcludingAssessedTax,reported,True,True,correct
+UPS,Industrials,2022,operating_income,13094000000.0,13094000000.0,OperatingIncomeLoss,reported,True,True,correct
+UPS,Industrials,2022,net_income,11548000000.0,11548000000.0,NetIncomeLoss,reported,True,True,correct
+UPS,Industrials,2022,total_assets,71124000000.0,71124000000.0,Assets,reported,True,True,correct
+UPS,Industrials,2022,total_liabilities,51321000000.0,51321000000.0,LiabilitiesAndStockholdersEquity-Equity,derived,True,True,correct
+UPS,Industrials,2022,equity,19786000000.0,19786000000.0,StockholdersEquity,reported,True,True,correct
+UPS,Industrials,2022,cash,5602000000.0,5602000000.0,CashAndCashEquivalentsAtCarryingValue,reported,True,True,correct
+UPS,Industrials,2022,total_debt,19662000000.0,19662000000.0,LongTermDebt+DebtCurrent,derived,True,True,correct
+UPS,Industrials,2022,operating_cash_flow,14104000000.0,14104000000.0,NetCashProvidedByUsedInOperatingActivities,reported,True,True,correct
+UPS,Industrials,2022,capex,4769000000.0,4769000000.0,PaymentsToAcquirePropertyPlantAndEquipment,reported,True,True,correct
+UPS,Industrials,2023,revenue,90958000000.0,90958000000.0,RevenueFromContractWithCustomerExcludingAssessedTax,reported,True,True,correct
+UPS,Industrials,2023,operating_income,9141000000.0,9141000000.0,OperatingIncomeLoss,reported,True,True,correct
+UPS,Industrials,2023,net_income,6708000000.0,6708000000.0,NetIncomeLoss,reported,True,True,correct
+UPS,Industrials,2023,total_assets,70857000000.0,70857000000.0,Assets,reported,True,True,correct
+UPS,Industrials,2023,total_liabilities,53543000000.0,53543000000.0,LiabilitiesAndStockholdersEquity-Equity,derived,True,True,correct
+UPS,Industrials,2023,equity,17306000000.0,17306000000.0,StockholdersEquity,reported,True,True,correct
+UPS,Industrials,2023,cash,3206000000.0,3206000000.0,CashAndCashEquivalentsAtCarryingValue,reported,True,True,correct
+UPS,Industrials,2023,total_debt,22264000000.0,25346000000.0,LongTermDebt+DebtCurrent,derived,False,False,other
+UPS,Industrials,2023,operating_cash_flow,10238000000.0,10238000000.0,NetCashProvidedByUsedInOperatingActivities,reported,True,True,correct
+UPS,Industrials,2023,capex,5158000000.0,5158000000.0,PaymentsToAcquirePropertyPlantAndEquipment,reported,True,True,correct
+UPS,Industrials,2024,revenue,91070000000.0,91070000000.0,RevenueFromContractWithCustomerExcludingAssessedTax,reported,True,True,correct
+UPS,Industrials,2024,operating_income,8468000000.0,8468000000.0,OperatingIncomeLoss,reported,True,True,correct
+UPS,Industrials,2024,net_income,5782000000.0,5782000000.0,NetIncomeLoss,reported,True,True,correct
+UPS,Industrials,2024,total_assets,70070000000.0,70070000000.0,Assets,reported,True,True,correct
+UPS,Industrials,2024,total_liabilities,53327000000.0,53327000000.0,LiabilitiesAndStockholdersEquity-Equity,derived,True,True,correct
+UPS,Industrials,2024,equity,16718000000.0,16718000000.0,StockholdersEquity,reported,True,True,correct
+UPS,Industrials,2024,cash,6112000000.0,6112000000.0,CashAndCashEquivalentsAtCarryingValue,reported,True,True,correct
+UPS,Industrials,2024,total_debt,21284000000.0,22868000000.0,LongTermDebt+DebtCurrent,derived,False,False,other
+UPS,Industrials,2024,operating_cash_flow,10122000000.0,10122000000.0,NetCashProvidedByUsedInOperatingActivities,reported,True,True,correct
+UPS,Industrials,2024,capex,3909000000.0,3909000000.0,PaymentsToAcquirePropertyPlantAndEquipment,reported,True,True,correct
+RSG,Industrials,2022,revenue,13511300000.0,15645100000.0,Revenues,reported,False,False,wrong concept
+RSG,Industrials,2022,operating_income,2391700000.0,2391700000.0,OperatingIncomeLoss,reported,True,True,correct
+RSG,Industrials,2022,net_income,1487600000.0,1487586000.0,NetIncomeLoss,reported,True,True,correct
+RSG,Industrials,2022,total_assets,29052900000.0,29052900000.0,Assets,reported,True,True,correct
+RSG,Industrials,2022,total_liabilities,19366100000.0,19366100000.0,LiabilitiesAndStockholdersEquity-Equity,derived,True,True,correct
+RSG,Industrials,2022,equity,9686000000.0,9686000000.0,StockholdersEquity,reported,True,True,correct
+RSG,Industrials,2022,cash,143400000.0,143400000.0,CashAndCashEquivalentsAtCarryingValue,reported,True,True,correct
+RSG,Industrials,2022,total_debt,11785500000.0,11902200000.0,LongTermDebt+DebtCurrent,derived,False,True,other
+RSG,Industrials,2022,operating_cash_flow,3190000000.0,3190000000.0,NetCashProvidedByUsedInOperatingActivities,reported,True,True,correct
+RSG,Industrials,2022,capex,1454000000.0,1454000000.0,PaymentsToAcquirePropertyPlantAndEquipment,reported,True,True,correct
+RSG,Industrials,2022,shares_outstanding,316038833.0,316038833.0,dei:EntityCommonStockSharesOutstanding,reported,True,True,correct
+RSG,Industrials,2023,revenue,14964500000.0,17278700000.0,Revenues,reported,False,False,wrong concept
+RSG,Industrials,2023,operating_income,2780200000.0,2780200000.0,OperatingIncomeLoss,reported,True,True,correct
+RSG,Industrials,2023,net_income,1731000000.0,1730985000.0,NetIncomeLoss,reported,True,True,correct
+RSG,Industrials,2023,total_assets,31410100000.0,31410100000.0,Assets,reported,True,True,correct
+RSG,Industrials,2023,total_liabilities,20866600000.0,20866600000.0,LiabilitiesAndStockholdersEquity-Equity,derived,True,True,correct
+RSG,Industrials,2023,equity,10542300000.0,10542300000.0,StockholdersEquity,reported,True,True,correct
+RSG,Industrials,2023,cash,140000000.0,140000000.0,CashAndCashEquivalentsAtCarryingValue,reported,True,True,correct
+RSG,Industrials,2023,total_debt,12819400000.0,12819400000.0,LongTermDebt+DebtCurrent,derived,True,True,correct
+RSG,Industrials,2023,operating_cash_flow,3617800000.0,3617800000.0,NetCashProvidedByUsedInOperatingActivities,reported,True,True,correct
+RSG,Industrials,2023,capex,1631100000.0,1631100000.0,PaymentsToAcquirePropertyPlantAndEquipment,reported,True,True,correct
+RSG,Industrials,2023,shares_outstanding,314600000.0,314610579.0,dei:EntityCommonStockSharesOutstanding,reported,True,True,correct
+RSG,Industrials,2024,revenue,16032000000.0,18418000000.0,Revenues,reported,False,False,wrong concept
+RSG,Industrials,2024,operating_income,3196000000.0,3196000000.0,OperatingIncomeLoss,reported,True,True,correct
+RSG,Industrials,2024,net_income,2043000000.0,2043173000.0,NetIncomeLoss,reported,True,True,correct
+RSG,Industrials,2024,total_assets,32402000000.0,32402000000.0,Assets,reported,True,True,correct
+RSG,Industrials,2024,total_liabilities,20995000000.0,20995000000.0,LiabilitiesAndStockholdersEquity-Equity,derived,True,True,correct
+RSG,Industrials,2024,equity,11405000000.0,11405000000.0,StockholdersEquity,reported,True,True,correct
+RSG,Industrials,2024,cash,74000000.0,74000000.0,CashAndCashEquivalentsAtCarryingValue,reported,True,True,correct
+RSG,Industrials,2024,total_debt,12713000000.0,12840000000.0,LongTermDebt+DebtCurrent,derived,False,True,other
+RSG,Industrials,2024,operating_cash_flow,3936000000.0,3936000000.0,NetCashProvidedByUsedInOperatingActivities,reported,True,True,correct
+RSG,Industrials,2024,capex,1855000000.0,1855000000.0,PaymentsToAcquirePropertyPlantAndEquipment,reported,True,True,correct
+RSG,Industrials,2024,shares_outstanding,312284953.0,312284953.0,dei:EntityCommonStockSharesOutstanding,reported,True,True,correct
+FDX,Industrials,2022,revenue,93512000000.0,93512000000.0,RevenueFromContractWithCustomerExcludingAssessedTax,reported,True,True,correct
+FDX,Industrials,2022,operating_income,6245000000.0,6245000000.0,OperatingIncomeLoss,reported,True,True,correct
+FDX,Industrials,2022,net_income,3826000000.0,3826000000.0,NetIncomeLoss,reported,True,True,correct
+FDX,Industrials,2022,total_assets,85994000000.0,85994000000.0,Assets,reported,True,True,correct
+FDX,Industrials,2022,total_liabilities,61055000000.0,61055000000.0,LiabilitiesAndStockholdersEquity-Equity,derived,True,True,correct
+FDX,Industrials,2022,equity,24939000000.0,24939000000.0,StockholdersEquity,reported,True,True,correct
+FDX,Industrials,2022,cash,6897000000.0,6897000000.0,CashAndCashEquivalentsAtCarryingValue,reported,True,True,correct
+FDX,Industrials,2022,total_debt,20264000000.0,19796000000.0,LongTermDebt+DebtCurrent,derived,False,False,other
+FDX,Industrials,2022,operating_cash_flow,9832000000.0,9832000000.0,NetCashProvidedByUsedInOperatingActivities,reported,True,True,correct
+FDX,Industrials,2022,capex,6763000000.0,6763000000.0,PaymentsToAcquireProductiveAssets,reported,True,True,correct
+FDX,Industrials,2022,shares_outstanding,259845660.0,259845660.0,dei:EntityCommonStockSharesOutstanding,reported,True,True,correct
+FDX,Industrials,2023,revenue,90155000000.0,90155000000.0,RevenueFromContractWithCustomerExcludingAssessedTax,reported,True,True,correct
+FDX,Industrials,2023,operating_income,4912000000.0,4912000000.0,OperatingIncomeLoss,reported,True,True,correct
+FDX,Industrials,2023,net_income,3972000000.0,3972000000.0,NetIncomeLoss,reported,True,True,correct
+FDX,Industrials,2023,total_assets,87143000000.0,87143000000.0,Assets,reported,True,True,correct
+FDX,Industrials,2023,total_liabilities,61055000000.0,61055000000.0,LiabilitiesAndStockholdersEquity-Equity,derived,True,True,correct
+FDX,Industrials,2023,equity,26088000000.0,26088000000.0,StockholdersEquity,reported,True,True,correct
+FDX,Industrials,2023,cash,6856000000.0,6856000000.0,CashAndCashEquivalentsAtCarryingValue,reported,True,True,correct
+FDX,Industrials,2023,total_debt,20579000000.0,19779000000.0,LongTermDebt+DebtCurrent,derived,False,False,other
+FDX,Industrials,2023,operating_cash_flow,8848000000.0,8848000000.0,NetCashProvidedByUsedInOperatingActivities,reported,True,True,correct
+FDX,Industrials,2023,capex,6174000000.0,6174000000.0,PaymentsToAcquireProductiveAssets,reported,True,True,correct
+FDX,Industrials,2023,shares_outstanding,251187242.0,251187242.0,dei:EntityCommonStockSharesOutstanding,reported,True,True,correct
+FDX,Industrials,2024,revenue,87693000000.0,87693000000.0,RevenueFromContractWithCustomerExcludingAssessedTax,reported,True,True,correct
+FDX,Industrials,2024,operating_income,5559000000.0,5559000000.0,OperatingIncomeLoss,reported,True,True,correct
+FDX,Industrials,2024,net_income,4331000000.0,4331000000.0,NetIncomeLoss,reported,True,True,correct
+FDX,Industrials,2024,total_assets,87007000000.0,87007000000.0,Assets,reported,True,True,correct
+FDX,Industrials,2024,total_liabilities,59425000000.0,59425000000.0,LiabilitiesAndStockholdersEquity-Equity,derived,True,True,correct
+FDX,Industrials,2024,equity,27582000000.0,27582000000.0,StockholdersEquity,reported,True,True,correct
+FDX,Industrials,2024,cash,6501000000.0,6501000000.0,CashAndCashEquivalentsAtCarryingValue,reported,True,True,correct
+FDX,Industrials,2024,total_debt,20203000000.0,19772000000.0,LongTermDebt+DebtCurrent,derived,False,False,other
+FDX,Industrials,2024,operating_cash_flow,8312000000.0,8312000000.0,NetCashProvidedByUsedInOperatingActivities,reported,True,True,correct
+FDX,Industrials,2024,capex,5176000000.0,5176000000.0,PaymentsToAcquireProductiveAssets,reported,True,True,correct
+FDX,Industrials,2024,shares_outstanding,244302246.0,244302246.0,dei:EntityCommonStockSharesOutstanding,reported,True,True,correct
+LMT,Industrials,2022,revenue,65984000000.0,65984000000.0,Revenues,reported,True,True,correct
+LMT,Industrials,2022,gross_profit,8287000000.0,8287000000.0,GrossProfit,reported,True,True,correct
+LMT,Industrials,2022,operating_income,8348000000.0,8348000000.0,OperatingIncomeLoss,reported,True,True,correct
+LMT,Industrials,2022,net_income,5732000000.0,5732000000.0,NetIncomeLoss,reported,True,True,correct
+LMT,Industrials,2022,total_assets,52880000000.0,52880000000.0,Assets,reported,True,True,correct
+LMT,Industrials,2022,total_liabilities,43614000000.0,43614000000.0,Liabilities,reported,True,True,correct
+LMT,Industrials,2022,equity,9266000000.0,9266000000.0,StockholdersEquity,reported,True,True,correct
+LMT,Industrials,2022,cash,2547000000.0,2547000000.0,CashAndCashEquivalentsAtCarryingValue,reported,True,True,correct
+LMT,Industrials,2022,total_debt,15429000000.0,15547000000.0,LongTermDebt+DebtCurrent,derived,False,True,wrong concept
+LMT,Industrials,2022,operating_cash_flow,7802000000.0,7802000000.0,NetCashProvidedByUsedInOperatingActivities,reported,True,True,correct
+LMT,Industrials,2022,capex,1670000000.0,1670000000.0,PaymentsToAcquireProductiveAssets,reported,True,True,correct
+LMT,Industrials,2022,shares_outstanding,255297298.0,255297298.0,dei:EntityCommonStockSharesOutstanding,reported,True,True,correct
+LMT,Industrials,2023,revenue,67571000000.0,67571000000.0,Revenues,reported,True,True,correct
+LMT,Industrials,2023,gross_profit,8479000000.0,8479000000.0,GrossProfit,reported,True,True,correct
+LMT,Industrials,2023,operating_income,8507000000.0,8507000000.0,OperatingIncomeLoss,reported,True,True,correct
+LMT,Industrials,2023,net_income,6920000000.0,6920000000.0,NetIncomeLoss,reported,True,True,correct
+LMT,Industrials,2023,total_assets,52456000000.0,52456000000.0,Assets,reported,True,True,correct
+LMT,Industrials,2023,total_liabilities,45621000000.0,45621000000.0,Liabilities,reported,True,True,correct
+LMT,Industrials,2023,equity,6835000000.0,6835000000.0,StockholdersEquity,reported,True,True,correct
+LMT,Industrials,2023,cash,1442000000.0,1442000000.0,CashAndCashEquivalentsAtCarryingValue,reported,True,True,correct
+LMT,Industrials,2023,total_debt,17459000000.0,17459000000.0,LongTermDebt+DebtCurrent,derived,True,True,correct
+LMT,Industrials,2023,operating_cash_flow,7920000000.0,7920000000.0,NetCashProvidedByUsedInOperatingActivities,reported,True,True,correct
+LMT,Industrials,2023,capex,1691000000.0,1691000000.0,PaymentsToAcquireProductiveAssets,reported,True,True,correct
+LMT,Industrials,2023,shares_outstanding,241643304.0,241643304.0,dei:EntityCommonStockSharesOutstanding,reported,True,True,correct
+LMT,Industrials,2024,revenue,71043000000.0,71043000000.0,Revenues,reported,True,True,correct
+LMT,Industrials,2024,gross_profit,6930000000.0,6930000000.0,GrossProfit,reported,True,True,correct
+LMT,Industrials,2024,operating_income,7013000000.0,7013000000.0,OperatingIncomeLoss,reported,True,True,correct
+LMT,Industrials,2024,net_income,5336000000.0,5336000000.0,NetIncomeLoss,reported,True,True,correct
+LMT,Industrials,2024,total_assets,55617000000.0,55617000000.0,Assets,reported,True,True,correct
+LMT,Industrials,2024,total_liabilities,49284000000.0,49284000000.0,Liabilities,reported,True,True,correct
+LMT,Industrials,2024,equity,6333000000.0,6333000000.0,StockholdersEquity,reported,True,True,correct
+LMT,Industrials,2024,cash,2483000000.0,2483000000.0,CashAndCashEquivalentsAtCarryingValue,reported,True,True,correct
+LMT,Industrials,2024,total_debt,20270000000.0,20270000000.0,LongTermDebt+DebtCurrent,derived,True,True,correct
+LMT,Industrials,2024,operating_cash_flow,6972000000.0,6972000000.0,NetCashProvidedByUsedInOperatingActivities,reported,True,True,correct
+LMT,Industrials,2024,capex,1685000000.0,1685000000.0,PaymentsToAcquireProductiveAssets,reported,True,True,correct
+LMT,Industrials,2024,shares_outstanding,235385902.0,235385902.0,dei:EntityCommonStockSharesOutstanding,reported,True,True,correct
+HON,Industrials,2022,revenue,35466000000.0,35466000000.0,RevenueFromContractWithCustomerExcludingAssessedTax,reported,True,True,correct
+HON,Industrials,2022,net_income,4966000000.0,4966000000.0,NetIncomeLoss,reported,True,True,correct
+HON,Industrials,2022,total_assets,62275000000.0,62275000000.0,Assets,reported,True,True,correct
+HON,Industrials,2022,total_liabilities,44956000000.0,44956000000.0,LiabilitiesAndStockholdersEquity-Equity,derived,True,True,correct
+HON,Industrials,2022,equity,16697000000.0,16697000000.0,StockholdersEquity,reported,True,True,correct
+HON,Industrials,2022,cash,9627000000.0,9627000000.0,CashAndCashEquivalentsAtCarryingValue,reported,True,True,correct
+HON,Industrials,2022,total_debt,19570000000.0,19570000000.0,LongTermDebt+DebtCurrent,derived,True,True,correct
+HON,Industrials,2022,operating_cash_flow,5274000000.0,5274000000.0,NetCashProvidedByUsedInOperatingActivities,reported,True,True,correct
+HON,Industrials,2022,capex,766000000.0,766000000.0,PaymentsToAcquirePropertyPlantAndEquipment,reported,True,True,correct
+HON,Industrials,2022,shares_outstanding,668140252.0,668140252.0,dei:EntityCommonStockSharesOutstanding,reported,True,True,correct
+HON,Industrials,2023,revenue,36662000000.0,36662000000.0,RevenueFromContractWithCustomerExcludingAssessedTax,reported,True,True,correct
+HON,Industrials,2023,net_income,5658000000.0,5658000000.0,NetIncomeLoss,reported,True,True,correct
+HON,Industrials,2023,total_assets,61525000000.0,61525000000.0,Assets,reported,True,True,correct
+HON,Industrials,2023,total_liabilities,45091000000.0,45091000000.0,LiabilitiesAndStockholdersEquity-Equity,derived,True,True,correct
+HON,Industrials,2023,equity,15856000000.0,15856000000.0,StockholdersEquity,reported,True,True,correct
+HON,Industrials,2023,cash,7925000000.0,7925000000.0,CashAndCashEquivalentsAtCarryingValue,reported,True,True,correct
+HON,Industrials,2023,total_debt,20443000000.0,20443000000.0,LongTermDebt+DebtCurrent,derived,True,True,correct
+HON,Industrials,2023,operating_cash_flow,5340000000.0,5340000000.0,NetCashProvidedByUsedInOperatingActivities,reported,True,True,correct
+HON,Industrials,2023,capex,1039000000.0,1039000000.0,PaymentsToAcquirePropertyPlantAndEquipment,reported,True,True,correct
+HON,Industrials,2023,shares_outstanding,652181812.0,652181812.0,dei:EntityCommonStockSharesOutstanding,reported,True,True,correct
+HON,Industrials,2024,revenue,38498000000.0,38498000000.0,RevenueFromContractWithCustomerExcludingAssessedTax,reported,True,True,correct
+HON,Industrials,2024,operating_income,6662000000.0,8699000000.0,OperatingIncomeLoss,reported,False,False,other
+HON,Industrials,2024,net_income,5705000000.0,5705000000.0,NetIncomeLoss,reported,True,True,correct
+HON,Industrials,2024,total_assets,75196000000.0,75196000000.0,Assets,reported,True,True,correct
+HON,Industrials,2024,total_liabilities,56042000000.0,56042000000.0,LiabilitiesAndStockholdersEquity-Equity,derived,True,True,correct
+HON,Industrials,2024,equity,18619000000.0,18619000000.0,StockholdersEquity,reported,True,True,correct
+HON,Industrials,2024,cash,10567000000.0,10567000000.0,CashAndCashEquivalentsAtCarryingValue,reported,True,True,correct
+HON,Industrials,2024,total_debt,31099000000.0,31538000000.0,LongTermDebt+DebtCurrent,derived,False,False,other
+HON,Industrials,2024,operating_cash_flow,6097000000.0,6097000000.0,NetCashProvidedByUsedInOperatingActivities,reported,True,True,correct
+HON,Industrials,2024,capex,1164000000.0,1164000000.0,PaymentsToAcquirePropertyPlantAndEquipment,reported,True,True,correct
+HON,Industrials,2024,shares_outstanding,649918551.0,649918551.0,dei:EntityCommonStockSharesOutstanding,reported,True,True,correct
+PAYX,Industrials,2022,revenue,4611700000.0,4611700000.0,Revenues,reported,True,True,correct
+PAYX,Industrials,2022,operating_income,1840000000.0,1840000000.0,OperatingIncomeLoss,reported,True,True,correct
+PAYX,Industrials,2022,total_assets,9635200000.0,9635200000.0,Assets,reported,True,True,correct
+PAYX,Industrials,2022,total_liabilities,6550000000.0,6550000000.0,Liabilities,reported,True,True,correct
+PAYX,Industrials,2022,equity,3085200000.0,3085200000.0,StockholdersEquity,reported,True,True,correct
+PAYX,Industrials,2022,cash,370000000.0,370000000.0,CashAndCashEquivalentsAtCarryingValue,reported,True,True,correct
+PAYX,Industrials,2022,total_debt,806400000.0,806400000.0,LongTermDebt+DebtCurrent,derived,True,True,correct
+PAYX,Industrials,2022,operating_cash_flow,1505500000.0,1505500000.0,NetCashProvidedByUsedInOperatingActivities,reported,True,True,correct
+PAYX,Industrials,2022,capex,132600000.0,132600000.0,PaymentsToAcquirePropertyPlantAndEquipment,reported,True,True,correct
+PAYX,Industrials,2022,shares_outstanding,359900000.0,359906888.0,dei:EntityCommonStockSharesOutstanding,reported,True,True,correct
+PAYX,Industrials,2023,revenue,5007100000.0,5007100000.0,Revenues,reported,True,True,correct
+PAYX,Industrials,2023,operating_income,2033100000.0,2033100000.0,OperatingIncomeLoss,reported,True,True,correct
+PAYX,Industrials,2023,total_assets,10546400000.0,10546400000.0,Assets,reported,True,True,correct
+PAYX,Industrials,2023,total_liabilities,7053200000.0,7053200000.0,Liabilities,reported,True,True,correct
+PAYX,Industrials,2023,equity,3493200000.0,3493200000.0,StockholdersEquity,reported,True,True,correct
+PAYX,Industrials,2023,cash,1222000000.0,1222000000.0,CashAndCashEquivalentsAtCarryingValue,reported,True,True,correct
+PAYX,Industrials,2023,total_debt,808400000.0,808400000.0,LongTermDebt+DebtCurrent,derived,True,True,correct
+PAYX,Industrials,2023,operating_cash_flow,1699400000.0,1699400000.0,NetCashProvidedByUsedInOperatingActivities,reported,True,True,correct
+PAYX,Industrials,2023,capex,143000000.0,143000000.0,PaymentsToAcquirePropertyPlantAndEquipment,reported,True,True,correct
+PAYX,Industrials,2023,shares_outstanding,360500000.0,360545780.0,dei:EntityCommonStockSharesOutstanding,reported,True,True,correct
+PAYX,Industrials,2024,revenue,5278300000.0,5278300000.0,Revenues,reported,True,True,correct
+PAYX,Industrials,2024,operating_income,2174100000.0,2174100000.0,OperatingIncomeLoss,reported,True,True,correct
+PAYX,Industrials,2024,total_assets,10383100000.0,10383100000.0,Assets,reported,True,True,correct
+PAYX,Industrials,2024,total_liabilities,6582100000.0,6582100000.0,Liabilities,reported,True,True,correct
+PAYX,Industrials,2024,equity,3801000000.0,3801000000.0,StockholdersEquity,reported,True,True,correct
+PAYX,Industrials,2024,cash,1468900000.0,1468900000.0,CashAndCashEquivalentsAtCarryingValue,reported,True,True,correct
+PAYX,Industrials,2024,total_debt,817300000.0,817300000.0,LongTermDebt+DebtCurrent,derived,True,True,correct
+PAYX,Industrials,2024,operating_cash_flow,1897700000.0,1897700000.0,NetCashProvidedByUsedInOperatingActivities,reported,True,True,correct
+PAYX,Industrials,2024,capex,161400000.0,161400000.0,PaymentsToAcquirePropertyPlantAndEquipment,reported,True,True,correct
+PAYX,Industrials,2024,shares_outstanding,360100000.0,360126911.0,dei:EntityCommonStockSharesOutstanding,reported,True,True,correct
+NDSN,Industrials,2022,revenue,2590278000.0,2590278000.0,RevenueFromContractWithCustomerExcludingAssessedTax,reported,True,True,correct
+NDSN,Industrials,2022,operating_income,702360000.0,702360000.0,OperatingIncomeLoss,reported,True,True,correct
+NDSN,Industrials,2022,net_income,513103000.0,513103000.0,NetIncomeLoss,reported,True,True,correct
+NDSN,Industrials,2022,total_assets,3820375000.0,3820375000.0,Assets,reported,True,True,correct
+NDSN,Industrials,2022,total_liabilities,1526000000.0,1526000000.0,LiabilitiesAndStockholdersEquity-Equity,derived,True,True,correct
+NDSN,Industrials,2022,equity,2294375000.0,2294375000.0,StockholdersEquity,reported,True,True,correct
+NDSN,Industrials,2022,cash,163457000.0,163457000.0,CashAndCashEquivalentsAtCarryingValue,reported,True,True,correct
+NDSN,Industrials,2022,total_debt,737857000.0,737857000.0,LongTermDebt+DebtCurrent,derived,True,True,correct
+NDSN,Industrials,2022,operating_cash_flow,513131000.0,513131000.0,NetCashProvidedByUsedInOperatingActivities,reported,True,True,correct
+NDSN,Industrials,2022,capex,51428000.0,51428000.0,PaymentsToAcquirePropertyPlantAndEquipment,reported,True,True,correct
+NDSN,Industrials,2022,shares_outstanding,57156824.0,57156824.0,dei:EntityCommonStockSharesOutstanding,reported,True,True,correct
+NDSN,Industrials,2023,revenue,2628632000.0,2628632000.0,RevenueFromContractWithCustomerExcludingAssessedTax,reported,True,True,correct
+NDSN,Industrials,2023,operating_income,672761000.0,672761000.0,OperatingIncomeLoss,reported,True,True,correct
+NDSN,Industrials,2023,net_income,487493000.0,487493000.0,NetIncomeLoss,reported,True,True,correct
+NDSN,Industrials,2023,total_assets,5251770000.0,5251770000.0,Assets,reported,True,True,correct
+NDSN,Industrials,2023,total_liabilities,2653710000.0,2653710000.0,LiabilitiesAndStockholdersEquity-Equity,derived,True,True,correct
+NDSN,Industrials,2023,equity,2598060000.0,2598060000.0,StockholdersEquity,reported,True,True,correct
+NDSN,Industrials,2023,cash,115679000.0,115679000.0,CashAndCashEquivalentsAtCarryingValue,reported,True,True,correct
+NDSN,Industrials,2023,total_debt,1737656000.0,1737056000.0,LongTermDebt+DebtCurrent,derived,True,True,correct
+NDSN,Industrials,2023,operating_cash_flow,641282000.0,641282000.0,NetCashProvidedByUsedInOperatingActivities,reported,True,True,correct
+NDSN,Industrials,2023,capex,34583000.0,34583000.0,PaymentsToAcquirePropertyPlantAndEquipment,reported,True,True,correct
+NDSN,Industrials,2023,shares_outstanding,57016026.0,57016026.0,dei:EntityCommonStockSharesOutstanding,reported,True,True,correct
+NDSN,Industrials,2024,revenue,2689921000.0,2689921000.0,RevenueFromContractWithCustomerExcludingAssessedTax,reported,True,True,correct
+NDSN,Industrials,2024,operating_income,674001000.0,674001000.0,OperatingIncomeLoss,reported,True,True,correct
+NDSN,Industrials,2024,net_income,467284000.0,467284000.0,NetIncomeLoss,reported,True,True,correct
+NDSN,Industrials,2024,total_assets,6000966000.0,6000966000.0,Assets,reported,True,True,correct
+NDSN,Industrials,2024,total_liabilities,3068774000.0,3068774000.0,LiabilitiesAndStockholdersEquity-Equity,derived,True,True,correct
+NDSN,Industrials,2024,equity,2932192000.0,2932192000.0,StockholdersEquity,reported,True,True,correct
+NDSN,Industrials,2024,cash,115952000.0,115952000.0,CashAndCashEquivalentsAtCarryingValue,reported,True,True,correct
+NDSN,Industrials,2024,total_debt,2205188000.0,2205125000.0,LongTermDebt+DebtCurrent,derived,True,True,correct
+NDSN,Industrials,2024,operating_cash_flow,556193000.0,556193000.0,NetCashProvidedByUsedInOperatingActivities,reported,True,True,correct
+NDSN,Industrials,2024,capex,64410000.0,64410000.0,PaymentsToAcquirePropertyPlantAndEquipment,reported,True,True,correct
+NDSN,Industrials,2024,shares_outstanding,57016026.0,57016026.0,dei:EntityCommonStockSharesOutstanding,reported,True,True,correct
+PCAR,Industrials,2022,revenue,28819700000.0,28819700000.0,Revenues,reported,True,True,correct
+PCAR,Industrials,2022,net_income,3011600000.0,3011600000.0,NetIncomeLoss,reported,True,True,correct
+PCAR,Industrials,2022,total_assets,33275500000.0,33275500000.0,Assets,reported,True,True,correct
+PCAR,Industrials,2022,total_liabilities,20108400000.0,20108400000.0,LiabilitiesAndStockholdersEquity-Equity,derived,True,True,correct
+PCAR,Industrials,2022,equity,13167100000.0,13167100000.0,StockholdersEquity,reported,True,True,correct
+PCAR,Industrials,2022,operating_cash_flow,3027000000.0,3027000000.0,NetCashProvidedByUsedInOperatingActivities,reported,True,True,correct
+PCAR,Industrials,2022,capex,525000000.0,525000000.0,PaymentsToAcquirePropertyPlantAndEquipment,reported,True,True,correct
+PCAR,Industrials,2022,shares_outstanding,522513845999.99994,522513846.0,dei:EntityCommonStockSharesOutstanding,reported,False,False,scale
+PCAR,Industrials,2023,revenue,33315500000.0,35127400000.0,Revenues,reported,False,False,other
+PCAR,Industrials,2023,net_income,4600800000.0,4600800000.0,NetIncomeLoss,reported,True,True,correct
+PCAR,Industrials,2023,total_assets,40823400000.0,40823400000.0,Assets,reported,True,True,correct
+PCAR,Industrials,2023,total_liabilities,24944600000.0,24944600000.0,LiabilitiesAndStockholdersEquity-Equity,derived,True,True,correct
+PCAR,Industrials,2023,equity,15878800000.0,15878800000.0,StockholdersEquity,reported,True,True,correct
+PCAR,Industrials,2023,operating_cash_flow,4190000000.0,4190000000.0,NetCashProvidedByUsedInOperatingActivities,reported,True,True,correct
+PCAR,Industrials,2023,capex,695000000.0,695000000.0,PaymentsToAcquirePropertyPlantAndEquipment,reported,True,True,correct
+PCAR,Industrials,2023,shares_outstanding,523883677.00000006,523883677.0,dei:EntityCommonStockSharesOutstanding,reported,True,True,correct
+PCAR,Industrials,2024,revenue,33663800000.000004,33663800000.0,Revenues,reported,True,True,correct
+PCAR,Industrials,2024,net_income,4162000000.0,4162000000.0,NetIncomeLoss,reported,True,True,correct
+PCAR,Industrials,2024,total_assets,43418900000.0,43418900000.0,Assets,reported,True,True,correct
+PCAR,Industrials,2024,total_liabilities,25912000000.0,25912000000.0,LiabilitiesAndStockholdersEquity-Equity,derived,True,True,correct
+PCAR,Industrials,2024,equity,17506900000.0,17506900000.0,StockholdersEquity,reported,True,True,correct
+PCAR,Industrials,2024,operating_cash_flow,4640900000.0,4640900000.0,NetCashProvidedByUsedInOperatingActivities,reported,True,True,correct
+PCAR,Industrials,2024,capex,838700000.0,838700000.0,PaymentsToAcquirePropertyPlantAndEquipment,reported,True,True,correct
+PCAR,Industrials,2024,shares_outstanding,524802603.0,524802603.0,dei:EntityCommonStockSharesOutstanding,reported,True,True,correct
+ADP,Industrials,2022,revenue,16498300000.0,16498300000.0,Revenues,reported,True,True,correct
+ADP,Industrials,2022,net_income,2948900000.0,2948900000.0,NetIncomeLoss,reported,True,True,correct
+ADP,Industrials,2022,total_assets,63068200000.0,63068200000.0,Assets,reported,True,True,correct
+ADP,Industrials,2022,total_liabilities,59842900000.0,59842900000.0,Liabilities,reported,True,True,correct
+ADP,Industrials,2022,equity,3225300000.0,3225300000.0,StockholdersEquity,reported,True,True,correct
+ADP,Industrials,2022,cash,1436300000.0,1436300000.0,CashAndCashEquivalentsAtCarryingValue,reported,True,True,correct
+ADP,Industrials,2022,total_debt,2987100000.0,2988300000.0,LongTermDebt+DebtCurrent,derived,True,True,correct
+ADP,Industrials,2022,operating_cash_flow,3099500000.0,3099500000.0,NetCashProvidedByUsedInOperatingActivities,reported,True,True,correct
+ADP,Industrials,2022,shares_outstanding,416100000.0,415516984.0,dei:EntityCommonStockSharesOutstanding,reported,False,True,other
+ADP,Industrials,2023,revenue,18012200000.0,18012200000.0,Revenues,reported,True,True,correct
+ADP,Industrials,2023,net_income,3412000000.0,3412000000.0,NetIncomeLoss,reported,True,True,correct
+ADP,Industrials,2023,total_assets,50971000000.0,50971000000.0,Assets,reported,True,True,correct
+ADP,Industrials,2023,total_liabilities,47461900000.0,47461900000.0,Liabilities,reported,True,True,correct
+ADP,Industrials,2023,equity,3509100000.0,3509100000.0,StockholdersEquity,reported,True,True,correct
+ADP,Industrials,2023,cash,2083500000.0,2083500000.0,CashAndCashEquivalentsAtCarryingValue,reported,True,True,correct
+ADP,Industrials,2023,total_debt,2989000000.0,2990200000.0,LongTermDebt+DebtCurrent,derived,True,True,correct
+ADP,Industrials,2023,operating_cash_flow,4207600000.000001,4207600000.0,NetCashProvidedByUsedInOperatingActivities,reported,True,True,correct
+ADP,Industrials,2023,shares_outstanding,412100000.0,411986870.0,dei:EntityCommonStockSharesOutstanding,reported,True,True,correct
+ADP,Industrials,2024,revenue,19202600000.0,19202600000.0,Revenues,reported,True,True,correct
+ADP,Industrials,2024,net_income,3752000000.0,3752000000.0,NetIncomeLoss,reported,True,True,correct
+ADP,Industrials,2024,total_assets,54362700000.0,54362700000.0,Assets,reported,True,True,correct
+ADP,Industrials,2024,total_liabilities,49815100000.0,49815100000.0,Liabilities,reported,True,True,correct
+ADP,Industrials,2024,equity,4547600000.0,4547600000.0,StockholdersEquity,reported,True,True,correct
+ADP,Industrials,2024,cash,2913400000.0,2913400000.0,CashAndCashEquivalentsAtCarryingValue,reported,True,True,correct
+ADP,Industrials,2024,total_debt,2991300000.0,2992400000.0,LongTermDebt+DebtCurrent,derived,True,True,correct
+ADP,Industrials,2024,operating_cash_flow,4157600000.000001,4157600000.0,NetCashProvidedByUsedInOperatingActivities,reported,True,True,correct
+ADP,Industrials,2024,shares_outstanding,408100000.0,407795203.0,dei:EntityCommonStockSharesOutstanding,reported,True,True,correct
+HSY,Consumer Staples,2022,revenue,10419294000.0,10419294000.0,RevenueFromContractWithCustomerExcludingAssessedTax,reported,True,True,correct
+HSY,Consumer Staples,2022,gross_profit,4498785000.0,4498785000.0,GrossProfit,reported,True,True,correct
+HSY,Consumer Staples,2022,operating_income,2260787000.0,2260787000.0,OperatingIncomeLoss,reported,True,True,correct
+HSY,Consumer Staples,2022,net_income,1644817000.0,1644817000.0,NetIncomeLoss,reported,True,True,correct
+HSY,Consumer Staples,2022,total_assets,10948820000.0,10948820000.0,Assets,reported,True,True,correct
+HSY,Consumer Staples,2022,total_liabilities,7649276000.0,7649276000.0,Liabilities,reported,True,True,correct
+HSY,Consumer Staples,2022,operating_cash_flow,2327837000.0,2327837000.0,NetCashProvidedByUsedInOperatingActivities,reported,True,True,correct
+HSY,Consumer Staples,2022,capex,519481000.0,519481000.0,PaymentsToAcquirePropertyPlantAndEquipment,reported,True,True,correct
+HSY,Consumer Staples,2023,revenue,11164992000.0,11164992000.0,RevenueFromContractWithCustomerExcludingAssessedTax,reported,True,True,correct
+HSY,Consumer Staples,2023,gross_profit,4997816000.0,4997816000.0,GrossProfit,reported,True,True,correct
+HSY,Consumer Staples,2023,operating_income,2560867000.0,2560867000.0,OperatingIncomeLoss,reported,True,True,correct
+HSY,Consumer Staples,2023,net_income,1861787000.0,1861787000.0,NetIncomeLoss,reported,True,True,correct
+HSY,Consumer Staples,2023,total_assets,11902941000.0,11902941000.0,Assets,reported,True,True,correct
+HSY,Consumer Staples,2023,total_liabilities,7803855000.0,7803855000.0,Liabilities,reported,True,True,correct
+HSY,Consumer Staples,2023,operating_cash_flow,2323190000.0,2323190000.0,NetCashProvidedByUsedInOperatingActivities,reported,True,True,correct
+HSY,Consumer Staples,2023,capex,771109000.0,771109000.0,PaymentsToAcquirePropertyPlantAndEquipment,reported,True,True,correct
+HSY,Consumer Staples,2024,revenue,11202263000.0,11202263000.0,RevenueFromContractWithCustomerExcludingAssessedTax,reported,True,True,correct
+HSY,Consumer Staples,2024,gross_profit,5300888000.0,5300888000.0,GrossProfit,reported,True,True,correct
+HSY,Consumer Staples,2024,operating_income,2898232000.0,2898232000.0,OperatingIncomeLoss,reported,True,True,correct
+HSY,Consumer Staples,2024,net_income,2221239000.0,2221239000.0,NetIncomeLoss,reported,True,True,correct
+HSY,Consumer Staples,2024,total_assets,12946861000.0,12946861000.0,Assets,reported,True,True,correct
+HSY,Consumer Staples,2024,total_liabilities,8232207000.0,8232207000.0,Liabilities,reported,True,True,correct
+HSY,Consumer Staples,2024,equity,4714654000.0,4714654000.0,StockholdersEquity,reported,True,True,correct
+HSY,Consumer Staples,2024,operating_cash_flow,2531596000.0,2531596000.0,NetCashProvidedByUsedInOperatingActivities,reported,True,True,correct
+HSY,Consumer Staples,2024,capex,605942000.0,605942000.0,PaymentsToAcquirePropertyPlantAndEquipment,reported,True,True,correct
+TSN,Consumer Staples,2022,revenue,53282000000.0,53282000000.0,Revenues,reported,True,True,correct
+TSN,Consumer Staples,2022,gross_profit,6668000000.0,6668000000.0,GrossProfit,reported,True,True,correct
+TSN,Consumer Staples,2022,operating_income,4410000000.0,4410000000.0,OperatingIncomeLoss,reported,True,True,correct
+TSN,Consumer Staples,2022,net_income,3238000000.0,3238000000.0,NetIncomeLoss,reported,True,True,correct
+TSN,Consumer Staples,2022,total_assets,36821000000.0,36821000000.0,Assets,reported,True,True,correct
+TSN,Consumer Staples,2022,total_liabilities,17010000000.0,17010000000.0,LiabilitiesAndStockholdersEquity-Equity,derived,True,True,correct
+TSN,Consumer Staples,2022,equity,19702000000.0,19702000000.0,StockholdersEquity,reported,True,True,correct
+TSN,Consumer Staples,2022,cash,1031000000.0,1031000000.0,CashAndCashEquivalentsAtCarryingValue,reported,True,True,correct
+TSN,Consumer Staples,2022,operating_cash_flow,2687000000.0,2687000000.0,NetCashProvidedByUsedInOperatingActivities,reported,True,True,correct
+TSN,Consumer Staples,2022,capex,1887000000.0,1887000000.0,PaymentsToAcquirePropertyPlantAndEquipment,reported,True,True,correct
+TSN,Consumer Staples,2023,revenue,52881000000.0,52881000000.0,Revenues,reported,True,True,correct
+TSN,Consumer Staples,2023,gross_profit,2631000000.0,2631000000.0,GrossProfit,reported,True,True,correct
+TSN,Consumer Staples,2023,operating_income,-395000000.0,-395000000.0,OperatingIncomeLoss,reported,True,True,correct
+TSN,Consumer Staples,2023,net_income,-648000000.0,-648000000.0,NetIncomeLoss,reported,True,True,correct
+TSN,Consumer Staples,2023,total_assets,36251000000.0,36251000000.0,Assets,reported,True,True,correct
+TSN,Consumer Staples,2023,total_liabilities,18096000000.0,17996000000.0,LiabilitiesAndStockholdersEquity-Equity,derived,False,True,other
+TSN,Consumer Staples,2023,equity,18133000000.0,18133000000.0,StockholdersEquity,reported,True,True,correct
+TSN,Consumer Staples,2023,cash,573000000.0,573000000.0,CashAndCashEquivalentsAtCarryingValue,reported,True,True,correct
+TSN,Consumer Staples,2023,operating_cash_flow,1752000000.0,1752000000.0,NetCashProvidedByUsedInOperatingActivities,reported,True,True,correct
+TSN,Consumer Staples,2023,capex,1939000000.0,1939000000.0,PaymentsToAcquirePropertyPlantAndEquipment,reported,True,True,correct
+TSN,Consumer Staples,2024,revenue,53309000000.0,53309000000.0,Revenues,reported,True,True,correct
+TSN,Consumer Staples,2024,gross_profit,3627000000.0,3627000000.0,GrossProfit,reported,True,True,correct
+TSN,Consumer Staples,2024,operating_income,1409000000.0,1409000000.0,OperatingIncomeLoss,reported,True,True,correct
+TSN,Consumer Staples,2024,net_income,800000000.0,800000000.0,NetIncomeLoss,reported,True,True,correct
+TSN,Consumer Staples,2024,total_assets,37100000000.0,37100000000.0,Assets,reported,True,True,correct
+TSN,Consumer Staples,2024,total_liabilities,18586000000.0,18586000000.0,LiabilitiesAndStockholdersEquity-Equity,derived,True,True,correct
+TSN,Consumer Staples,2024,equity,18390000000.0,18390000000.0,StockholdersEquity,reported,True,True,correct
+TSN,Consumer Staples,2024,cash,1717000000.0,1717000000.0,CashAndCashEquivalentsAtCarryingValue,reported,True,True,correct
+TSN,Consumer Staples,2024,operating_cash_flow,2590000000.0,2590000000.0,NetCashProvidedByUsedInOperatingActivities,reported,True,True,correct
+TSN,Consumer Staples,2024,capex,1132000000.0,1132000000.0,PaymentsToAcquirePropertyPlantAndEquipment,reported,True,True,correct
+DLTR,Consumer Staples,2022,revenue,26321200000.0,26321200000.0,Revenues,reported,True,True,correct
+DLTR,Consumer Staples,2022,gross_profit,,7725900000.0,GrossProfit,reported,False,False,missing
+DLTR,Consumer Staples,2022,operating_income,1811400000.0,1811400000.0,OperatingIncomeLoss,reported,True,True,correct
+DLTR,Consumer Staples,2022,net_income,1327900000.0,1327900000.0,NetIncomeLoss,reported,True,True,correct
+DLTR,Consumer Staples,2022,total_assets,21721800000.0,21721800000.0,Assets,reported,True,True,correct
+DLTR,Consumer Staples,2022,total_liabilities,14003300000.0,14003300000.0,Liabilities,reported,True,True,correct
+DLTR,Consumer Staples,2022,equity,7718500000.0,7718500000.0,StockholdersEquity,reported,True,True,correct
+DLTR,Consumer Staples,2022,cash,984900000.0,984900000.0,CashAndCashEquivalentsAtCarryingValue,reported,True,True,correct
+DLTR,Consumer Staples,2022,total_debt,3417000000.0,3417000000.0,LongTermDebt+DebtCurrent,derived,True,True,correct
+DLTR,Consumer Staples,2022,operating_cash_flow,1431500000.0,1431500000.0,NetCashProvidedByUsedInOperatingActivities,reported,True,True,correct
+DLTR,Consumer Staples,2022,capex,1021200000.0,1021200000.0,PaymentsToAcquireProductiveAssets,reported,True,True,correct
+DLTR,Consumer Staples,2022,shares_outstanding,225100000.0,225110329.0,dei:EntityCommonStockSharesOutstanding,reported,True,True,correct
+DLTR,Consumer Staples,2023,revenue,28331700000.0,28331700000.0,Revenues,reported,True,True,correct
+DLTR,Consumer Staples,2023,gross_profit,,8921900000.0,GrossProfit,reported,False,False,missing
+DLTR,Consumer Staples,2023,operating_income,2236300000.0,2236300000.0,OperatingIncomeLoss,reported,True,True,correct
+DLTR,Consumer Staples,2023,net_income,1615400000.0,1615400000.0,NetIncomeLoss,reported,True,True,correct
+DLTR,Consumer Staples,2023,total_assets,23022100000.0,23022100000.0,Assets,reported,True,True,correct
+DLTR,Consumer Staples,2023,total_liabilities,14270600000.0,14270600000.0,Liabilities,reported,True,True,correct
+DLTR,Consumer Staples,2023,equity,8751500000.0,8751500000.0,StockholdersEquity,reported,True,True,correct
+DLTR,Consumer Staples,2023,cash,642800000.0,642800000.0,CashAndCashEquivalentsAtCarryingValue,reported,True,True,correct
+DLTR,Consumer Staples,2023,total_debt,3421600000.0,3421600000.0,LongTermDebt+DebtCurrent,derived,True,True,correct
+DLTR,Consumer Staples,2023,operating_cash_flow,1614800000.0,1614800000.0,NetCashProvidedByUsedInOperatingActivities,reported,True,True,correct
+DLTR,Consumer Staples,2023,capex,1248800000.0,1248800000.0,PaymentsToAcquireProductiveAssets,reported,True,True,correct
+DLTR,Consumer Staples,2023,shares_outstanding,221222984.0,221227564.0,dei:EntityCommonStockSharesOutstanding,reported,True,True,correct
+DLTR,Consumer Staples,2024,revenue,30603800000.0,30603800000.0,Revenues,reported,True,True,correct
+DLTR,Consumer Staples,2024,gross_profit,,9309600000.0,GrossProfit,reported,False,False,missing
+DLTR,Consumer Staples,2024,operating_income,-881800000.0,-881800000.0,OperatingIncomeLoss,reported,True,True,correct
+DLTR,Consumer Staples,2024,net_income,-998400000.0,-998400000.0,NetIncomeLoss,reported,True,True,correct
+DLTR,Consumer Staples,2024,total_assets,22023500000.0,22023500000.0,Assets,reported,True,True,correct
+DLTR,Consumer Staples,2024,total_liabilities,14710400000.0,14710400000.0,Liabilities,reported,True,True,correct
+DLTR,Consumer Staples,2024,equity,7313100000.0,7313100000.0,StockholdersEquity,reported,True,True,correct
+DLTR,Consumer Staples,2024,cash,684900000.0,684900000.0,CashAndCashEquivalentsAtCarryingValue,reported,True,True,correct
+DLTR,Consumer Staples,2024,total_debt,3426300000.0,3426300000.0,LongTermDebt+DebtCurrent,derived,True,True,correct
+DLTR,Consumer Staples,2024,operating_cash_flow,2684500000.0,2684500000.0,NetCashProvidedByUsedInOperatingActivities,reported,True,True,correct
+DLTR,Consumer Staples,2024,capex,2101300000.0,2101300000.0,PaymentsToAcquireProductiveAssets,reported,True,True,correct
+DLTR,Consumer Staples,2024,shares_outstanding,217907206.0,217983018.0,dei:EntityCommonStockSharesOutstanding,reported,True,True,correct
+GIS,Consumer Staples,2022,revenue,18992800000.0,18992800000.0,RevenueFromContractWithCustomerExcludingAssessedTax,reported,True,True,correct
+GIS,Consumer Staples,2022,operating_income,3475800000.0,3475800000.0,OperatingIncomeLoss,reported,True,True,correct
+GIS,Consumer Staples,2022,net_income,2707300000.0,2707300000.0,NetIncomeLoss,reported,True,True,correct
+GIS,Consumer Staples,2022,total_assets,31090100000.0,31090100000.0,Assets,reported,True,True,correct
+GIS,Consumer Staples,2022,total_liabilities,20302100000.0,20302100000.0,Liabilities,reported,True,True,correct
+GIS,Consumer Staples,2022,equity,10542400000.0,10542400000.0,StockholdersEquity,reported,True,True,correct
+GIS,Consumer Staples,2022,cash,569400000.0,569400000.0,CashAndCashEquivalentsAtCarryingValue,reported,True,True,correct
+GIS,Consumer Staples,2022,operating_cash_flow,3316100000.0,3316100000.0,NetCashProvidedByUsedInOperatingActivities,reported,True,True,correct
+GIS,Consumer Staples,2022,capex,568700000.0,568700000.0,PaymentsToAcquirePropertyPlantAndEquipment,reported,True,True,correct
+GIS,Consumer Staples,2022,shares_outstanding,597158440.0,597158440.0,dei:EntityCommonStockSharesOutstanding,reported,True,True,correct
+GIS,Consumer Staples,2023,revenue,20094200000.0,20094200000.0,RevenueFromContractWithCustomerExcludingAssessedTax,reported,True,True,correct
+GIS,Consumer Staples,2023,operating_income,3433800000.0,3433800000.0,OperatingIncomeLoss,reported,True,True,correct
+GIS,Consumer Staples,2023,net_income,2593900000.0,2593900000.0,NetIncomeLoss,reported,True,True,correct
+GIS,Consumer Staples,2023,total_assets,31451700000.0,31451700000.0,Assets,reported,True,True,correct
+GIS,Consumer Staples,2023,total_liabilities,20751700000.0,20751700000.0,Liabilities,reported,True,True,correct
+GIS,Consumer Staples,2023,equity,10449600000.0,10449600000.0,StockholdersEquity,reported,True,True,correct
+GIS,Consumer Staples,2023,cash,585500000.0,585500000.0,CashAndCashEquivalentsAtCarryingValue,reported,True,True,correct
+GIS,Consumer Staples,2023,operating_cash_flow,2778600000.0,2778600000.0,NetCashProvidedByUsedInOperatingActivities,reported,True,True,correct
+GIS,Consumer Staples,2023,capex,689500000.0,689500000.0,PaymentsToAcquirePropertyPlantAndEquipment,reported,True,True,correct
+GIS,Consumer Staples,2023,shares_outstanding,585182745.0,585182745.0,dei:EntityCommonStockSharesOutstanding,reported,True,True,correct
+GIS,Consumer Staples,2024,revenue,19857200000.0,19857200000.0,RevenueFromContractWithCustomerExcludingAssessedTax,reported,True,True,correct
+GIS,Consumer Staples,2024,operating_income,3431700000.0,3431700000.0,OperatingIncomeLoss,reported,True,True,correct
+GIS,Consumer Staples,2024,net_income,2496600000.0,2496600000.0,NetIncomeLoss,reported,True,True,correct
+GIS,Consumer Staples,2024,total_assets,31469900000.0,31469900000.0,Assets,reported,True,True,correct
+GIS,Consumer Staples,2024,total_liabilities,21821400000.0,21821400000.0,Liabilities,reported,True,True,correct
+GIS,Consumer Staples,2024,equity,9396700000.0,9396700000.0,StockholdersEquity,reported,True,True,correct
+GIS,Consumer Staples,2024,cash,418000000.0,418000000.0,CashAndCashEquivalentsAtCarryingValue,reported,True,True,correct
+GIS,Consumer Staples,2024,operating_cash_flow,3302600000.0,3302600000.0,NetCashProvidedByUsedInOperatingActivities,reported,True,True,correct
+GIS,Consumer Staples,2024,capex,774100000.0,774100000.0,PaymentsToAcquirePropertyPlantAndEquipment,reported,True,True,correct
+GIS,Consumer Staples,2024,shares_outstanding,558145667.0,558145667.0,dei:EntityCommonStockSharesOutstanding,reported,True,True,correct
+KR,Consumer Staples,2022,revenue,137888000000.0,137888000000.0,RevenueFromContractWithCustomerExcludingAssessedTax,reported,True,True,correct
+KR,Consumer Staples,2022,operating_income,3477000000.0,3477000000.0,OperatingIncomeLoss,reported,True,True,correct
+KR,Consumer Staples,2022,net_income,1655000000.0,1655000000.0,NetIncomeLoss,reported,True,True,correct
+KR,Consumer Staples,2022,total_assets,49086000000.0,49086000000.0,Assets,reported,True,True,correct
+KR,Consumer Staples,2022,total_liabilities,39657000000.0,39657000000.0,Liabilities,reported,True,True,correct
+KR,Consumer Staples,2022,equity,9452000000.0,9452000000.0,StockholdersEquity,reported,True,True,correct
+KR,Consumer Staples,2022,cash,1821000000.0,1821000000.0,CashAndCashEquivalentsAtCarryingValue,reported,True,True,correct
+KR,Consumer Staples,2022,total_debt,13364000000.0,11745000000.0,LongTermDebt+DebtCurrent,derived,False,False,other
+KR,Consumer Staples,2022,operating_cash_flow,6190000000.0,6190000000.0,NetCashProvidedByUsedInOperatingActivities,reported,True,True,correct
+KR,Consumer Staples,2022,capex,2614000000.0,2614000000.0,PaymentsToAcquireProductiveAssets,reported,True,True,correct
+KR,Consumer Staples,2022,shares_outstanding,723308230.0,723308230.0,dei:EntityCommonStockSharesOutstanding,reported,True,True,correct
+KR,Consumer Staples,2023,revenue,148258000000.0,148258000000.0,RevenueFromContractWithCustomerExcludingAssessedTax,reported,True,True,correct
+KR,Consumer Staples,2023,operating_income,4126000000.0,4126000000.0,OperatingIncomeLoss,reported,True,True,correct
+KR,Consumer Staples,2023,net_income,2244000000.0,2244000000.0,NetIncomeLoss,reported,True,True,correct
+KR,Consumer Staples,2023,total_assets,49623000000.0,49623000000.0,Assets,reported,True,True,correct
+KR,Consumer Staples,2023,total_liabilities,39609000000.0,39609000000.0,Liabilities,reported,True,True,correct
+KR,Consumer Staples,2023,equity,10042000000.0,10042000000.0,StockholdersEquity,reported,True,True,correct
+KR,Consumer Staples,2023,cash,1015000000.0,1015000000.0,CashAndCashEquivalentsAtCarryingValue,reported,True,True,correct
+KR,Consumer Staples,2023,total_debt,13378000000.0,11292000000.0,LongTermDebt+DebtCurrent,derived,False,False,other
+KR,Consumer Staples,2023,operating_cash_flow,4498000000.0,4498000000.0,NetCashProvidedByUsedInOperatingActivities,reported,True,True,correct
+KR,Consumer Staples,2023,capex,3078000000.0,3078000000.0,PaymentsToAcquireProductiveAssets,reported,True,True,correct
+KR,Consumer Staples,2023,shares_outstanding,717467532.0,717467532.0,dei:EntityCommonStockSharesOutstanding,reported,True,True,correct
+KR,Consumer Staples,2024,revenue,150039000000.0,150039000000.0,RevenueFromContractWithCustomerExcludingAssessedTax,reported,True,True,correct
+KR,Consumer Staples,2024,operating_income,3096000000.0,3096000000.0,OperatingIncomeLoss,reported,True,True,correct
+KR,Consumer Staples,2024,net_income,2164000000.0,2164000000.0,NetIncomeLoss,reported,True,True,correct
+KR,Consumer Staples,2024,total_assets,50505000000.0,50505000000.0,Assets,reported,True,True,correct
+KR,Consumer Staples,2024,total_liabilities,38904000000.0,38904000000.0,Liabilities,reported,True,True,correct
+KR,Consumer Staples,2024,equity,11615000000.0,11615000000.0,StockholdersEquity,reported,True,True,correct
+KR,Consumer Staples,2024,cash,1883000000.0,1883000000.0,CashAndCashEquivalentsAtCarryingValue,reported,True,True,correct
+KR,Consumer Staples,2024,total_debt,12226000000.0,10187000000.0,LongTermDebt+DebtCurrent,derived,False,False,other
+KR,Consumer Staples,2024,operating_cash_flow,6788000000.0,6788000000.0,NetCashProvidedByUsedInOperatingActivities,reported,True,True,correct
+KR,Consumer Staples,2024,capex,3904000000.0,3904000000.0,PaymentsToAcquireProductiveAssets,reported,True,True,correct
+KR,Consumer Staples,2024,shares_outstanding,721687844.0,721687844.0,dei:EntityCommonStockSharesOutstanding,reported,True,True,correct
+PEP,Consumer Staples,2022,revenue,86392000000.0,86392000000.0,Revenues,reported,True,True,correct
+PEP,Consumer Staples,2022,gross_profit,45816000000.0,45816000000.0,GrossProfit,reported,True,True,correct
+PEP,Consumer Staples,2022,operating_income,11512000000.0,11512000000.0,OperatingIncomeLoss,reported,True,True,correct
+PEP,Consumer Staples,2022,net_income,8910000000.0,8910000000.0,NetIncomeLoss,reported,True,True,correct
+PEP,Consumer Staples,2022,total_assets,92187000000.0,92187000000.0,Assets,reported,True,True,correct
+PEP,Consumer Staples,2022,total_liabilities,74914000000.0,74914000000.0,Liabilities,reported,True,True,correct
+PEP,Consumer Staples,2022,equity,17149000000.0,17149000000.0,StockholdersEquity,reported,True,True,correct
+PEP,Consumer Staples,2022,cash,4954000000.0,4954000000.0,CashAndCashEquivalentsAtCarryingValue,reported,True,True,correct
+PEP,Consumer Staples,2022,total_debt,39071000000.0,39071000000.0,LongTermDebt+DebtCurrent,derived,True,True,correct
+PEP,Consumer Staples,2022,operating_cash_flow,10811000000.0,10811000000.0,NetCashProvidedByUsedInOperatingActivities,reported,True,True,correct
+PEP,Consumer Staples,2022,capex,5207000000.0,5207000000.0,PaymentsToAcquireProductiveAssets,reported,True,True,correct
+PEP,Consumer Staples,2022,shares_outstanding,1377251316.0,1377251316.0,dei:EntityCommonStockSharesOutstanding,reported,True,True,correct
+PEP,Consumer Staples,2023,revenue,91471000000.0,91471000000.0,Revenues,reported,True,True,correct
+PEP,Consumer Staples,2023,gross_profit,49590000000.0,49590000000.0,GrossProfit,reported,True,True,correct
+PEP,Consumer Staples,2023,operating_income,11986000000.0,11986000000.0,OperatingIncomeLoss,reported,True,True,correct
+PEP,Consumer Staples,2023,net_income,9074000000.0,9074000000.0,NetIncomeLoss,reported,True,True,correct
+PEP,Consumer Staples,2023,total_assets,100495000000.0,100495000000.0,Assets,reported,True,True,correct
+PEP,Consumer Staples,2023,total_liabilities,81858000000.0,81858000000.0,Liabilities,reported,True,True,correct
+PEP,Consumer Staples,2023,equity,18503000000.0,18503000000.0,StockholdersEquity,reported,True,True,correct
+PEP,Consumer Staples,2023,cash,9711000000.0,9711000000.0,CashAndCashEquivalentsAtCarryingValue,reported,True,True,correct
+PEP,Consumer Staples,2023,total_debt,44105000000.0,44105000000.0,LongTermDebt+DebtCurrent,derived,True,True,correct
+PEP,Consumer Staples,2023,operating_cash_flow,13442000000.0,13442000000.0,NetCashProvidedByUsedInOperatingActivities,reported,True,True,correct
+PEP,Consumer Staples,2023,capex,5518000000.0,5518000000.0,PaymentsToAcquireProductiveAssets,reported,True,True,correct
+PEP,Consumer Staples,2023,shares_outstanding,1374429271.0,1374429271.0,dei:EntityCommonStockSharesOutstanding,reported,True,True,correct
+PEP,Consumer Staples,2024,revenue,91854000000.0,91854000000.0,Revenues,reported,True,True,correct
+PEP,Consumer Staples,2024,gross_profit,50110000000.0,50110000000.0,GrossProfit,reported,True,True,correct
+PEP,Consumer Staples,2024,operating_income,12887000000.0,12887000000.0,OperatingIncomeLoss,reported,True,True,correct
+PEP,Consumer Staples,2024,net_income,9578000000.0,9578000000.0,NetIncomeLoss,reported,True,True,correct
+PEP,Consumer Staples,2024,total_assets,99467000000.0,99467000000.0,Assets,reported,True,True,correct
+PEP,Consumer Staples,2024,total_liabilities,81296000000.0,81296000000.0,Liabilities,reported,True,True,correct
+PEP,Consumer Staples,2024,equity,18041000000.0,18041000000.0,StockholdersEquity,reported,True,True,correct
+PEP,Consumer Staples,2024,cash,8505000000.0,8505000000.0,CashAndCashEquivalentsAtCarryingValue,reported,True,True,correct
+PEP,Consumer Staples,2024,total_debt,44306000000.0,44306000000.0,LongTermDebt+DebtCurrent,derived,True,True,correct
+PEP,Consumer Staples,2024,operating_cash_flow,12507000000.0,12507000000.0,NetCashProvidedByUsedInOperatingActivities,reported,True,True,correct
+PEP,Consumer Staples,2024,capex,5318000000.0,5318000000.0,PaymentsToAcquireProductiveAssets,reported,True,True,correct
+PEP,Consumer Staples,2024,shares_outstanding,1371499838.0,1371499838.0,dei:EntityCommonStockSharesOutstanding,reported,True,True,correct
+COST,Consumer Staples,2022,revenue,226954000000.0,226954000000.0,Revenues,reported,True,True,correct
+COST,Consumer Staples,2022,operating_income,7793000000.0,7793000000.0,OperatingIncomeLoss,reported,True,True,correct
+COST,Consumer Staples,2022,net_income,5844000000.0,5844000000.0,NetIncomeLoss,reported,True,True,correct
+COST,Consumer Staples,2022,total_assets,64166000000.0,64166000000.0,Assets,reported,True,True,correct
+COST,Consumer Staples,2022,total_liabilities,43519000000.0,43519000000.0,Liabilities,reported,True,True,correct
+COST,Consumer Staples,2022,equity,20642000000.0,20642000000.0,StockholdersEquity,reported,True,True,correct
+COST,Consumer Staples,2022,cash,10203000000.0,10203000000.0,CashAndCashEquivalentsAtCarryingValue,reported,True,True,correct
+COST,Consumer Staples,2022,total_debt,6557000000.0,6557000000.0,LongTermDebt+DebtCurrent,derived,True,True,correct
+COST,Consumer Staples,2022,operating_cash_flow,7392000000.0,7392000000.0,NetCashProvidedByUsedInOperatingActivities,reported,True,True,correct
+COST,Consumer Staples,2022,capex,3891000000.0,3891000000.0,PaymentsToAcquirePropertyPlantAndEquipment,reported,True,True,correct
+COST,Consumer Staples,2022,shares_outstanding,442604145.0,442604145.0,dei:EntityCommonStockSharesOutstanding,reported,True,True,correct
+COST,Consumer Staples,2023,revenue,242290000000.0,242290000000.0,Revenues,reported,True,True,correct
+COST,Consumer Staples,2023,operating_income,8114000000.0,8114000000.0,OperatingIncomeLoss,reported,True,True,correct
+COST,Consumer Staples,2023,net_income,6292000000.0,6292000000.0,NetIncomeLoss,reported,True,True,correct
+COST,Consumer Staples,2023,total_assets,68994000000.0,68994000000.0,Assets,reported,True,True,correct
+COST,Consumer Staples,2023,total_liabilities,43936000000.0,43936000000.0,Liabilities,reported,True,True,correct
+COST,Consumer Staples,2023,equity,25058000000.0,25058000000.0,StockholdersEquity,reported,True,True,correct
+COST,Consumer Staples,2023,cash,13700000000.0,13700000000.0,CashAndCashEquivalentsAtCarryingValue,reported,True,True,correct
+COST,Consumer Staples,2023,total_debt,6458000000.0,6458000000.0,LongTermDebt+DebtCurrent,derived,True,True,correct
+COST,Consumer Staples,2023,operating_cash_flow,11068000000.0,11068000000.0,NetCashProvidedByUsedInOperatingActivities,reported,True,True,correct
+COST,Consumer Staples,2023,capex,4323000000.0,4323000000.0,PaymentsToAcquirePropertyPlantAndEquipment,reported,True,True,correct
+COST,Consumer Staples,2023,shares_outstanding,442793000.0,442740572.0,dei:EntityCommonStockSharesOutstanding,reported,True,True,correct
+COST,Consumer Staples,2024,revenue,254453000000.0,254453000000.0,Revenues,reported,True,True,correct
+COST,Consumer Staples,2024,operating_income,9285000000.0,9285000000.0,OperatingIncomeLoss,reported,True,True,correct
+COST,Consumer Staples,2024,net_income,7367000000.0,7367000000.0,NetIncomeLoss,reported,True,True,correct
+COST,Consumer Staples,2024,total_assets,69831000000.0,69831000000.0,Assets,reported,True,True,correct
+COST,Consumer Staples,2024,total_liabilities,46209000000.0,46209000000.0,Liabilities,reported,True,True,correct
+COST,Consumer Staples,2024,equity,23622000000.0,23622000000.0,StockholdersEquity,reported,True,True,correct
+COST,Consumer Staples,2024,cash,9906000000.0,9906000000.0,CashAndCashEquivalentsAtCarryingValue,reported,True,True,correct
+COST,Consumer Staples,2024,total_debt,5897000000.0,5897000000.0,LongTermDebt+DebtCurrent,derived,True,True,correct
+COST,Consumer Staples,2024,operating_cash_flow,11339000000.0,11339000000.0,NetCashProvidedByUsedInOperatingActivities,reported,True,True,correct
+COST,Consumer Staples,2024,capex,4710000000.0,4710000000.0,PaymentsToAcquirePropertyPlantAndEquipment,reported,True,True,correct
+COST,Consumer Staples,2024,shares_outstanding,443126000.0,443073537.0,dei:EntityCommonStockSharesOutstanding,reported,True,True,correct
+PG,Consumer Staples,2022,revenue,80187000000.0,80187000000.0,Revenues,reported,True,True,correct
+PG,Consumer Staples,2022,operating_income,17813000000.0,17813000000.0,OperatingIncomeLoss,reported,True,True,correct
+PG,Consumer Staples,2022,net_income,14742000000.0,14742000000.0,NetIncomeLoss,reported,True,True,correct
+PG,Consumer Staples,2022,total_assets,117208000000.0,117208000000.0,Assets,reported,True,True,correct
+PG,Consumer Staples,2022,total_liabilities,70354000000.0,70354000000.0,Liabilities,reported,True,True,correct
+PG,Consumer Staples,2022,total_debt,31493000000.0,31493000000.0,LongTermDebt+DebtCurrent,derived,True,True,correct
+PG,Consumer Staples,2022,operating_cash_flow,16723000000.0,16723000000.0,NetCashProvidedByUsedInOperatingActivities,reported,True,True,correct
+PG,Consumer Staples,2022,capex,2931000000.0,3156000000.0,PaymentsToAcquirePropertyPlantAndEquipment,reported,False,False,other
+PG,Consumer Staples,2022,shares_outstanding,2389553883.0,2389553883.0,dei:EntityCommonStockSharesOutstanding,reported,True,True,correct
+PG,Consumer Staples,2023,revenue,82006000000.0,82006000000.0,Revenues,reported,True,True,correct
+PG,Consumer Staples,2023,operating_income,18134000000.0,18134000000.0,OperatingIncomeLoss,reported,True,True,correct
+PG,Consumer Staples,2023,net_income,14653000000.0,14653000000.0,NetIncomeLoss,reported,True,True,correct
+PG,Consumer Staples,2023,total_assets,120829000000.0,120829000000.0,Assets,reported,True,True,correct
+PG,Consumer Staples,2023,total_liabilities,73764000000.0,73764000000.0,Liabilities,reported,True,True,correct
+PG,Consumer Staples,2023,total_debt,34607000000.0,34607000000.0,LongTermDebt+DebtCurrent,derived,True,True,correct
+PG,Consumer Staples,2023,operating_cash_flow,16848000000.0,16848000000.0,NetCashProvidedByUsedInOperatingActivities,reported,True,True,correct
+PG,Consumer Staples,2023,capex,2837000000.0,3062000000.0,PaymentsToAcquirePropertyPlantAndEquipment,reported,False,False,other
+PG,Consumer Staples,2023,shares_outstanding,2357306187.0,2357306187.0,dei:EntityCommonStockSharesOutstanding,reported,True,True,correct
+PG,Consumer Staples,2024,revenue,84039000000.0,84039000000.0,Revenues,reported,True,True,correct
+PG,Consumer Staples,2024,operating_income,18545000000.0,18545000000.0,OperatingIncomeLoss,reported,True,True,correct
+PG,Consumer Staples,2024,net_income,14879000000.0,14879000000.0,NetIncomeLoss,reported,True,True,correct
+PG,Consumer Staples,2024,total_assets,122370000000.0,122370000000.0,Assets,reported,True,True,correct
+PG,Consumer Staples,2024,total_liabilities,71811000000.0,71811000000.0,Liabilities,reported,True,True,correct
+PG,Consumer Staples,2024,total_debt,32460000000.0,32460000000.0,LongTermDebt+DebtCurrent,derived,True,True,correct
+PG,Consumer Staples,2024,operating_cash_flow,19846000000.0,19846000000.0,NetCashProvidedByUsedInOperatingActivities,reported,True,True,correct
+PG,Consumer Staples,2024,capex,2900000000.0,3322000000.0,PaymentsToAcquirePropertyPlantAndEquipment,reported,False,False,other
+PG,Consumer Staples,2024,shares_outstanding,2354050987.0,2354050987.0,dei:EntityCommonStockSharesOutstanding,reported,True,True,correct
+WMT,Consumer Staples,2022,revenue,572754000000.0,572754000000.0,Revenues,reported,True,True,correct
+WMT,Consumer Staples,2022,operating_income,25942000000.0,25942000000.0,OperatingIncomeLoss,reported,True,True,correct
+WMT,Consumer Staples,2022,net_income,13673000000.0,13673000000.0,NetIncomeLoss,reported,True,True,correct
+WMT,Consumer Staples,2022,total_assets,244860000000.0,244860000000.0,Assets,reported,True,True,correct
+WMT,Consumer Staples,2022,total_liabilities,152969000000.0,152969000000.0,LiabilitiesAndStockholdersEquity-Equity,derived,True,True,correct
+WMT,Consumer Staples,2022,equity,83253000000.0,83253000000.0,StockholdersEquity,reported,True,True,correct
+WMT,Consumer Staples,2022,cash,14760000000.0,14760000000.0,CashAndCashEquivalentsAtCarryingValue,reported,True,True,correct
+WMT,Consumer Staples,2022,total_debt,38087000000.0,38077000000.0,LongTermDebt+DebtCurrent,derived,True,True,correct
+WMT,Consumer Staples,2022,operating_cash_flow,24181000000.0,24181000000.0,NetCashProvidedByUsedInOperatingActivities,reported,True,True,correct
+WMT,Consumer Staples,2022,capex,13106000000.0,13106000000.0,PaymentsToAcquirePropertyPlantAndEquipment,reported,True,True,correct
+WMT,Consumer Staples,2022,shares_outstanding,2751779629.0,2751779629.0,dei:EntityCommonStockSharesOutstanding,reported,True,True,correct
+WMT,Consumer Staples,2023,revenue,611289000000.0,611289000000.0,Revenues,reported,True,True,correct
+WMT,Consumer Staples,2023,operating_income,20428000000.0,20428000000.0,OperatingIncomeLoss,reported,True,True,correct
+WMT,Consumer Staples,2023,net_income,11680000000.0,11680000000.0,NetIncomeLoss,reported,True,True,correct
+WMT,Consumer Staples,2023,total_assets,243197000000.0,243197000000.0,Assets,reported,True,True,correct
+WMT,Consumer Staples,2023,total_liabilities,159443000000.0,159443000000.0,LiabilitiesAndStockholdersEquity-Equity,derived,True,True,correct
+WMT,Consumer Staples,2023,equity,76693000000.0,76693000000.0,StockholdersEquity,reported,True,True,correct
+WMT,Consumer Staples,2023,cash,8625000000.0,8625000000.0,CashAndCashEquivalentsAtCarryingValue,reported,True,True,correct
+WMT,Consumer Staples,2023,total_debt,39212000000.0,39212000000.0,LongTermDebt+DebtCurrent,derived,True,True,correct
+WMT,Consumer Staples,2023,operating_cash_flow,28841000000.0,28841000000.0,NetCashProvidedByUsedInOperatingActivities,reported,True,True,correct
+WMT,Consumer Staples,2023,capex,16857000000.0,16857000000.0,PaymentsToAcquirePropertyPlantAndEquipment,reported,True,True,correct
+WMT,Consumer Staples,2023,shares_outstanding,2695655933.0,2695655933.0,dei:EntityCommonStockSharesOutstanding,reported,True,True,correct
+WMT,Consumer Staples,2024,revenue,648125000000.0,648125000000.0,Revenues,reported,True,True,correct
+WMT,Consumer Staples,2024,operating_income,27012000000.0,27012000000.0,OperatingIncomeLoss,reported,True,True,correct
+WMT,Consumer Staples,2024,net_income,15511000000.0,15511000000.0,NetIncomeLoss,reported,True,True,correct
+WMT,Consumer Staples,2024,total_assets,252399000000.0,252399000000.0,Assets,reported,True,True,correct
+WMT,Consumer Staples,2024,total_liabilities,162050000000.0,162050000000.0,LiabilitiesAndStockholdersEquity-Equity,derived,True,True,correct
+WMT,Consumer Staples,2024,equity,83861000000.0,83861000000.0,StockholdersEquity,reported,True,True,correct
+WMT,Consumer Staples,2024,cash,9867000000.0,9867000000.0,CashAndCashEquivalentsAtCarryingValue,reported,True,True,correct
+WMT,Consumer Staples,2024,total_debt,40457000000.0,40457000000.0,LongTermDebt+DebtCurrent,derived,True,True,correct
+WMT,Consumer Staples,2024,operating_cash_flow,35726000000.0,35726000000.0,NetCashProvidedByUsedInOperatingActivities,reported,True,True,correct
+WMT,Consumer Staples,2024,capex,20606000000.0,20606000000.0,PaymentsToAcquirePropertyPlantAndEquipment,reported,True,True,correct
+WMT,Consumer Staples,2024,shares_outstanding,8058048674.0,8058048674.0,dei:EntityCommonStockSharesOutstanding,reported,True,True,correct
+MKC,Consumer Staples,2022,revenue,6350500000.0,6350500000.0,Revenues,reported,True,True,correct
+MKC,Consumer Staples,2022,gross_profit,2274500000.0,2274500000.0,GrossProfit,reported,True,True,correct
+MKC,Consumer Staples,2022,operating_income,863600000.0,863600000.0,OperatingIncomeLoss,reported,True,True,correct
+MKC,Consumer Staples,2022,net_income,682000000.0,682000000.0,NetIncomeLoss,reported,True,True,correct
+MKC,Consumer Staples,2022,total_assets,13124900000.0,13124900000.0,Assets,reported,True,True,correct
+MKC,Consumer Staples,2022,total_liabilities,8425700000.000001,8425700000.0,Liabilities,reported,True,True,correct
+MKC,Consumer Staples,2022,equity,4680500000.0,4680500000.0,StockholdersEquity,reported,True,True,correct
+MKC,Consumer Staples,2022,cash,334000000.0,334000000.0,CashAndCashEquivalentsAtCarryingValue,reported,True,True,correct
+MKC,Consumer Staples,2022,total_debt,5149600000.0,6374200000.0,LongTermDebt+DebtCurrent,derived,False,False,other
+MKC,Consumer Staples,2022,operating_cash_flow,651500000.0,651500000.0,NetCashProvidedByUsedInOperatingActivities,reported,True,True,correct
+MKC,Consumer Staples,2022,capex,262000000.0,262000000.0,PaymentsToAcquirePropertyPlantAndEquipment,reported,True,True,correct
+MKC,Consumer Staples,2023,revenue,6662200000.0,6662200000.0,Revenues,reported,True,True,correct
+MKC,Consumer Staples,2023,gross_profit,2502500000.0,2502500000.0,GrossProfit,reported,True,True,correct
+MKC,Consumer Staples,2023,operating_income,963000000.0,963000000.0,OperatingIncomeLoss,reported,True,True,correct
+MKC,Consumer Staples,2023,net_income,624200000.0,680600000.0,NetIncomeLoss,reported,False,False,other
+MKC,Consumer Staples,2023,total_assets,12862300000.0,12862300000.0,Assets,reported,True,True,correct
+MKC,Consumer Staples,2023,total_liabilities,7778800000.0,7778800000.0,Liabilities,reported,True,True,correct
+MKC,Consumer Staples,2023,equity,5060700000.0,5060700000.0,StockholdersEquity,reported,True,True,correct
+MKC,Consumer Staples,2023,cash,166600000.0,166600000.0,CashAndCashEquivalentsAtCarryingValue,reported,True,True,correct
+MKC,Consumer Staples,2023,total_debt,4411400000.0,4680800000.0,LongTermDebt+DebtCurrent,derived,False,False,other
+MKC,Consumer Staples,2023,operating_cash_flow,1237300000.0,1237300000.0,NetCashProvidedByUsedInOperatingActivities,reported,True,True,correct
+MKC,Consumer Staples,2023,capex,263899999.99999997,263900000.0,PaymentsToAcquireProductiveAssets,reported,True,True,correct
+MKC,Consumer Staples,2024,revenue,6723700000.0,6723700000.0,Revenues,reported,True,True,correct
+MKC,Consumer Staples,2024,gross_profit,2591000000.0,2591000000.0,GrossProfit,reported,True,True,correct
+MKC,Consumer Staples,2024,operating_income,1060300000.0,1060300000.0,OperatingIncomeLoss,reported,True,True,correct
+MKC,Consumer Staples,2024,net_income,788500000.0,788500000.0,NetIncomeLoss,reported,True,True,correct
+MKC,Consumer Staples,2024,total_assets,13070300000.0,13070300000.0,Assets,reported,True,True,correct
+MKC,Consumer Staples,2024,total_liabilities,7753500000.0,7753500000.0,Liabilities,reported,True,True,correct
+MKC,Consumer Staples,2024,equity,5291000000.0,5291000000.0,StockholdersEquity,reported,True,True,correct
+MKC,Consumer Staples,2024,cash,186100000.0,186100000.0,CashAndCashEquivalentsAtCarryingValue,reported,True,True,correct
+MKC,Consumer Staples,2024,total_debt,4341900000.0,4773200000.0,LongTermDebt+DebtCurrent,derived,False,False,other
+MKC,Consumer Staples,2024,operating_cash_flow,921900000.0,921900000.0,NetCashProvidedByUsedInOperatingActivities,reported,True,True,correct
+MKC,Consumer Staples,2024,capex,274900000.0,274900000.0,PaymentsToAcquireProductiveAssets,reported,True,True,correct
+HAL,Energy,2022,revenue,20297000000.0,20297000000.0,RevenueFromContractWithCustomerIncludingAssessedTax,reported,True,True,correct
+HAL,Energy,2022,operating_income,2707000000.0,2707000000.0,OperatingIncomeLoss,reported,True,True,correct
+HAL,Energy,2022,net_income,1572000000.0,1572000000.0,NetIncomeLoss,reported,True,True,correct
+HAL,Energy,2022,total_assets,23255000000.0,23255000000.0,Assets,reported,True,True,correct
+HAL,Energy,2022,total_liabilities,15278000000.0,15278000000.0,Liabilities,reported,True,True,correct
+HAL,Energy,2022,equity,7948000000.0,7948000000.0,StockholdersEquity,reported,True,True,correct
+HAL,Energy,2022,cash,2346000000.0,2346000000.0,CashAndCashEquivalentsAtCarryingValue,reported,True,True,correct
+HAL,Energy,2022,total_debt,7928000000.0,7928000000.0,LongTermDebt+DebtCurrent,derived,True,True,correct
+HAL,Energy,2022,operating_cash_flow,2242000000.0,2242000000.0,NetCashProvidedByUsedInOperatingActivities,reported,True,True,correct
+HAL,Energy,2022,capex,1011000000.0,1011000000.0,PaymentsToAcquireProductiveAssets,reported,True,True,correct
+HAL,Energy,2022,shares_outstanding,904081200.0,904081200.0,dei:EntityCommonStockSharesOutstanding,reported,True,True,correct
+HAL,Energy,2023,revenue,23018000000.0,23018000000.0,RevenueFromContractWithCustomerIncludingAssessedTax,reported,True,True,correct
+HAL,Energy,2023,operating_income,4083000000.0,4083000000.0,OperatingIncomeLoss,reported,True,True,correct
+HAL,Energy,2023,net_income,2638000000.0,2638000000.0,NetIncomeLoss,reported,True,True,correct
+HAL,Energy,2023,total_assets,24683000000.0,24683000000.0,Assets,reported,True,True,correct
+HAL,Energy,2023,total_liabilities,15250000000.0,15250000000.0,Liabilities,reported,True,True,correct
+HAL,Energy,2023,equity,9391000000.0,9391000000.0,StockholdersEquity,reported,True,True,correct
+HAL,Energy,2023,cash,2264000000.0,2264000000.0,CashAndCashEquivalentsAtCarryingValue,reported,True,True,correct
+HAL,Energy,2023,operating_cash_flow,3458000000.0,3458000000.0,NetCashProvidedByUsedInOperatingActivities,reported,True,True,correct
+HAL,Energy,2023,capex,1379000000.0,1379000000.0,PaymentsToAcquireProductiveAssets,reported,True,True,correct
+HAL,Energy,2023,shares_outstanding,890101601.0,890101601.0,dei:EntityCommonStockSharesOutstanding,reported,True,True,correct
+HAL,Energy,2024,revenue,22944000000.0,22944000000.0,RevenueFromContractWithCustomerIncludingAssessedTax,reported,True,True,correct
+HAL,Energy,2024,operating_income,3822000000.0,3822000000.0,OperatingIncomeLoss,reported,True,True,correct
+HAL,Energy,2024,net_income,2501000000.0,2501000000.0,NetIncomeLoss,reported,True,True,correct
+HAL,Energy,2024,total_assets,25587000000.0,25587000000.0,Assets,reported,True,True,correct
+HAL,Energy,2024,total_liabilities,15039000000.0,15039000000.0,Liabilities,reported,True,True,correct
+HAL,Energy,2024,equity,10506000000.0,10506000000.0,StockholdersEquity,reported,True,True,correct
+HAL,Energy,2024,cash,2618000000.0,2618000000.0,CashAndCashEquivalentsAtCarryingValue,reported,True,True,correct
+HAL,Energy,2024,total_debt,7541000000.0,7922000000.0,LongTermDebt+DebtCurrent,derived,False,False,wrong concept
+HAL,Energy,2024,operating_cash_flow,3865000000.0,3865000000.0,NetCashProvidedByUsedInOperatingActivities,reported,True,True,correct
+HAL,Energy,2024,capex,1442000000.0,1442000000.0,PaymentsToAcquireProductiveAssets,reported,True,True,correct
+HAL,Energy,2024,shares_outstanding,868091623.0,868091623.0,dei:EntityCommonStockSharesOutstanding,reported,True,True,correct
+EQT,Energy,2022,revenue,7497689000.0,12114168000.0,RevenueFromContractWithCustomerExcludingAssessedTax,reported,False,False,wrong concept
+EQT,Energy,2022,operating_income,2717997000.0,2717997000.0,OperatingIncomeLoss,reported,True,True,correct
+EQT,Energy,2022,net_income,1770965000.0,1770965000.0,NetIncomeLoss,reported,True,True,correct
+EQT,Energy,2022,total_assets,22669926000.0,22669926000.0,Assets,reported,True,True,correct
+EQT,Energy,2022,total_liabilities,11456598000.0,11456598000.0,Liabilities,reported,True,True,correct
+EQT,Energy,2022,equity,11172474000.0,11172474000.0,StockholdersEquity,reported,True,True,correct
+EQT,Energy,2022,cash,1458644000.0,1458644000.0,CashAndCashEquivalentsAtCarryingValue,reported,True,True,correct
+EQT,Energy,2022,total_debt,5678965000.0,5678965000.0,LongTermDebt+DebtCurrent,derived,True,True,correct
+EQT,Energy,2022,operating_cash_flow,3465560000.0,3465560000.0,NetCashProvidedByUsedInOperatingActivities,reported,True,True,correct
+EQT,Energy,2022,capex,1400443000.0,1400443000.0,PaymentsToAcquirePropertyPlantAndEquipment,reported,True,True,correct
+EQT,Energy,2022,shares_outstanding,360360130.0,360360130.0,dei:EntityCommonStockSharesOutstanding,reported,True,True,correct
+EQT,Energy,2023,revenue,6908923000.0,6908923000.0,Revenues,reported,True,True,correct
+EQT,Energy,2023,operating_income,2314411000.0,2314411000.0,OperatingIncomeLoss,reported,True,True,correct
+EQT,Energy,2023,net_income,1735232000.0,1735232000.0,NetIncomeLoss,reported,True,True,correct
+EQT,Energy,2023,total_assets,25285098000.0,25285098000.0,Assets,reported,True,True,correct
+EQT,Energy,2023,total_liabilities,10504281000.0,10504281000.0,Liabilities,reported,True,True,correct
+EQT,Energy,2023,equity,14773200000.0,14773200000.0,StockholdersEquity,reported,True,True,correct
+EQT,Energy,2023,cash,80977000.0,80977000.0,CashAndCashEquivalentsAtCarryingValue,reported,True,True,correct
+EQT,Energy,2023,total_debt,5795113000.0,5795113000.0,LongTermDebt+DebtCurrent,derived,True,True,correct
+EQT,Energy,2023,operating_cash_flow,3178850000.0,3178850000.0,NetCashProvidedByUsedInOperatingActivities,reported,True,True,correct
+EQT,Energy,2023,capex,2019037000.0,2019037000.0,PaymentsToAcquirePropertyPlantAndEquipment,reported,True,True,correct
+EQT,Energy,2023,shares_outstanding,440427000.0,440427000.0,dei:EntityCommonStockSharesOutstanding,reported,True,True,correct
+EQT,Energy,2024,revenue,5273309000.0,5273309000.0,Revenues,reported,True,True,correct
+EQT,Energy,2024,operating_income,685296000.0,685296000.0,OperatingIncomeLoss,reported,True,True,correct
+EQT,Energy,2024,net_income,230577000.0,230577000.0,NetIncomeLoss,reported,True,True,correct
+EQT,Energy,2024,total_assets,39830255000.0,39830255000.0,Assets,reported,True,True,correct
+EQT,Energy,2024,total_liabilities,15552119000.0,15552119000.0,Liabilities,reported,True,True,correct
+EQT,Energy,2024,equity,20597628000.0,20597628000.0,StockholdersEquity,reported,True,True,correct
+EQT,Energy,2024,cash,202093000.0,202093000.0,CashAndCashEquivalentsAtCarryingValue,reported,True,True,correct
+EQT,Energy,2024,total_debt,9324177000.0,9324177000.0,LongTermDebt+DebtCurrent,derived,True,True,correct
+EQT,Energy,2024,operating_cash_flow,2826973000.0,2826973000.0,NetCashProvidedByUsedInOperatingActivities,reported,True,True,correct
+EQT,Energy,2024,capex,2253709000.0,2253709000.0,PaymentsToAcquirePropertyPlantAndEquipment,reported,True,True,correct
+EQT,Energy,2024,shares_outstanding,597441000.0,597441000.0,dei:EntityCommonStockSharesOutstanding,reported,True,True,correct
+FANG,Energy,2022,revenue,9643000000.0,9643000000.0,Revenues,reported,True,True,correct
+FANG,Energy,2022,operating_income,6508000000.0,6508000000.0,OperatingIncomeLoss,reported,True,True,correct
+FANG,Energy,2022,net_income,4386000000.0,4386000000.0,NetIncomeLoss,reported,True,True,correct
+FANG,Energy,2022,total_assets,26209000000.0,26209000000.0,Assets,reported,True,True,correct
+FANG,Energy,2022,total_liabilities,10519000000.0,10519000000.0,Liabilities,reported,True,True,correct
+FANG,Energy,2022,equity,15009000000.0,15009000000.0,StockholdersEquity,reported,True,True,correct
+FANG,Energy,2022,cash,157000000.0,157000000.0,CashAndCashEquivalentsAtCarryingValue,reported,True,True,correct
+FANG,Energy,2022,total_debt,6248000000.0,6248000000.0,LongTermDebt+DebtCurrent,derived,True,True,correct
+FANG,Energy,2022,operating_cash_flow,6325000000.0,6325000000.0,NetCashProvidedByUsedInOperatingActivities,reported,True,True,correct
+FANG,Energy,2022,shares_outstanding,179840797.0,183590330.0,dei:EntityCommonStockSharesOutstanding,reported,False,False,other
+FANG,Energy,2023,revenue,8412000000.0,8412000000.0,Revenues,reported,True,True,correct
+FANG,Energy,2023,operating_income,4570000000.0,4570000000.0,OperatingIncomeLoss,reported,True,True,correct
+FANG,Energy,2023,net_income,3143000000.0,3143000000.0,NetIncomeLoss,reported,True,True,correct
+FANG,Energy,2023,total_assets,29001000000.0,29001000000.0,Assets,reported,True,True,correct
+FANG,Energy,2023,total_liabilities,11571000000.0,11571000000.0,Liabilities,reported,True,True,correct
+FANG,Energy,2023,equity,16625000000.0,16625000000.0,StockholdersEquity,reported,True,True,correct
+FANG,Energy,2023,cash,582000000.0,582000000.0,CashAndCashEquivalentsAtCarryingValue,reported,True,True,correct
+FANG,Energy,2023,total_debt,6641000000.0,6641000000.0,LongTermDebt+DebtCurrent,derived,True,True,correct
+FANG,Energy,2023,operating_cash_flow,5920000000.0,5920000000.0,NetCashProvidedByUsedInOperatingActivities,reported,True,True,correct
+FANG,Energy,2023,shares_outstanding,178723871.0,178446583.0,dei:EntityCommonStockSharesOutstanding,reported,False,True,other
+FANG,Energy,2024,revenue,11066000000.0,11066000000.0,Revenues,reported,True,True,correct
+FANG,Energy,2024,operating_income,4396000000.0,4396000000.0,OperatingIncomeLoss,reported,True,True,correct
+FANG,Energy,2024,net_income,3338000000.0,3338000000.0,NetIncomeLoss,reported,True,True,correct
+FANG,Energy,2024,total_assets,67292000000.0,67292000000.0,Assets,reported,True,True,correct
+FANG,Energy,2024,total_liabilities,27430000000.0,27430000000.0,Liabilities,reported,True,True,correct
+FANG,Energy,2024,equity,37736000000.0,37736000000.0,StockholdersEquity,reported,True,True,correct
+FANG,Energy,2024,cash,161000000.0,161000000.0,CashAndCashEquivalentsAtCarryingValue,reported,True,True,correct
+FANG,Energy,2024,total_debt,12975000000.0,12975000000.0,LongTermDebt+DebtCurrent,derived,True,True,correct
+FANG,Energy,2024,operating_cash_flow,6413000000.0,6413000000.0,NetCashProvidedByUsedInOperatingActivities,reported,True,True,correct
+FANG,Energy,2024,shares_outstanding,290984373.0,289440898.0,dei:EntityCommonStockSharesOutstanding,reported,False,True,other
+OXY,Energy,2022,revenue,36634000000.0,36634000000.0,Revenues,reported,True,True,correct
+OXY,Energy,2022,net_income,12504000000.0,13304000000.0,NetIncomeLoss,reported,False,False,other
+OXY,Energy,2022,total_assets,72609000000.0,72609000000.0,Assets,reported,True,True,correct
+OXY,Energy,2022,total_liabilities,42524000000.0,42524000000.0,LiabilitiesAndStockholdersEquity-Equity,derived,True,True,correct
+OXY,Energy,2022,equity,30085000000.0,30085000000.0,StockholdersEquity,reported,True,True,correct
+OXY,Energy,2022,cash,984000000.0,984000000.0,CashAndCashEquivalentsAtCarryingValue,reported,True,True,correct
+OXY,Energy,2022,total_debt,19835000000.0,19146000000.0,LongTermDebt+DebtCurrent,derived,False,False,other
+OXY,Energy,2022,operating_cash_flow,16810000000.0,16810000000.0,NetCashProvidedByUsedInOperatingActivities,reported,True,True,correct
+OXY,Energy,2022,capex,4497000000.0,4497000000.0,PaymentsToAcquirePropertyPlantAndEquipment,reported,True,True,correct
+OXY,Energy,2022,shares_outstanding,900072447.0,900072447.0,dei:EntityCommonStockSharesOutstanding,reported,True,True,correct
+OXY,Energy,2023,revenue,28257000000.0,28325000000.0,RevenueFromContractWithCustomerExcludingAssessedTax,reported,False,True,wrong concept
+OXY,Energy,2023,net_income,3773000000.0,4696000000.0,NetIncomeLoss,reported,False,False,other
+OXY,Energy,2023,total_assets,74008000000.0,74008000000.0,Assets,reported,True,True,correct
+OXY,Energy,2023,total_liabilities,43659000000.0,43659000000.0,LiabilitiesAndStockholdersEquity-Equity,derived,True,True,correct
+OXY,Energy,2023,equity,30250000000.0,30250000000.0,StockholdersEquity,reported,True,True,correct
+OXY,Energy,2023,cash,1426000000.0,1426000000.0,CashAndCashEquivalentsAtCarryingValue,reported,True,True,correct
+OXY,Energy,2023,total_debt,19738000000.0,19001000000.0,LongTermDebt+DebtCurrent,derived,False,False,other
+OXY,Energy,2023,operating_cash_flow,12308000000.0,12308000000.0,NetCashProvidedByUsedInOperatingActivities,reported,True,True,correct
+OXY,Energy,2023,capex,6270000000.0,6270000000.0,PaymentsToAcquirePropertyPlantAndEquipment,reported,True,True,correct
+OXY,Energy,2023,shares_outstanding,879499439.0,879499439.0,dei:EntityCommonStockSharesOutstanding,reported,True,True,correct
+OXY,Energy,2024,revenue,26725000000.0,27413000000.0,RevenueFromContractWithCustomerExcludingAssessedTax,reported,False,False,wrong concept
+OXY,Energy,2024,total_assets,85445000000.0,85445000000.0,Assets,reported,True,True,correct
+OXY,Energy,2024,total_liabilities,50965000000.0,50965000000.0,LiabilitiesAndStockholdersEquity-Equity,derived,True,True,correct
+OXY,Energy,2024,equity,34159000000.0,34159000000.0,StockholdersEquity,reported,True,True,correct
+OXY,Energy,2024,cash,2132000000.0,2132000000.0,CashAndCashEquivalentsAtCarryingValue,reported,True,True,correct
+OXY,Energy,2024,total_debt,26116000000.0,25323000000.0,LongTermDebt+DebtCurrent,derived,False,False,other
+OXY,Energy,2024,operating_cash_flow,11439000000.0,11439000000.0,NetCashProvidedByUsedInOperatingActivities,reported,True,True,correct
+OXY,Energy,2024,capex,7018000000.0,7018000000.0,PaymentsToAcquirePropertyPlantAndEquipment,reported,True,True,correct
+OXY,Energy,2024,shares_outstanding,938500965.0,938500965.0,dei:EntityCommonStockSharesOutstanding,reported,True,True,correct
+VLO,Energy,2022,revenue,176383000000.0,176383000000.0,RevenueFromContractWithCustomerIncludingAssessedTax,reported,True,True,correct
+VLO,Energy,2022,operating_income,15690000000.0,15690000000.0,OperatingIncomeLoss,reported,True,True,correct
+VLO,Energy,2022,net_income,11528000000.0,11528000000.0,NetIncomeLoss,reported,True,True,correct
+VLO,Energy,2022,total_assets,60982000000.0,60982000000.0,Assets,reported,True,True,correct
+VLO,Energy,2022,total_liabilities,35514000000.0,35514000000.0,LiabilitiesAndStockholdersEquity-Equity,derived,True,True,correct
+VLO,Energy,2022,equity,23561000000.0,23561000000.0,StockholdersEquity,reported,True,True,correct
+VLO,Energy,2022,cash,4862000000.0,4862000000.0,CashAndCashEquivalentsAtCarryingValue,reported,True,True,correct
+VLO,Energy,2022,total_debt,11635000000.0,10350000000.0,LongTermDebt+DebtCurrent,derived,False,False,other
+VLO,Energy,2022,operating_cash_flow,12574000000.0,12574000000.0,NetCashProvidedByUsedInOperatingActivities,reported,True,True,correct
+VLO,Energy,2022,capex,2737000000.0,2737000000.0,PaymentsToAcquireProductiveAssets,reported,True,True,correct
+VLO,Energy,2022,shares_outstanding,371150836.0,371150836.0,dei:EntityCommonStockSharesOutstanding,reported,True,True,correct
+VLO,Energy,2023,revenue,144766000000.0,144766000000.0,RevenueFromContractWithCustomerIncludingAssessedTax,reported,True,True,correct
+VLO,Energy,2023,operating_income,11858000000.0,11858000000.0,OperatingIncomeLoss,reported,True,True,correct
+VLO,Energy,2023,net_income,8835000000.0,8835000000.0,NetIncomeLoss,reported,True,True,correct
+VLO,Energy,2023,total_assets,63056000000.0,63056000000.0,Assets,reported,True,True,correct
+VLO,Energy,2023,total_liabilities,34532000000.0,34532000000.0,LiabilitiesAndStockholdersEquity-Equity,derived,True,True,correct
+VLO,Energy,2023,equity,26346000000.0,26346000000.0,StockholdersEquity,reported,True,True,correct
+VLO,Energy,2023,cash,5424000000.0,5424000000.0,CashAndCashEquivalentsAtCarryingValue,reported,True,True,correct
+VLO,Energy,2023,total_debt,11524000000.0,10624000000.0,LongTermDebt+DebtCurrent,derived,False,False,other
+VLO,Energy,2023,operating_cash_flow,9229000000.0,9229000000.0,NetCashProvidedByUsedInOperatingActivities,reported,True,True,correct
+VLO,Energy,2023,capex,911000000.0,1916000000.0,PaymentsToAcquireProductiveAssets,reported,False,False,other
+VLO,Energy,2023,shares_outstanding,332481908.0,332481908.0,dei:EntityCommonStockSharesOutstanding,reported,True,True,correct
+VLO,Energy,2024,revenue,129881000000.0,129881000000.0,RevenueFromContractWithCustomerIncludingAssessedTax,reported,True,True,correct
+VLO,Energy,2024,operating_income,3755000000.0,3755000000.0,OperatingIncomeLoss,reported,True,True,correct
+VLO,Energy,2024,net_income,2770000000.0,2770000000.0,NetIncomeLoss,reported,True,True,correct
+VLO,Energy,2024,total_assets,60143000000.0,60143000000.0,Assets,reported,True,True,correct
+VLO,Energy,2024,total_liabilities,32622000000.0,32622000000.0,LiabilitiesAndStockholdersEquity-Equity,derived,True,True,correct
+VLO,Energy,2024,equity,24512000000.0,24512000000.0,StockholdersEquity,reported,True,True,correct
+VLO,Energy,2024,cash,4657000000.0,4657000000.0,CashAndCashEquivalentsAtCarryingValue,reported,True,True,correct
+VLO,Energy,2024,total_debt,10463000000.0,8828000000.0,LongTermDebt+DebtCurrent,derived,False,False,other
+VLO,Energy,2024,operating_cash_flow,6683000000.0,6683000000.0,NetCashProvidedByUsedInOperatingActivities,reported,True,True,correct
+VLO,Energy,2024,capex,2057000000.0,2057000000.0,PaymentsToAcquireProductiveAssets,reported,True,True,correct
+VLO,Energy,2024,shares_outstanding,314977519.0,314977519.0,dei:EntityCommonStockSharesOutstanding,reported,True,True,correct
+PSX,Energy,2022,revenue,169990000000.0,169990000000.0,RevenueFromContractWithCustomerExcludingAssessedTax,reported,True,True,correct
+PSX,Energy,2022,net_income,11024000000.0,11024000000.0,NetIncomeLoss,reported,True,True,correct
+PSX,Energy,2022,total_assets,76442000000.0,76442000000.0,Assets,reported,True,True,correct
+PSX,Energy,2022,total_liabilities,42336000000.0,42336000000.0,Liabilities,reported,True,True,correct
+PSX,Energy,2022,equity,29494000000.0,29494000000.0,StockholdersEquity,reported,True,True,correct
+PSX,Energy,2022,cash,6133000000.0,6133000000.0,CashAndCashEquivalentsAtCarryingValue,reported,True,True,correct
+PSX,Energy,2022,operating_cash_flow,10813000000.0,10813000000.0,NetCashProvidedByUsedInOperatingActivities,reported,True,True,correct
+PSX,Energy,2022,shares_outstanding,463907156.0,463907156.0,dei:EntityCommonStockSharesOutstanding,reported,True,True,correct
+PSX,Energy,2023,revenue,147399000000.0,147399000000.0,RevenueFromContractWithCustomerExcludingAssessedTax,reported,True,True,correct
+PSX,Energy,2023,net_income,7015000000.0,7015000000.0,NetIncomeLoss,reported,True,True,correct
+PSX,Energy,2023,total_assets,75501000000.0,75501000000.0,Assets,reported,True,True,correct
+PSX,Energy,2023,total_liabilities,43851000000.0,43851000000.0,Liabilities,reported,True,True,correct
+PSX,Energy,2023,equity,30583000000.0,30583000000.0,StockholdersEquity,reported,True,True,correct
+PSX,Energy,2023,cash,3323000000.0,3323000000.0,CashAndCashEquivalentsAtCarryingValue,reported,True,True,correct
+PSX,Energy,2023,operating_cash_flow,7029000000.0,7029000000.0,NetCashProvidedByUsedInOperatingActivities,reported,True,True,correct
+PSX,Energy,2023,shares_outstanding,427824429.0,427824429.0,dei:EntityCommonStockSharesOutstanding,reported,True,True,correct
+PSX,Energy,2024,revenue,143153000000.0,143153000000.0,RevenueFromContractWithCustomerExcludingAssessedTax,reported,True,True,correct
+PSX,Energy,2024,net_income,2117000000.0,2117000000.0,NetIncomeLoss,reported,True,True,correct
+PSX,Energy,2024,total_assets,72582000000.0,72582000000.0,Assets,reported,True,True,correct
+PSX,Energy,2024,total_liabilities,44119000000.0,44119000000.0,Liabilities,reported,True,True,correct
+PSX,Energy,2024,equity,27408000000.0,27408000000.0,StockholdersEquity,reported,True,True,correct
+PSX,Energy,2024,cash,1738000000.0,1738000000.0,CashAndCashEquivalentsAtCarryingValue,reported,True,True,correct
+PSX,Energy,2024,operating_cash_flow,4191000000.0,4191000000.0,NetCashProvidedByUsedInOperatingActivities,reported,True,True,correct
+PSX,Energy,2024,shares_outstanding,407698347.0,407698347.0,dei:EntityCommonStockSharesOutstanding,reported,True,True,correct
+EOG,Energy,2022,revenue,25702000000.0,25702000000.0,Revenues,reported,True,True,correct
+EOG,Energy,2022,operating_income,9966000000.0,9966000000.0,OperatingIncomeLoss,reported,True,True,correct
+EOG,Energy,2022,net_income,7759000000.0,7759000000.0,NetIncomeLoss,reported,True,True,correct
+EOG,Energy,2022,total_assets,41371000000.0,41371000000.0,Assets,reported,True,True,correct
+EOG,Energy,2022,total_liabilities,16592000000.0,16592000000.0,LiabilitiesAndStockholdersEquity-Equity,derived,True,True,correct
+EOG,Energy,2022,equity,24779000000.0,24779000000.0,StockholdersEquity,reported,True,True,correct
+EOG,Energy,2022,cash,5972000000.0,5972000000.0,CashAndCashEquivalentsAtCarryingValue,reported,True,True,correct
+EOG,Energy,2022,total_debt,5078000000.0,5078000000.0,LongTermDebt+DebtCurrent,derived,True,True,correct
+EOG,Energy,2022,operating_cash_flow,11093000000.0,11093000000.0,NetCashProvidedByUsedInOperatingActivities,reported,True,True,correct
+EOG,Energy,2022,shares_outstanding,587723622.0,587723622.0,dei:EntityCommonStockSharesOutstanding,reported,True,True,correct
+EOG,Energy,2023,revenue,24186000000.0,24186000000.0,Revenues,reported,True,True,correct
+EOG,Energy,2023,operating_income,9603000000.0,9603000000.0,OperatingIncomeLoss,reported,True,True,correct
+EOG,Energy,2023,net_income,7594000000.0,7594000000.0,NetIncomeLoss,reported,True,True,correct
+EOG,Energy,2023,total_assets,43857000000.0,43857000000.0,Assets,reported,True,True,correct
+EOG,Energy,2023,total_liabilities,15767000000.0,15767000000.0,LiabilitiesAndStockholdersEquity-Equity,derived,True,True,correct
+EOG,Energy,2023,equity,28090000000.0,28090000000.0,StockholdersEquity,reported,True,True,correct
+EOG,Energy,2023,cash,5278000000.0,5278000000.0,CashAndCashEquivalentsAtCarryingValue,reported,True,True,correct
+EOG,Energy,2023,total_debt,3799000000.0,3799000000.0,LongTermDebt+DebtCurrent,derived,True,True,correct
+EOG,Energy,2023,operating_cash_flow,11340000000.0,11340000000.0,NetCashProvidedByUsedInOperatingActivities,reported,True,True,correct
+EOG,Energy,2023,shares_outstanding,580860368.0,580001872.0,dei:EntityCommonStockSharesOutstanding,reported,False,True,other
+EOG,Energy,2024,revenue,23698000000.0,23698000000.0,Revenues,reported,True,True,correct
+EOG,Energy,2024,operating_income,8082000000.0,8082000000.0,OperatingIncomeLoss,reported,True,True,correct
+EOG,Energy,2024,net_income,6403000000.0,6403000000.0,NetIncomeLoss,reported,True,True,correct
+EOG,Energy,2024,total_assets,47186000000.0,47186000000.0,Assets,reported,True,True,correct
+EOG,Energy,2024,total_liabilities,17835000000.0,17835000000.0,LiabilitiesAndStockholdersEquity-Equity,derived,True,True,correct
+EOG,Energy,2024,equity,29351000000.0,29351000000.0,StockholdersEquity,reported,True,True,correct
+EOG,Energy,2024,cash,7092000000.0,7092000000.0,CashAndCashEquivalentsAtCarryingValue,reported,True,True,correct
+EOG,Energy,2024,total_debt,4752000000.0,4752000000.0,LongTermDebt+DebtCurrent,derived,True,True,correct
+EOG,Energy,2024,operating_cash_flow,12143000000.0,12143000000.0,NetCashProvidedByUsedInOperatingActivities,reported,True,True,correct
+EOG,Energy,2024,shares_outstanding,553926330.0,553926330.0,dei:EntityCommonStockSharesOutstanding,reported,True,True,correct
+XOM,Energy,2022,revenue,398675000000.0,413680000000.0,Revenues,reported,False,False,other
+XOM,Energy,2022,net_income,55740000000.0,55740000000.0,NetIncomeLoss,reported,True,True,correct
+XOM,Energy,2022,total_assets,369067000000.0,369067000000.0,Assets,reported,True,True,correct
+XOM,Energy,2022,total_liabilities,166594000000.0,166594000000.0,Liabilities,reported,True,True,correct
+XOM,Energy,2022,equity,195049000000.0,195049000000.0,StockholdersEquity,reported,True,True,correct
+XOM,Energy,2022,cash,29640000000.0,29640000000.0,CashAndCashEquivalentsAtCarryingValue,reported,True,True,correct
+XOM,Energy,2022,operating_cash_flow,76797000000.0,76797000000.0,NetCashProvidedByUsedInOperatingActivities,reported,True,True,correct
+XOM,Energy,2022,capex,18407000000.0,18407000000.0,PaymentsToAcquirePropertyPlantAndEquipment,reported,True,True,correct
+XOM,Energy,2022,shares_outstanding,4070984988.0,4070984988.0,dei:EntityCommonStockSharesOutstanding,reported,True,True,correct
+XOM,Energy,2023,revenue,334697000000.0,344582000000.0,Revenues,reported,False,False,other
+XOM,Energy,2023,net_income,36010000000.0,36010000000.0,NetIncomeLoss,reported,True,True,correct
+XOM,Energy,2023,total_assets,376317000000.0,376317000000.0,Assets,reported,True,True,correct
+XOM,Energy,2023,total_liabilities,163779000000.0,163779000000.0,Liabilities,reported,True,True,correct
+XOM,Energy,2023,equity,204802000000.0,204802000000.0,StockholdersEquity,reported,True,True,correct
+XOM,Energy,2023,cash,31539000000.0,31539000000.0,CashAndCashEquivalentsAtCarryingValue,reported,True,True,correct
+XOM,Energy,2023,operating_cash_flow,55369000000.0,55369000000.0,NetCashProvidedByUsedInOperatingActivities,reported,True,True,correct
+XOM,Energy,2023,capex,21919000000.0,21919000000.0,PaymentsToAcquirePropertyPlantAndEquipment,reported,True,True,correct
+XOM,Energy,2023,shares_outstanding,3967844307.0,3967844307.0,dei:EntityCommonStockSharesOutstanding,reported,True,True,correct
+XOM,Energy,2024,revenue,339247000000.0,349585000000.0,Revenues,reported,False,False,other
+XOM,Energy,2024,net_income,33680000000.0,33680000000.0,NetIncomeLoss,reported,True,True,correct
+XOM,Energy,2024,total_assets,453475000000.0,453475000000.0,Assets,reported,True,True,correct
+XOM,Energy,2024,total_liabilities,182869000000.0,182869000000.0,Liabilities,reported,True,True,correct
+XOM,Energy,2024,equity,263705000000.0,263705000000.0,StockholdersEquity,reported,True,True,correct
+XOM,Energy,2024,cash,23029000000.0,23029000000.0,CashAndCashEquivalentsAtCarryingValue,reported,True,True,correct
+XOM,Energy,2024,operating_cash_flow,55022000000.0,55022000000.0,NetCashProvidedByUsedInOperatingActivities,reported,True,True,correct
+XOM,Energy,2024,capex,24306000000.0,24306000000.0,PaymentsToAcquirePropertyPlantAndEquipment,reported,True,True,correct
+XOM,Energy,2024,shares_outstanding,4339143313.0,4339143313.0,dei:EntityCommonStockSharesOutstanding,reported,True,True,correct
+WMB,Energy,2022,revenue,10965000000.0,17773000000.0,RevenueFromContractWithCustomerExcludingAssessedTax,reported,False,False,wrong concept
+WMB,Energy,2022,operating_income,3018000000.0,3018000000.0,OperatingIncomeLoss,reported,True,True,correct
+WMB,Energy,2022,net_income,2049000000.0,2049000000.0,NetIncomeLoss,reported,True,True,correct
+WMB,Energy,2022,total_assets,48433000000.0,48433000000.0,Assets,reported,True,True,correct
+WMB,Energy,2022,total_liabilities,34388000000.0,34388000000.0,LiabilitiesAndStockholdersEquity-Equity,derived,True,True,correct
+WMB,Energy,2022,equity,11485000000.0,11485000000.0,StockholdersEquity,reported,True,True,correct
+WMB,Energy,2022,cash,152000000.0,152000000.0,CashAndCashEquivalentsAtCarryingValue,reported,True,True,correct
+WMB,Energy,2022,operating_cash_flow,4889000000.0,4889000000.0,NetCashProvidedByUsedInOperatingActivities,reported,True,True,correct
+WMB,Energy,2022,capex,2253000000.0,2253000000.0,PaymentsToAcquirePropertyPlantAndEquipment,reported,True,True,correct
+WMB,Energy,2022,shares_outstanding,1218562959.0,1218562959.0,dei:EntityCommonStockSharesOutstanding,reported,True,True,correct
+WMB,Energy,2023,revenue,10907000000.0,11996000000.0,RevenueFromContractWithCustomerExcludingAssessedTax,reported,False,False,wrong concept
+WMB,Energy,2023,operating_income,4311000000.0,4311000000.0,OperatingIncomeLoss,reported,True,True,correct
+WMB,Energy,2023,net_income,3179000000.0,3179000000.0,NetIncomeLoss,reported,True,True,correct
+WMB,Energy,2023,total_assets,52627000000.0,52627000000.0,Assets,reported,True,True,correct
+WMB,Energy,2023,total_liabilities,37736000000.0,37736000000.0,LiabilitiesAndStockholdersEquity-Equity,derived,True,True,correct
+WMB,Energy,2023,equity,12402000000.0,12402000000.0,StockholdersEquity,reported,True,True,correct
+WMB,Energy,2023,operating_cash_flow,5938000000.0,5938000000.0,NetCashProvidedByUsedInOperatingActivities,reported,True,True,correct
+WMB,Energy,2023,capex,2516000000.0,2516000000.0,PaymentsToAcquirePropertyPlantAndEquipment,reported,True,True,correct
+WMB,Energy,2023,shares_outstanding,1216750000.0,1216750172.0,dei:EntityCommonStockSharesOutstanding,reported,True,True,correct
+WMB,Energy,2024,revenue,10503000000.0,12632000000.0,RevenueFromContractWithCustomerExcludingAssessedTax,reported,False,False,wrong concept
+WMB,Energy,2024,operating_income,3339000000.0,3339000000.0,OperatingIncomeLoss,reported,True,True,correct
+WMB,Energy,2024,net_income,2225000000.0,2225000000.0,NetIncomeLoss,reported,True,True,correct
+WMB,Energy,2024,total_assets,54532000000.0,54532000000.0,Assets,reported,True,True,correct
+WMB,Energy,2024,total_liabilities,39692000000.0,39692000000.0,LiabilitiesAndStockholdersEquity-Equity,derived,True,True,correct
+WMB,Energy,2024,equity,12436000000.0,12436000000.0,StockholdersEquity,reported,True,True,correct
+WMB,Energy,2024,operating_cash_flow,,4974000000.0,NetCashProvidedByUsedInOperatingActivities,reported,False,False,missing
+WMB,Energy,2024,capex,,2573000000.0,PaymentsToAcquirePropertyPlantAndEquipment,reported,False,False,missing
+WMB,Energy,2024,shares_outstanding,1219369295.0,1219369295.0,dei:EntityCommonStockSharesOutstanding,reported,True,True,correct
+SLB,Energy,2022,revenue,28091000000.0,28091000000.0,RevenueFromContractWithCustomerExcludingAssessedTax,reported,True,True,correct
+SLB,Energy,2022,operating_income,,5011000000.0,OperatingIncomeLoss,reported,False,False,missing
+SLB,Energy,2022,net_income,3441000000.0,3441000000.0,NetIncomeLoss,reported,True,True,correct
+SLB,Energy,2022,total_assets,43135000000.0,43135000000.0,Assets,reported,True,True,correct
+SLB,Energy,2022,total_liabilities,25146000000.0,25146000000.0,Liabilities,reported,True,True,correct
+SLB,Energy,2022,equity,17685000000.0,17685000000.0,StockholdersEquity,reported,True,True,correct
+SLB,Energy,2022,total_debt,12226000000.0,10594000000.0,LongTermDebt+DebtCurrent,derived,False,False,other
+SLB,Energy,2022,operating_cash_flow,3720000000.0,3720000000.0,NetCashProvidedByUsedInOperatingActivities,reported,True,True,correct
+SLB,Energy,2022,capex,1618000000.0,1618000000.0,PaymentsToAcquirePropertyPlantAndEquipment,reported,True,True,correct
+SLB,Energy,2022,shares_outstanding,1420188492.0,1420188492.0,dei:EntityCommonStockSharesOutstanding,reported,True,True,correct
+SLB,Energy,2023,revenue,33135000000.0,33135000000.0,RevenueFromContractWithCustomerExcludingAssessedTax,reported,True,True,correct
+SLB,Energy,2023,operating_income,,6523000000.0,OperatingIncomeLoss,reported,False,False,missing
+SLB,Energy,2023,net_income,4203000000.0,4203000000.0,NetIncomeLoss,reported,True,True,correct
+SLB,Energy,2023,total_assets,47957000000.0,47957000000.0,Assets,reported,True,True,correct
+SLB,Energy,2023,total_liabilities,26598000000.0,26598000000.0,Liabilities,reported,True,True,correct
+SLB,Energy,2023,equity,20189000000.0,20189000000.0,StockholdersEquity,reported,True,True,correct
+SLB,Energy,2023,total_debt,11965000000.0,10842000000.0,LongTermDebt+DebtCurrent,derived,False,False,other
+SLB,Energy,2023,operating_cash_flow,6637000000.0,6637000000.0,NetCashProvidedByUsedInOperatingActivities,reported,True,True,correct
+SLB,Energy,2023,capex,1939000000.0,1939000000.0,PaymentsToAcquirePropertyPlantAndEquipment,reported,True,True,correct
+SLB,Energy,2023,shares_outstanding,1427394843.0,1427394843.0,dei:EntityCommonStockSharesOutstanding,reported,True,True,correct
+SLB,Energy,2024,revenue,36289000000.0,36289000000.0,RevenueFromContractWithCustomerExcludingAssessedTax,reported,True,True,correct
+SLB,Energy,2024,net_income,4461000000.0,4461000000.0,NetIncomeLoss,reported,True,True,correct
+SLB,Energy,2024,total_assets,48935000000.0,48935000000.0,Assets,reported,True,True,correct
+SLB,Energy,2024,total_liabilities,26585000000.0,26585000000.0,Liabilities,reported,True,True,correct
+SLB,Energy,2024,equity,21130000000.0,21130000000.0,StockholdersEquity,reported,True,True,correct
+SLB,Energy,2024,total_debt,12074000000.0,11023000000.0,LongTermDebt+DebtCurrent,derived,False,False,other
+SLB,Energy,2024,operating_cash_flow,6602000000.0,6602000000.0,NetCashProvidedByUsedInOperatingActivities,reported,True,True,correct
+SLB,Energy,2024,capex,1931000000.0,1931000000.0,PaymentsToAcquirePropertyPlantAndEquipment,reported,True,True,correct
+SLB,Energy,2024,shares_outstanding,1400850420.0,1400850420.0,dei:EntityCommonStockSharesOutstanding,reported,True,True,correct

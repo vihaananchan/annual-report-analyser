@@ -1,0 +1,4 @@
+run,what changed,figures,correct,accuracy
+1,first full run,1597,1451,0.9086
+2,section cutter fixed for missing statement tables,1597,1478,0.9255
+3,second fix to the section cutter (final run),1597,1496,0.9368

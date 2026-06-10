@@ -1,0 +1,6 @@
+sector,n,correct,accuracy,ci_low,ci_high,within_1pct
+Consumer Staples,316,302,0.9557,0.927,0.9734,0.9589
+Energy,295,265,0.8983,0.8585,0.9278,0.9119
+Health Care,335,317,0.9463,0.9167,0.9657,0.9761
+Industrials,313,291,0.9297,0.8959,0.9531,0.9425
+Information Technology,338,321,0.9497,0.9209,0.9684,0.9793

@@ -9,8 +9,8 @@ from datetime import date
 
 import pandas as pd
 
-from config import DATA, RAW
-from src.download import sec_get
+from config import DATA, RAW, TONE_YEARS
+from src.download import list_10ks, sec_get
 
 FACTS_DIR = RAW / "companyfacts"
 YEAR_RANGE = (350, 380)  # days, so 52 and 53 week years both pass
@@ -199,9 +199,40 @@ def build_truth() -> pd.DataFrame:
     return pd.DataFrame(out)
 
 
+def revenue_growth() -> pd.DataFrame:
+    """Revenue growth in the year after each sample report.
+
+    Both figures come from the next year's 10-K: its own revenue and its prior-year
+    comparison column. That keeps the two on the same accounting basis.
+    """
+    filings = pd.read_csv(DATA / "filings.csv", dtype={"cik": str})
+    rows = []
+    for ticker, group in filings.groupby("ticker", sort=False):
+        cik = group["cik"].iloc[0]
+        facts = load_facts(cik)
+        tenks = list_10ks(cik)
+        for fy in TONE_YEARS:
+            nxt = tenks[tenks["fy"] == fy + 1].tail(1)
+            row = {"ticker": ticker, "fy": fy, "next_accession": None, "revenue_next": None,
+                   "revenue_base": None, "revenue_growth": None}
+            if not nxt.empty:
+                n = nxt.iloc[0]
+                new, _ = first_tag(facts, TAGS["revenue"], n["accession"], n["period_end"])
+                old, _ = first_tag(facts, TAGS["revenue"], n["accession"], n["period_end"], True)
+                row.update({"next_accession": n["accession"], "revenue_next": new,
+                            "revenue_base": old})
+                if new is not None and old:
+                    row["revenue_growth"] = new / old - 1
+            rows.append(row)
+    return pd.DataFrame(rows)
+
+
 def main() -> None:
     truth = build_truth()
     truth.to_csv(DATA / "xbrl_truth.csv", index=False)
+    growth = revenue_growth()
+    growth.round(5).to_csv(DATA / "growth.csv", index=False)
+    print(growth["revenue_growth"].notna().sum(), "of", len(growth), "growth figures")
     have = truth.groupby("field")["value"].apply(lambda s: s.notna().mean()).round(2)
     print(len(truth), "rows")
     print(have.to_string())

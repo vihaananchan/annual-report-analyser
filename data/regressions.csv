@@ -1,0 +1,5 @@
+outcome,measure,coef,se,ci_low,ci_high,p,n,r2
+bhar,net tone,-0.00773,0.01785,-0.04272,0.02727,0.66513,150,0.06919
+bhar,negative share,-0.01298,0.01488,-0.04215,0.01619,0.38315,150,0.07079
+revenue_growth,net tone,0.0044,0.01036,-0.0159,0.02471,0.67089,150,0.07808
+revenue_growth,negative share,-0.00062,0.00948,-0.01919,0.01795,0.94807,150,0.07709

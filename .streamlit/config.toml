@@ -1,0 +1,73 @@
+[server]
+enableStaticServing = true
+
+[browser]
+gatherUsageStats = false
+
+# Ledger design system. Light and dark are both defined, and Streamlit's own
+# theme switch moves between them.
+[theme]
+font = "Inter"
+codeFont = "JetBrains Mono"
+baseRadius = "6px"
+buttonRadius = "4px"
+showWidgetBorder = true
+headingFontWeights = [600, 600, 600, 600, 600, 600]
+headingFontSizes = ["2rem", "1.5rem", "1.25rem", "1rem", "0.875rem", "0.75rem"]
+
+[[theme.fontFaces]]
+family = "Inter"
+url = "app/static/fonts/inter-400.woff2"
+weight = 400
+
+[[theme.fontFaces]]
+family = "Inter"
+url = "app/static/fonts/inter-500.woff2"
+weight = 500
+
+[[theme.fontFaces]]
+family = "Inter"
+url = "app/static/fonts/inter-600.woff2"
+weight = 600
+
+[[theme.fontFaces]]
+family = "JetBrains Mono"
+url = "app/static/fonts/jetbrains-mono-400.woff2"
+weight = 400
+
+[[theme.fontFaces]]
+family = "JetBrains Mono"
+url = "app/static/fonts/jetbrains-mono-500.woff2"
+weight = 500
+
+[theme.light]
+primaryColor = "#1E4E79"
+backgroundColor = "#F6F5F1"
+secondaryBackgroundColor = "#F0EFEA"
+textColor = "#0F1B2D"
+linkColor = "#1E4E79"
+borderColor = "#CFCCC4"
+dataframeBorderColor = "#E4E2DC"
+dataframeHeaderBackgroundColor = "#F0EFEA"
+chartCategoricalColors = ["#2B6CB0", "#B8801A", "#13A08C", "#C05621", "#6B5FB5", "#6F8A1F"]
+chartSequentialColors = ["#EAF1F8", "#D3DDE7", "#BBC9D6", "#A4B5C6", "#8CA1B5", "#758EA4", "#5D7A93", "#466683", "#2E5272", "#173E61"]
+chartDivergingColors = ["#C46434", "#CC825B", "#D49E82", "#DDBCA8", "#E5D8CF", "#D6DBDD", "#B0C2D3", "#8AAAC9", "#6491BF", "#3E78B5"]
+
+[theme.light.sidebar]
+backgroundColor = "#F0EFEA"
+
+[theme.dark]
+primaryColor = "#6FA0D8"
+backgroundColor = "#0B1220"
+secondaryBackgroundColor = "#18233A"
+textColor = "#E8ECF2"
+linkColor = "#8DB5E3"
+borderColor = "#34425E"
+dataframeBorderColor = "#22304A"
+dataframeHeaderBackgroundColor = "#18233A"
+chartCategoricalColors = ["#4F8FD6", "#C9932F", "#26B39B", "#DD7040", "#8F84DC", "#8AA63A"]
+chartSequentialColors = ["#1B2A44", "#2C3C57", "#3D4F6A", "#4E617D", "#5F7490", "#6F86A4", "#8099B7", "#91ABCA", "#A2BEDD", "#B3D0F0"]
+chartDivergingColors = ["#CB6A41", "#A75E42", "#845244", "#604646", "#3C3A47", "#2E3D56", "#354F73", "#3C628F", "#4474AB", "#4B86C8"]
+
+[theme.dark.sidebar]
+backgroundColor = "#111A2B"

@@ -1,0 +1,197 @@
+\documentclass[11pt,a4paper]{article}
+
+\usepackage{fontspec}
+\setmainfont{SourceSerif4}[
+  Path=./fonts/, Extension=.otf,
+  UprightFont=*-Regular, ItalicFont=*-It,
+  BoldFont=*-Semibold, BoldItalicFont=*-SemiboldIt]
+\usepackage[a4paper,margin=2.3cm]{geometry}
+\usepackage{microtype}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{xcolor}
+\usepackage[font=small,labelfont=bf,labelsep=period,justification=raggedright,singlelinecheck=false]{caption}
+\usepackage{titlesec}
+\usepackage{setspace}
+\usepackage[colorlinks=true,urlcolor=blue!50!black,linkcolor=black,citecolor=blue!50!black]{hyperref}
+\frenchspacing
+
+\input{numbers.tex}
+
+\definecolor{ink}{HTML}{0F1B2D}
+\definecolor{ink3}{HTML}{7B8494}
+\color{ink}
+\renewcommand\normalsize{\fontsize{10.5}{13}\selectfont}
+\normalsize
+\setstretch{1.03}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0.45em}
+\titleformat{\section}{\Large\bfseries}{\thesection}{0.7em}{}
+\titleformat{\subsection}{\large\bfseries}{\thesubsection}{0.6em}{}
+\titlespacing*{\section}{0pt}{1.3em}{0.4em}
+\titlespacing*{\subsection}{0pt}{1em}{0.25em}
+\captionsetup{skip=6pt}
+\setcounter{topnumber}{3}
+\renewcommand{\topfraction}{0.92}
+\renewcommand{\textfraction}{0.08}
+\renewcommand{\floatpagefraction}{0.8}
+
+\begin{document}
+
+{\raggedright
+{\Huge\bfseries Do annual reports that sound positive\\[0.2em] lead to better returns?}\\[0.8em]
+{\large Reading \nReports{} 10-K filings with a language model, and checking the numbers against SEC data}\\[0.8em]
+{\color{ink3} Vihaan Anchan \quad June 2026}\par}
+
+\vspace{1em}
+\hrule
+\vspace{0.8em}
+
+\begin{abstract}
+\noindent
+I built a tool that reads the financial statements in a company's annual report and pulls out twelve key figures. I checked every figure against the official data that companies file with the US Securities and Exchange Commission (SEC). The tool read \nReports{} reports from \nCompanies{} companies. Of the \nFigures{} figures that the SEC data could confirm, \accAll\% were correct. I then scored how positive the management discussion in each report sounds, using a standard finance word list, and asked whether the more positive firms did better afterwards. They did not, in returns or in revenue growth. The sample is small, so a modest effect could still be hiding in it.
+\end{abstract}
+
+\section{The two questions}
+
+Annual reports are long, and the numbers in them are locked inside tables. Anyone who wants the revenue or debt of a few hundred companies has to copy them by hand or trust a data vendor. A language model can read the tables and write the numbers down, but it can make mistakes that look sensible. So the first question is simple. How often is a figure read by a model correct, and when it is wrong, why?
+
+The second question is an old one in finance. If management writes a more upbeat discussion of the year, does the company go on to do better? Loughran and McDonald \cite{lm2011} showed that everyday word lists misjudge finance writing. Words such as ``liability'' or ``tax'' are neutral in a 10-K, so they built lists made for financial text. I use their lists to measure tone. Jegadeesh and Wu \cite{jw2013} found that the market reaction around a filing date is related to the tone of the filing, which gives a reason to expect a link. I wanted to see whether tone also says something about the following year.
+
+\section{Data}
+
+\subsection{Sample}
+
+I used S\&P 500 members on 1 January 2023 (\nMembers{} firms) from the public list kept by Aultman on GitHub. I kept five sectors, which are information technology, health care, industrials, consumer staples and energy. I left out banks and real estate trusts, because their statements have a different layout and have no gross profit. From each sector I drew ten companies at random with a fixed seed. Table~\ref{tab:sample} lists them.
+
+I kept a rule to swap in the next company on the random list if one lacked a report. It was used \nReplaced{} times. I name a fiscal year by the calendar year in which it ends, so the sample covers 2022, 2023 and 2024. That gives \nReports{} reports. They come from EDGAR, the SEC's filing site. All of them are web pages in HTML, not PDF files, so I converted them to text myself.
+
+\begin{table}[tbp]
+\centering
+\caption{The sample. Ten companies per sector, drawn at random with a fixed seed.}
+\label{tab:sample}
+\input{tables/sample.tex}
+\end{table}
+
+\subsection{Official figures and prices}
+
+The check uses XBRL, the tagged data that every US-listed company files with its 10-K. I took it from the SEC's company facts service. Prices come from Yahoo Finance through the yfinance package, adjusted for dividends and splits, up to \lastPrice. I compare each stock with SPY, the fund that tracks the S\&P 500. Revenue growth for the year after each report also comes from XBRL.
+
+\section{Method}
+
+\subsection{Reading the figures}
+
+For each report I cut out three pieces of text with rules written in Python. These are the cover page, the three main statements (balance sheet, income statement and cash flow statement) and, for the tone score only, Item 7, the management discussion and analysis (MD\&A). A request holds \tokensIn{} tokens on average. A token is a small piece of a word.
+
+The model is Claude Haiku 4.5 (\texttt{claude-haiku-4-5-20251001}). It returns a fixed JSON structure for twelve figures. For each one it gives the number as printed, the unit stated for the table (thousands, millions and so on) and a short quote from the line it used. I convert to dollars myself. The model never sees the XBRL data. The three full runs used the Message Batches API, and the whole project, including the tone ratings, cost about \$\llmSpend{} in model fees.
+
+\subsection{Checking the figures}\label{sec:check}
+
+An XBRL fact belongs to a filing when two things match, the accession number (the filing's own ID) and the period end date. I do not use the fiscal year label in the data. That label is the year of the filing that reported the fact, so it is easy to pull the wrong year. A figure counts as correct when it is within half of the last digit the report prints, or within 0.1\% of the XBRL value, whichever is larger. I also report how many fall within 1\%.
+
+Each wrong figure gets one label. \emph{Missing} means the model returned nothing. \emph{Scale} means it is out by a factor of a thousand or a million. \emph{Sign} means it has the wrong sign. \emph{Wrong year} means it matches the prior year column. \emph{Wrong concept} means it matches a different XBRL tag in the same filing, for example one revenue tag read in place of another. Anything left is \emph{other}.
+
+Some XBRL figures are not tagged directly. Total debt is built from several tags, and total liabilities are worked out from total liabilities and equity when the company does not report them. Revenue is the largest of the revenue tags. These choices are mine, and they affect the results below.
+
+\subsection{Scoring tone}
+
+Net tone is the number of positive words minus the number of negative words, divided by their sum, using the Loughran and McDonald lists. I count every word in the MD\&A, in upper case, and I do not adjust for negation. Tone differs a lot between sectors, so I subtract the average for the same sector and year. A score of zero then means typical for peers.
+
+As a second opinion I asked the same model to rate \llmN{} MD\&As from $-3$ (very negative) to $+3$ (very positive). I chose about a third from each tercile of word-list tone, no company twice. Company names, tickers and years were removed from the text first. Glasserman and Lin \cite{gl2023} found that a model can lean on what it remembers about a company's later results, and removing names is one way to limit that. I compare the two with a Spearman rank correlation and a bootstrap interval.
+
+\subsection{Testing for a link with performance}
+
+Each year I rank the 50 firms on tone relative to peers and take the top and bottom fifth, which is ten firms each. Pooled over three years that makes 30 against 30. The outcomes are the 12-month return minus the return on SPY, and the revenue growth in the next fiscal year. The return clock starts at the first market close after EDGAR accepted the filing. A filing accepted before 4 pm New York time starts at that day's close, and a later one starts at the next trading day's close. The return ends at the last close on or before one year later. I compare the two groups with a Welch t-test, which does not assume equal spread. I also run a regression of the outcome on tone for all \nReports{} reports, with year and sector effects and standard errors clustered by company, because each company appears three times.
+
+\section{Results}
+
+\subsection{How accurate is the reading?}
+
+Of \nFigures{} figures with an XBRL value to compare against, \nCorrect{} were correct. That is \accAll\% with a 95\% interval of \accLow\% to \accHigh\%. Within 1\% of the official value the rate is \accOnePct\%. The other \nUnchecked{} of the \nPossible{} possible figures could not be checked because the company does not tag them, for example gross profit for firms that do not report one.
+
+\begin{figure}[tbp]
+\centering
+\includegraphics[width=0.86\textwidth]{figures/accuracy.pdf}
+\caption{Accuracy by figure, as the share within tolerance of the XBRL value. The whiskers are 95\% Wilson intervals.}
+\label{fig:accuracy}
+\end{figure}
+
+Figure~\ref{fig:accuracy} shows that the balance sheet items are close to perfect, with total assets at \assetsAcc\% and equity at \equityAcc\%. The weak spots are total debt (\debtAcc\%), shares outstanding (\sharesAcc\%) and gross profit (\grossAcc\%). Accuracy by sector ran from \sectorWorstAcc\% in \sectorWorst{} to \sectorBestAcc\% in \sectorBest.
+
+Table~\ref{tab:causes} turns the \nWrong{} wrong figures into causes. No figure had the wrong sign or came from the wrong year column. Most of the errors are not slips in reading. They come from differences in definition between the model and my version of the official figure.
+
+\emph{Debt} is the clearest case. The model adds up the borrowings it sees on the balance sheet, while my XBRL total is built from tags, and the two disagree in \debtOther{} cases. A fair judge could call either one right. \emph{Shares outstanding} is similar. The prompt asked for the cover page count, but in \sharesOther{} cases the model gave the balance sheet count at year end instead. Nearly all of those sit within 1\% of the official count, which is why accuracy is \sharesOne\% at the looser tolerance. In \sharesScale{} cases the model gave a figure that was off by a thousand.
+
+\emph{Revenue} is mostly a question of which total counts. For Republic Services, Williams, EQT and Occidental the model gave the total printed on the income statement, and the XBRL data holds a larger revenue figure that the filing reports elsewhere. For ExxonMobil the model gave sales and other operating revenue, while the XBRL total also includes other income. I chose the largest tagged revenue as the official figure, so these \revWrong{} cases show the limits of my check as much as errors in reading. For \emph{gross profit}, the model returned nothing \grossMissing{} times, for Boeing, Centene and Dollar Tree. In each case the income statement has no gross profit line and XBRL carries a value from elsewhere, so the model's answer is arguably right.
+
+\begin{table}[tbp]
+\centering
+\caption{Wrong figures by cause, using the labels from Section~\ref{sec:check}.}
+\label{tab:causes}
+\input{tables/causes.tex}
+\end{table}
+
+The first full run scored \runOne\%. Looking at where the model had returned nothing for a core figure, I found that my text-cutting rules had picked the wrong table in some filings, for example a pension table instead of the balance sheet. I fixed the rules and ran all reports again, which gave \runTwo\%. A second round of the same kind gave \runThree\%, the result reported here. The model, the prompt and the checking rules did not change between runs. This means the headline was tuned on the same data it is measured on, so it is probably a little optimistic.
+
+The check that assets equal liabilities plus equity was not useful. It flagged \nFlagged{} reports, and in all of them the three balance sheet figures were correct. The gap probably comes from non-controlling interests and similar items that the twelve figures leave out. I did not check each case. Only \nBalanceWrong{} report had a wrong balance sheet figure, and the check did not flag it.
+
+\subsection{How does tone vary, and do two measures agree?}
+
+The median MD\&A has \mdnaMedian{} words, with a range of \mdnaMin{} to \mdnaMax. Net tone is negative for almost every report (average \toneMean), because finance writing uses more negative words than positive ones even in good years. Industrials are the lowest (\toneIndustrials{}), as the left panel of Figure~\ref{fig:tone} shows. This is the reason for comparing firms only with peers in the same sector and year.
+
+\begin{figure}[tbp]
+\centering
+\includegraphics[width=\textwidth]{figures/tone.pdf}
+\caption{Left, net tone of each MD\&A by sector and fiscal year. Right, the model's rating against the word-list net tone, with a little vertical jitter so the points do not overlap.}
+\label{fig:tone}
+\end{figure}
+
+The model's ratings and the word list do not agree (right panel of Figure~\ref{fig:tone}). The Spearman correlation across \llmN{} reports is \llmRho, with a bootstrap 95\% interval of \llmLow{} to \llmHigh{} (p = \llmP). The interval is wide, so I cannot say the two measures are unrelated, only that there is no sign of agreement. The model mostly gives mildly positive ratings, while the word list is negative for almost every report. They are measuring different things. The word list counts words, and the model reacts to what the report says happened.
+
+\subsection{Does a positive report predict a better year?}
+
+Across all \nReports{} reports the average return was \bharMean{} percentage points against SPY, and \bharShare\% of stocks lagged it. This probably reflects the way the index is built. It is weighted by company size and was lifted by a few very large technology firms that are not in this sample. I did not test that explanation.
+
+Pooled over three years, the 30 most positive reports returned \bharTop{} points against SPY, and the 30 least positive returned \bharBottom{}. The gap is \bharDiff{} points, with a 95\% interval of \bharLow{} to \bharHigh{} (p = \bharP). The sign changed from year to year. It was \bharDiffTwenty{} in 2022, \bharDiffTwentythree{} in 2023 and \bharDiffTwentyfour{} in 2024. Next-year revenue grew \growthTop\% for the positive group and \growthBottom\% for the negative group, a gap of \growthDiff{} points (interval \growthLow{} to \growthHigh, p = \growthP). Figure~\ref{fig:tests} and Table~\ref{tab:tests} give every year.
+
+\begin{figure}[tbp]
+\centering
+\includegraphics[width=\textwidth]{figures/tests.pdf}
+\caption{Most positive minus least positive fifth, by year and pooled, with 95\% intervals.}
+\label{fig:tests}
+\end{figure}
+
+\begin{table}[tbp]
+\centering
+\caption{Top fifth (positive) against bottom fifth (negative) of tone relative to peers. Means and gaps are in percentage points. The interval is for the gap.}
+\label{tab:tests}
+\input{tables/tests.tex}
+\end{table}
+
+The regression uses tone as a continuous score on all reports. One standard deviation of tone goes with \regBhar{} points of return (p = \regBharP) and \regGrowth{} points of revenue growth (p = \regGrowthP). The rank correlation of tone with return is \rankBhar{}, and with revenue growth \rankGrowth. Using the share of negative words in place of net tone gives the same picture, with \regBharNeg{} points of return (p = \regBharNegP) and \regGrowthNeg{} points of revenue growth (p = \regGrowthNegP) for a one standard deviation rise.
+
+\section{What this does and does not show}
+
+I found no link between tone and returns or revenue growth. That is not the same as showing that no link exists. Returns are noisy. The standard deviation of the 12-month return minus SPY is \bharSd{} points, so with 30 firms in each group a gap would need to be about \mddBhar{} points to be found 80\% of the time. For revenue growth the figure is \mddGrowth{} points. A real effect of a few points would be invisible here. Fifty companies cannot settle this question.
+
+Other limits are worth listing.
+\begin{itemize}
+\item \emph{Few firms and overlapping years.} The same 50 firms appear three times, so the pooled test is less independent than its sample size suggests. The regression with clustered errors handles this better. The three years also share market conditions, and the sign of the gap flipped between them.
+\item \emph{Survivorship.} Sector labels come from today's index list, so \nLeft{} of the \nMembers{} January 2023 members, which have since left the index, could not be drawn. Firms that were bought or delisted would also lack three reports.
+\item \emph{Benchmark.} SPY is size weighted and my sample is not. A size-matched or equal-weighted benchmark, and controls for size and momentum, would be a better test.
+\item \emph{Tone measure.} I do not adjust for negation, and the MD\&A is cut by rules that can be off by a section. The Loughran and McDonald lists are made for finance text but still count words, not meaning. I also did not allow for early market closes in the return clock.
+\item \emph{Ground truth.} XBRL is the best official source, but some of my tag choices, mainly for debt, are open to argument.
+\item \emph{One model.} I tested only Claude Haiku 4.5. The model may also have seen some of these filings in training, although the extraction only asks it to copy numbers from the text it is given. The memory risk matters more for the tone rating, which is why names and years were removed.
+\end{itemize}
+
+With more time I would draw the whole S\&P 500 and more years, add a field for non-controlling interests so the balance sheet check becomes useful, and tune the prompt on a separate set of reports. I would also test the tone effect in a short window around the filing date, where it is easiest to see, and run another model on the same text to see how much the accuracy depends on the model.
+
+\begin{thebibliography}{9}
+\small
+\setlength{\itemsep}{0.2em}
+\bibitem{lm2011} T. Loughran and B. McDonald. When is a liability not a liability? Textual analysis, dictionaries, and 10-Ks. \emph{Journal of Finance}, 66(1), 35-65, 2011.
+\bibitem{jw2013} N. Jegadeesh and D. Wu. Word power: A new approach for content analysis. \emph{Journal of Financial Economics}, 110(3), 712-729, 2013.
+\bibitem{gl2023} P. Glasserman and C. Lin. Assessing look-ahead bias in stock return predictions generated by GPT sentiment analysis. arXiv:2309.17322, 2023.
+\end{thebibliography}
+
+\end{document}

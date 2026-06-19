@@ -28,7 +28,6 @@ httpx==0.28.1
 httpxthrottlecache==0.3.5
 humanize==4.15.0
 idna==3.17
-iniconfig==2.3.0
 itsdangerous==2.2.0
 Jinja2==3.1.6
 jiter==0.15.0
@@ -52,7 +51,6 @@ peewee==4.0.6
 pillow==12.2.0
 platformdirs==4.10.0
 plotly==6.7.0
-pluggy==1.6.0
 protobuf==7.35.0
 pyarrow==24.0.0
 pycparser==3.0
@@ -62,7 +60,6 @@ pydeck==0.9.2
 Pygments==2.20.0
 pyparsing==3.3.2
 pyrate-limiter==4.1.0
-pytest==9.0.3
 python-dateutil==2.9.0.post0
 python-dotenv==1.2.2
 python-multipart==0.0.30
@@ -73,7 +70,6 @@ referencing==0.37.0
 requests==2.34.2
 rich==15.0.0
 rpds-py==2026.5.1
-ruff==0.15.15
 scipy==1.17.1
 six==1.17.0
 smmap==5.0.3

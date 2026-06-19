@@ -11,3 +11,4 @@ __pycache__/
 writeup/*.aux
 writeup/*.log
 writeup/*.out
+tests/

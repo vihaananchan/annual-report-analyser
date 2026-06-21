@@ -20,6 +20,7 @@ INK, INK2, INK3 = "#0F1B2D", "#4A5568", "#7B8494"
 LINE, LINE_STRONG = "#E4E2DC", "#CFCCC4"
 SERIES = ["#2B6CB0", "#B8801A", "#13A08C", "#C05621", "#6B5FB5", "#6F8A1F"]
 BLUE, RUST = "#2B6CB0", "#C05621"
+NO_DATES = {"CreationDate": None, "ModDate": None}
 FIELD_LABELS = {
     "revenue": "Revenue", "gross_profit": "Gross profit", "operating_income": "Operating income",
     "net_income": "Net income", "total_assets": "Total assets",
@@ -65,12 +66,12 @@ def figure_accuracy(by_field: pd.DataFrame) -> None:
     ax.set_xlim(0, 100)
     ax.set_xlabel("Figures within tolerance of the XBRL value (%), with 95% interval")
     ax.grid(axis="y", visible=False)
-    fig.savefig(FIGURES / "accuracy.pdf")
+    fig.savefig(FIGURES / "accuracy.pdf", metadata=NO_DATES)
     plt.close(fig)
 
 
 def figure_tone(panel: pd.DataFrame, llm: pd.DataFrame, agree: pd.Series) -> None:
-    fig, (left, right) = plt.subplots(1, 2, figsize=(6.6, 2.7),
+    fig, (left, right) = plt.subplots(1, 2, figsize=(6.6, 2.4),
                                       gridspec_kw={"width_ratios": [1.55, 1]})
     sectors = sorted(panel["sector"].unique())[::-1]
     rng = np.random.default_rng(1)
@@ -98,12 +99,12 @@ def figure_tone(panel: pd.DataFrame, llm: pd.DataFrame, agree: pd.Series) -> Non
     right.text(0.04, 0.05, f"Spearman rho = {agree['spearman_rho']:+.2f}",
                transform=right.transAxes, fontsize=7, color=INK2, va="bottom")
     fig.tight_layout(w_pad=2)
-    fig.savefig(FIGURES / "tone.pdf")
+    fig.savefig(FIGURES / "tone.pdf", metadata=NO_DATES)
     plt.close(fig)
 
 
 def figure_tests(results: pd.DataFrame) -> None:
-    fig, axes = plt.subplots(1, 2, figsize=(5.8, 2.7))
+    fig, axes = plt.subplots(1, 2, figsize=(5.8, 2.35))
     titles = {"bhar": "12-month return minus SPY", "revenue_growth": "Next-year revenue growth"}
     for ax, (outcome, title) in zip(axes, titles.items(), strict=True):
         part = results[results["outcome"] == outcome].reset_index(drop=True)
@@ -118,7 +119,7 @@ def figure_tests(results: pd.DataFrame) -> None:
         ax.set_ylabel("Percentage points")
         ax.grid(axis="x", visible=False)
     fig.tight_layout(w_pad=2)
-    fig.savefig(FIGURES / "tests.pdf")
+    fig.savefig(FIGURES / "tests.pdf", metadata=NO_DATES)
     plt.close(fig)
 
 
@@ -302,6 +303,13 @@ def write_numbers(values: dict[str, str]) -> None:
     (WRITEUP / "numbers.tex").write_text("\n".join(lines) + "\n")
 
 
+def write_cost_summary() -> None:
+    """The dashboard shows the total model cost, but the raw log is not committed."""
+    log = pd.read_csv(RAW / "cost_log.csv")
+    pd.DataFrame([{"total_usd": round(log["usd"].sum(), 2), "requests": len(log)}]).to_csv(
+        DATA / "cost_summary.csv", index=False)
+
+
 def main() -> None:
     FIGURES.mkdir(parents=True, exist_ok=True)
     setup_style()
@@ -316,6 +324,7 @@ def main() -> None:
     figure_tests(results)
     tables(universe, results)
     write_numbers(numbers())
+    write_cost_summary()
     print("figures, tables and numbers written")
 
 

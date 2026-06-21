@@ -1,14 +1,14 @@
 # Annual report analyser
 
-A tool that reads the financial statements in US annual reports (10-K filings), pulls out twelve key figures with a language model, and checks every figure against the official XBRL data that companies file with the SEC. It then uses the same reports to ask a simple question. Do companies whose annual reports sound more positive do better over the next year?
+This project looks at how far a language model can be trusted to read annual reports. It takes 10-K filings from 50 US companies, asks Claude Haiku 4.5 to pull twelve key figures out of the financial statements, and checks every figure against the XBRL data that the companies file with the SEC. The same reports are then used for a second question. Do companies whose annual reports sound more positive do better over the following year?
 
-The sample is 50 S&P 500 companies in five sectors, with three fiscal years each (2022 to 2024). That is 150 reports. A six-page write-up is in [`writeup/writeup.pdf`](writeup/writeup.pdf) and a Streamlit dashboard shows the results.
+The sample is 50 S&P 500 companies in five sectors, with three fiscal years each (2022 to 2024), so 150 reports. There is a five-page write-up in [`writeup/writeup.pdf`](writeup/writeup.pdf) and a Streamlit dashboard for looking through the results.
 
 ## Results
 
-All numbers below come from the committed CSV files in `data/`.
+Every number below comes from the CSV files in `data/`.
 
-**Extraction accuracy.** Of 1,597 figures that XBRL could confirm, 1,496 were correct (93.7%, 95% interval 92.4% to 94.8%). Within 1% of the official value the rate is 95.5%. A figure is correct when it is within half of the last digit the report prints, or within 0.1% of the XBRL value, whichever is larger.
+**Extraction accuracy.** XBRL could confirm 1,597 of the extracted figures, and 1,496 of those were correct. That is 93.7%, with a 95% interval of 92.4% to 94.8%, and 95.5% of figures are within 1% of the official value. A figure counts as correct when it is within half of the last digit the report prints, or within 0.1% of the XBRL value, whichever is larger.
 
 | Figure | Checked | Correct | Accuracy |
 |---|---:|---:|---:|
@@ -25,9 +25,9 @@ All numbers below come from the committed CSV files in `data/`.
 | Shares outstanding | 138 | 111 | 80.4% |
 | Total debt | 122 | 84 | 68.8% |
 
-Most of the 101 wrong figures come from differences in definition, not from misreading. Debt is built from several XBRL tags and can be read in more than one way. For shares outstanding, the model often took the balance sheet count instead of the cover page count (96.4% are within 1%). Some revenue "errors" are cases where the XBRL data holds a larger revenue figure than the one printed on the income statement. The write-up goes through each cause.
+Most of the 101 wrong figures are not really misreadings. They come from the model and the official figure defining the same thing in different ways. Debt is added up from several XBRL tags and can be read more than one way. For shares outstanding the model often took the balance sheet count instead of the cover page count, though 96.4% are still within 1%. Some revenue "errors" are cases where XBRL holds a larger revenue figure than the one printed on the income statement. The write-up goes through each cause.
 
-The first full run scored 90.9%. It showed that my text-cutting rules picked the wrong table in some filings. I fixed the rules and ran everything again twice more (92.5%, then 93.7%). The model, prompt and checking rules did not change between runs, but the headline was tuned on the data it is measured on, so treat it as slightly optimistic. The three run totals are in `data/accuracy_runs.csv`.
+The first full run scored 90.9%. Looking at where the model had returned nothing showed that the text-cutting rules picked the wrong table in some filings. The rules were fixed and everything was run twice more, which gave 92.5% and then 93.7%. The model, prompt and checking rules did not change between runs, but the cutting rules were tuned on the data that is measured, so the headline is probably a bit optimistic. The three totals are in `data/accuracy_runs.csv`.
 
 **Tone and performance.** Tone is the Loughran and McDonald net tone of each report's management discussion (MD&A), measured against other firms in the same sector and year. Each year the most positive fifth of firms is compared with the least positive fifth.
 
@@ -36,9 +36,9 @@ The first full run scored 90.9%. It showed that my text-cutting rules picked the
 | 12-month return minus SPY | -13.8% | -9.8% | -4.0 pp | -17.5 to +9.6 | 0.56 |
 | Next-year revenue growth | 4.7% | 4.0% | +0.8 pp | -7.5 to +9.0 | 0.85 |
 
-There is no sign of a link. A regression on all 150 reports with year and sector effects and firm-clustered errors agrees (one standard deviation of tone goes with -0.8 points of return, p = 0.67). The sample is too small to rule out a modest effect. With 30 firms per group, only a gap of about 19 points in returns would be found 80% of the time.
+There is no sign of a link. A regression on all 150 reports, with year and sector effects and errors clustered by company, agrees (one standard deviation of tone goes with -0.8 points of return, p = 0.67). The sample is too small to rule out a modest effect. With 30 firms per group, only a gap of about 19 points in returns would be found 80% of the time.
 
-**Model against word list.** A language model rated the tone of 20 MD&As (company names and years removed). Its ratings and the word-list scores show no agreement (Spearman correlation -0.03, bootstrap 95% interval -0.55 to +0.49, n = 20).
+**Model against word list.** The same model was also asked to rate the tone of 20 MD&As, with company names and years removed. Its ratings and the word-list scores show no agreement (Spearman correlation -0.03, bootstrap 95% interval -0.55 to +0.49, n = 20).
 
 **Cost.** About $2.70 in model fees for the whole project, including three full extraction runs through the Message Batches API.
 
@@ -105,11 +105,8 @@ The main outputs are `data/extracted.csv` (the twelve figures for each report), 
 
 ## Limitations
 
-- 50 companies and three years is a small sample. The tone test cannot find a modest effect.
-- The same firms appear in all three years, and the sign of the tone effect changed from year to year.
-- Sector labels come from today's index list. Companies that left the S&P 500 after January 2023 could not be drawn, and a company needs three consecutive 10-Ks to be in the sample.
-- The benchmark is SPY, which is weighted by size and was lifted by large technology firms that are not in this sample. Sample returns are negative against it on average.
-- The word-list score does not adjust for negation, and the MD&A is cut out by rules that can be off by a section.
-- Debt and revenue in the XBRL truth involve tag choices of mine. Some "errors" are arguments about definitions.
-- The check that assets equal liabilities plus equity flagged 31 reports, and none of them had a wrong figure. Non-controlling interests are not among the twelve figures, which probably explains the false alarms.
-- Only one model was tested.
+The sample is small. Fifty companies over three years cannot find a modest tone effect, the same firms appear in all three years, and the sign of the effect changed from year to year. Sector labels come from today's index list, so companies that left the S&P 500 after January 2023 could not be drawn, and a company needed three consecutive 10-Ks to be included.
+
+The benchmark is SPY, which is weighted by size and was lifted by large technology firms that are not in this sample. The sample lags it by 11.7 points on average, and the reason was not tested. The word-list score does not adjust for negation, and the MD&A is cut out by rules that can be off by a section.
+
+Some of the "errors" are arguments about definitions, since debt and revenue in the XBRL truth involve tag choices made here. The check that assets equal liabilities plus equity flagged 31 reports and none of them had a wrong figure. Non-controlling interests, which are not among the twelve figures, probably explain the false alarms, but each case was not checked. Only one model was tested.

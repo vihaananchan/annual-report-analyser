@@ -4,6 +4,9 @@ enableStaticServing = true
 [browser]
 gatherUsageStats = false
 
+[client]
+toolbarMode = "minimal"
+
 # Ledger design system. Light and dark are both defined, and Streamlit's own
 # theme switch moves between them.
 [theme]
@@ -13,7 +16,7 @@ baseRadius = "6px"
 buttonRadius = "4px"
 showWidgetBorder = true
 headingFontWeights = [600, 600, 600, 600, 600, 600]
-headingFontSizes = ["2rem", "1.5rem", "1.25rem", "1rem", "0.875rem", "0.75rem"]
+headingFontSizes = ["1.75rem", "1.25rem", "1rem", "0.9375rem", "0.875rem", "0.75rem"]
 
 [[theme.fontFaces]]
 family = "Inter"
@@ -53,8 +56,6 @@ chartCategoricalColors = ["#2B6CB0", "#B8801A", "#13A08C", "#C05621", "#6B5FB5",
 chartSequentialColors = ["#EAF1F8", "#D3DDE7", "#BBC9D6", "#A4B5C6", "#8CA1B5", "#758EA4", "#5D7A93", "#466683", "#2E5272", "#173E61"]
 chartDivergingColors = ["#C46434", "#CC825B", "#D49E82", "#DDBCA8", "#E5D8CF", "#D6DBDD", "#B0C2D3", "#8AAAC9", "#6491BF", "#3E78B5"]
 
-[theme.light.sidebar]
-backgroundColor = "#F0EFEA"
 
 [theme.dark]
 primaryColor = "#6FA0D8"
@@ -69,5 +70,3 @@ chartCategoricalColors = ["#4F8FD6", "#C9932F", "#26B39B", "#DD7040", "#8F84DC",
 chartSequentialColors = ["#1B2A44", "#2C3C57", "#3D4F6A", "#4E617D", "#5F7490", "#6F86A4", "#8099B7", "#91ABCA", "#A2BEDD", "#B3D0F0"]
 chartDivergingColors = ["#CB6A41", "#A75E42", "#845244", "#604646", "#3C3A47", "#2E3D56", "#354F73", "#3C628F", "#4474AB", "#4B86C8"]
 
-[theme.dark.sidebar]
-backgroundColor = "#111A2B"

@@ -25,6 +25,14 @@ def load_dictionary() -> tuple[set[str], set[str]]:
     if not LM_FILE.exists():
         req = urllib.request.Request(LM_URL, headers={"User-Agent": "Mozilla/5.0"})
         LM_FILE.write_bytes(urllib.request.urlopen(req, timeout=120).read())
+    header = LM_FILE.read_text(errors="replace").split("\n", 1)[0]
+    if not header.startswith("Word,Seq_num"):
+        LM_FILE.unlink()
+        raise RuntimeError(
+            "The Loughran and McDonald download is not the expected CSV file. Google Drive may "
+            "have returned a web page. Download the Master Dictionary from "
+            "sraf.nd.edu/loughranmcdonald-master-dictionary and save it as "
+            f"{LM_FILE} with its original header row.")
     table = pd.read_csv(LM_FILE, usecols=["Word", "Positive", "Negative"])
     positive = set(table.loc[table["Positive"] > 0, "Word"])
     negative = set(table.loc[table["Negative"] > 0, "Word"])

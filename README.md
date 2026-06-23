@@ -81,6 +81,10 @@ cd writeup && tectonic writeup.tex      # the write-up
 
 Re-running gives close but not identical results. Yahoo Finance can adjust past prices, and the model may answer slightly differently.
 
+The model cost and the run history (`data/cost_summary.csv`, `data/accuracy_runs.csv`) come from the original runs. `src.report` reads the cost log and the prices from the cache in `data/raw/`, so it only works after the earlier steps have been run on the same machine, and the cost it writes then reflects the new runs.
+
+The write-up is built with [tectonic](https://tectonic-typesetting.github.io), which can be installed with `brew install tectonic` on macOS.
+
 ## What is in the repository
 
 ```

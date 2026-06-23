@@ -48,7 +48,8 @@ def pp(x: float, digits: int = 1) -> str:
 
 
 def day(text: str) -> str:
-    return pd.Timestamp(text).strftime("%-d %b %Y")
+    stamp = pd.Timestamp(text)
+    return f"{stamp.day} {stamp:%b %Y}"
 
 
 def top(title: str, lead: str) -> None:
@@ -210,11 +211,13 @@ def company() -> None:
 def tone() -> None:
     panel, llm = load("panel.csv"), load("llm_tone.csv")
     agree = load("llm_agreement.csv").iloc[0]
+    negative = int((panel["net_tone"] < 0).sum())
     top("Tone",
         "Tone here is the share of positive against negative words in the management "
-        "discussion, using the Loughran and McDonald finance word lists. Nearly every report "
-        "comes out negative, because finance writing leans that way. Each firm is therefore "
-        "compared with others in the same sector and year.")
+        "discussion, using the Loughran and McDonald finance word lists. Most reports "
+        f"({negative / len(panel):.0%}, {negative} of {len(panel)}) come out negative, because "
+        "finance writing leans that way. Each firm is therefore compared with others in the "
+        "same sector and year.")
     t = theme.tokens()
     sectors = sorted(panel["sector"].unique())
     fig = go.Figure()
@@ -227,8 +230,8 @@ def tone() -> None:
     fig.update_yaxes(categoryorder="array", categoryarray=sectors[::-1])
     fig.update_xaxes(title="Net tone of the management discussion")
     card_chart("sector", "Net tone by sector and year",
-               "Industrials sit lowest, mostly because of litigation and restructuring language. "
-               "That is why the tests use tone relative to peers and not the raw score.", fig)
+               "Industrials sit lowest, which is why the tests use tone relative to peers and "
+               "not the raw score.", fig)
 
     ranked = panel.sort_values("tone_adj")
     cols = st.columns(2)

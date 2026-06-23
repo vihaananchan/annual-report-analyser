@@ -171,6 +171,11 @@ def tables(universe, results) -> None:
     write_table("tests", rows)
 
 
+def last_price_date() -> str:
+    stamp = pd.Timestamp(pd.read_csv(RAW / "prices.csv", usecols=[0]).iloc[-1, 0])
+    return f"{stamp.day} {stamp:%B %Y}"
+
+
 def numbers() -> dict[str, str]:
     acc = pd.read_csv(DATA / "accuracy.csv")
     by_field = pd.read_csv(DATA / "accuracy_by_field.csv").set_index("field")
@@ -287,8 +292,10 @@ def numbers() -> dict[str, str]:
         "nFlaggedClean": str(balance["flagged_but_all_correct"]),
         "bharMean": signed(returns["bhar"].mean()),
         "bharShare": pct((returns["bhar"] < 0).mean(), 0),
-        "lastPrice": pd.Timestamp(pd.read_csv(RAW / "prices.csv", usecols=[0]).iloc[-1, 0])
-                     .strftime("%-d %B %Y"),
+        "lastPrice": last_price_date(),
+        "nNeg": str(int((panel["net_tone"] < 0).sum())),
+        "negShare": pct((panel["net_tone"] < 0).mean(), 0),
+        "nPanel": str(len(panel)),
     }
     for year in (2022, 2023, 2024):
         row = results[(results["sample"] == str(year)) & (results["outcome"] == "bhar")].iloc[0]

@@ -122,7 +122,7 @@ The check that assets equal liabilities plus equity was not useful. It flagged \
 
 \subsection{Tone}
 
-Net tone is negative for almost every report (average \toneMean), because finance writing uses more negative words than positive ones even in good years. Industrials are the lowest (\toneIndustrials{}), as the left panel of Figure~\ref{fig:tone} shows, and this is why firms are compared only with peers in the same sector and year.
+Net tone is negative for most reports (\negShare\%, \nNeg{} of \nPanel{}, average \toneMean), because finance writing uses more negative words than positive ones even in good years. Industrials are the lowest (\toneIndustrials{}), as the left panel of Figure~\ref{fig:tone} shows, and this is why firms are compared only with peers in the same sector and year.
 
 \begin{figure}[tbp]
 \centering
@@ -131,7 +131,7 @@ Net tone is negative for almost every report (average \toneMean), because financ
 \label{fig:tone}
 \end{figure}
 
-The model's ratings and the word list do not agree (right panel of Figure~\ref{fig:tone}). The Spearman correlation across \llmN{} reports is \llmRho, with a bootstrap 95\% interval of \llmLow{} to \llmHigh{} (p = \llmP). The interval is wide, so the two measures cannot be called unrelated, only without any sign of agreement. The model mostly gives mildly positive ratings while the word list is negative for almost every report. They probably measure different things. The word list counts words, and the model reacts to what the report says happened.
+The model's ratings and the word list do not agree (right panel of Figure~\ref{fig:tone}). The Spearman correlation across \llmN{} reports is \llmRho, with a bootstrap 95\% interval of \llmLow{} to \llmHigh{} (p = \llmP). The interval is wide, so the two measures cannot be called unrelated, only without any sign of agreement. The model mostly gives mildly positive ratings while the word list is negative for most reports. They probably measure different things. The word list counts words, and the model reacts to what the report says happened.
 
 \subsection{Does a positive report predict a better year?}
 
@@ -154,7 +154,7 @@ No link was found between tone and returns or revenue growth, but that is not th
 
 The same 50 firms appear three times, so the pooled test is less independent than its sample size suggests. The regression with clustered errors handles this better. Sector labels come from today's index list, so \nLeft{} of the \nMembers{} January 2023 members, which have since left the index, could not be drawn. SPY is weighted by size and the sample is not, so a size-matched or equal-weighted benchmark, with controls for size and momentum, would be a better test.
 
-The tone measure has its own limits. There is no adjustment for negation, the MD\&A is cut out by rules that can be off by a section, and early market closes were not allowed for in the return clock. Some XBRL choices, mainly for debt, are open to argument. Only Claude Haiku 4.5 was tested. It may also have seen some of these filings in training, although the extraction only asks it to copy numbers from the text in front of it. That risk matters more for the tone rating, which is why names and years were removed.
+The tone measure has its own limits. There is no adjustment for negation, the MD\&A is cut out by rules that can be off by a section, and early market closes were not allowed for in the return clock. Some XBRL choices, mainly for debt, are open to argument. Only Claude Haiku 4.5 was tested. It may also have seen some of these filings in training, although the extraction only asks it to copy numbers from the text in front of it. That risk matters more for the tone rating, which is why names and years were removed. The removal matches the company name as written, so a name made of common words, such as ``Dollar'' in Dollar Tree or ``General'' in General Mills, also loses those words wherever they appear, and brand or product names are not removed.
 
 With more time, the study would use the whole S\&P 500 and more years, add a field for non-controlling interests so the balance sheet check becomes useful, tune the prompt on a separate set of reports, and look at tone in a short window around the filing date, where an effect should be easiest to see.
 

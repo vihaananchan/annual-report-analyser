@@ -103,15 +103,15 @@ def css() -> str:
 
   /* page menu */
   .st-key-topnav {{ margin-bottom: 24px; border-bottom: 1px solid {t["line"]}; padding-bottom: 8px; }}
-  .st-key-topnav [data-testid="stHorizontalBlock"] {{ flex-wrap: nowrap; gap: 4px; }}
-  .st-key-topnav [data-testid="stColumn"] {{ min-width: 0; flex: 1 1 0; width: auto; }}
-  .st-key-topnav a {{ justify-content: center; border-radius: 4px; padding: 6px 8px;
+  .st-key-topnav [data-testid="stHorizontalBlock"] {{ flex-wrap: nowrap; gap: 8px;
+    justify-content: flex-start; }}
+  .st-key-topnav [data-testid="stColumn"] {{ min-width: 0; flex: 0 0 auto; width: auto !important; }}
+  .st-key-topnav a {{ justify-content: flex-start; border-radius: 4px; padding: 6px 12px;
     font-size: 0.875rem; color: {t["ink2"]}; text-decoration: none; }}
-  .st-key-topnav a p {{ margin: 0; font-size: 0.875rem; }}
+  .st-key-topnav a p {{ margin: 0; font-size: 0.875rem; white-space: nowrap; }}
   .st-key-topnav a:hover {{ background: {t["surface2"]}; }}
   .st-key-topnav a[aria-current="page"], .st-key-topnav a[aria-current="page"] p {{
     background: {t["surface2"]}; color: {t["ink"]}; font-weight: 600; }}
-  @media (min-width: 641px) {{ .st-key-topnav {{ max-width: 28rem; }} }}
   .lg-footer {{ color: {t["ink3"]}; font-size: 0.75rem; line-height: 1.5; margin-top: 32px;
     padding-top: 16px; border-top: 1px solid {t["line"]}; }}
 
